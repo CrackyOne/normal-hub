@@ -1,7 +1,26 @@
 # April 和 Young 的设置指南（约 5 分钟）
 
-设置完成后，你的 Codex 会知道 NORMAL 每个人负责什么，能看到别人发给你的反馈，并且自动记录你做了什么，
-全组都能在看板上看到。只需要设置一次。
+## 最快的方式：不需要 GitHub，不需要安装
+
+每位成员都有一个公开链接的简报，里面有你的镜头、等你处理的反馈、其他人最近做了什么，以及风格规则。每 15 分钟更新一次。
+
+- April: https://crackyone.github.io/normal-hub/brief/april.txt
+- Young: https://crackyone.github.io/normal-hub/brief/young.txt
+
+每次开始工作时，对你的 AI（ChatGPT 或 Codex）说：
+
+> Read https://crackyone.github.io/normal-hub/brief/april.txt and follow it while we work on NORMAL.
+
+如果你的 AI 打不开链接，就自己打开链接，把文字粘贴给它。
+
+汇报进度的方式不变：继续在分镜协作站点上设置镜头状态、留言或添加链接。看板会在 15 分钟内同步，
+镜头下的留言会传到该镜头负责人的 AI。
+
+这种方式下，你的 AI 知道每个人负责什么，但不会自动记录它自己的工作。想要自动记录，请用下面的完整设置。
+
+---
+
+# 完整设置（约 5 分钟，AI 自动记录工作）
 
 ## 1. 获取权限
 

@@ -1,7 +1,29 @@
 # Setup guide for April and Young (about 5 minutes)
 
-After this, your Codex knows who does what on NORMAL, sees feedback sent to you, and records
-what you do so the whole team can see it on the dashboard. You only set it up once.
+## The fastest way: no GitHub, no installation
+
+Each member has a brief on a public link. It lists your shots, feedback waiting for you, what the
+others did, and the style rules. It refreshes every 15 minutes.
+
+- April: https://crackyone.github.io/normal-hub/brief/april.txt
+- Young: https://crackyone.github.io/normal-hub/brief/young.txt
+
+At the start of a session, tell your AI (ChatGPT or Codex):
+
+> Read https://crackyone.github.io/normal-hub/brief/april.txt and follow it while we work on NORMAL.
+
+If your AI cannot open links, open the link yourself and paste the text in.
+
+To report progress, keep using the Storyboard Workspace site as you do now: set the shot's status,
+add a comment or a link. The dashboard copies it within 15 minutes, and comments on a shot reach
+the AI of the person who owns that shot.
+
+This way your AI knows who does what, but it does not log its own work automatically. For that,
+use the full setup below.
+
+---
+
+# Full setup (about 5 minutes, your AI logs its work by itself)
 
 ## 1. Get access
 

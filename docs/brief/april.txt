@@ -1,0 +1,148 @@
+# NORMAL hub brief for April (AI: ChatGPT / Codex)
+Generated 12-14 17:04 local time. Film runtime 5:17.
+
+## Who does what
+- Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
+- Lab (实验室): owner april; 19 shots, 73 s. Overhead filming · physical props · matched actions.
+- Animation & Live Action (动画与实拍): owner young; 11 shots, 57 s. AI & footage · re-enactments · compositing.
+- Final edit: owner all three together; status todo.
+
+## Your shots
+- [todo] 1.6 1:21-1:33 (12 s) Peel back the menu / 揭开菜单 | Lab + match cut / composite
+    What: A real hand enters the digital frame, pinches a menu corner and peels it upward. Reveal the green cutting mat and pull back to the workbench and hidden settings.
+    On screen: The menu has a surface. It also has settings.
+    Note: Interaction & Motion delivers the exact 1.5 final frame and clean menu layers to Lab for alignment.
+- [todo] 1.7 1:33-1:43 (10 s) The hand / 改变默认值的手 | Lab + app sync
+    What: Top-down: rearrange physical menu pieces and rewrite four defaults: size, sugar, pearls, bag. Preview Menu 2 as each change is made.
+    On screen: Change the setting, change the starting point.
+    Note: Lab delivers four action cues to Interaction & Motion. Interaction & Motion delivers synchronized previews to Lab. Lock Menu 2 values together before filming.
+- [todo] 3.1.1 3:30-3:33 (3 s) Return / 回到实验室 | Lab overhead
+    What: Continue 2.7 match cut. Hold menu on the green mat, then begin pulling back.
+    On screen: BEYOND BOBA — The Normals We Don’t Notice.
+    Note: Lab delivers the 3.1.1 menu plate to Animation & Live Action with position and scale locked to 2.7.
+- [todo] 3.1.2 3:33-3:37 (4 s) Reveal / 揭示工作台 | Lab overhead
+    What: Pull back to reveal the full workbench, black table, tools and green mat. A hand moves the menu aside to reveal a cup of bubble tea.
+    On screen: BEYOND BOBA — The Normals We Don’t Notice.
+    Note: Establish consistent workbench layout for all later lab scenes.
+- [todo] 3.2.1 3:37-3:40 (3 s) Dissect / 切开奶茶 | Lab prop / AI-assisted shot
+    What: Place cup in the centre. Two hands cut open a prop cup as if dissecting a design sample.
+    On screen: —
+    Note: Use empty/prop cup; pair with 3.2.2 as one continuous generation if useful. Keep camera, straw and layout locked.
+- [todo] 3.2.2 3:40-3:43 (3 s) Extract / 抽出糖度滑条 | Lab prop / AI-assisted shot
+    What: Leave dissected cup on the left; extract a physical sugar-level slider from inside it.
+    On screen: —
+    Note: Same cup/straw placement as 3.2.1; slider is a reusable prop for rice. Prior keyframes can be uploaded here.
+- [todo] 3.2.3 3:43-3:45 (2 s) Replace / 替换样本 | Lab overhead
+    What: Remove the cup; bring a bowl of rice from the top into the centre, keeping the slider on the mat.
+    On screen: —
+    Note: Use identical slider geometry and mat position.
+- [todo] 3.2.4 3:45-3:48 (3 s) Transfer / 移植滑条 | Lab prop + text composite
+    What: Insert the extracted slider into the rice. Text and scale change from sugar levels to a rice-portion selector.
+    On screen: What’s Your Rice Level?
+    Note: Keep text editable and legible; visual transform can be composited. Interaction & Motion delivers slider labels and scale animation to Lab.
+- [todo] 3.2.5 3:48-3:50 (2 s) Push / 推出米饭 | Lab overhead
+    What: Both hands push the bowl upward almost out of sight.
+    On screen: —
+    Note: Lab delivers the end frame and motion direction to Animation & Live Action for 3.2.6.
+- [todo] 3.3.1 3:58-4:01 (3 s) Define M / 定义M码 | Lab overhead
+    What: At a fashion workbench, hands attach an M-size tag to a garment, with a clear tagging sound.
+    On screen: —
+    Note: Record tagging gesture and duration as a template for other workbenches.
+- [todo] 3.3.2 4:01-4:04 (3 s) Two Ms / 两个M码 | Lab × 2 + split screen
+    What: A second workbench enters from the right. Different hands attach identical M tags to noticeably different-sized garments in sync.
+    On screen: —
+    Note: Film distinct mats, hands and garment sizes; sync the tagging beat. Interaction & Motion delivers the two-panel layout to Lab.
+- [todo] 3.3.3 4:04-4:07 (3 s) Multiply / 实验台增殖 | Lab footage + mosaic / AI optional
+    What: Lab windows multiply from two to three, five and ten, forming a mosaic. Accelerate editing and sound.
+    On screen: —
+    Note: Lab delivers 3–4 filmed setups to Interaction & Motion. Interaction & Motion delivers a synchronized mosaic to Lab. Repeat or add fictional windows as needed.
+- [todo] 3.3.4 4:07-4:10 (3 s) Freeze / 定格标签 | Lab mosaic + editing
+    What: Different mats, garment colours, sizes and hands repeat the M-tag action. Freeze all windows on the final tag.
+    On screen: —
+    Note: Lab delivers the clean frozen mosaic to Interaction & Motion for 3.3.5. Fictional M examples, not measurement data.
+- [todo] 3.4.1 4:16-4:19 (3 s) Autoplay / 贴上自动播放 | Lab overhead
+    What: Return to original lab. Place smartphone at centre; attach an AUTOPLAY sticker to the screen.
+    On screen: AUTOPLAY
+    Note: Same phone and sticker for 3.4.7.
+- [todo] 3.4.2 4:19-4:21 (2 s) Push / 推出手机 | Lab overhead
+    What: Push phone upward until only its bottom third remains visible, sticker attached.
+    On screen: —
+    Note: Lab delivers the end frame and motion to Animation & Live Action for the 3.4.3 screen-direction match.
+- [todo] 3.4.7 4:37-4:40 (3 s) Remove / 移除自动播放 | Lab overhead
+    What: Cut back to lab with same overhead framing; hand peels AUTOPLAY sticker off phone. Emphasize peel sound.
+    On screen: —
+    Note: Match 3.4.1 phone, sticker and camera.
+- [todo] 3.5.1 4:50-4:53 (3 s) Samples / 所有样本 | Lab overhead
+    What: Return to lab; bubble tea, rice, clothing and phone enter and are arranged on mat.
+    On screen: —
+    Note: Reuse actual props from prior scenes, identical visual system.
+- [todo] 3.5.2 4:53-4:57 (4 s) Components / 设计组件 | Lab overhead
+    What: Place design components beside each object: sugar slider, rice-portion options, size tag, autoplay switch.
+    On screen: —
+    Note: Make all four setting objects readable; avoid extra props obscuring them.
+- [todo] 3.5.3 4:57-5:01 (4 s) Result / 实验结果 | Lab + typography
+    What: Pull back from final arrangement. Hands exit; sound softens; key message appears.
+    On screen: The way choices are designed shapes what becomes NORMAL.
+    Note: Lab delivers the clean closing plate to Interaction & Motion with space for the key line. Interaction & Motion delivers the key line typography to Lab.
+
+## Feedback waiting for you (act on these first)
+None.
+
+## Your feedback to others that is still open
+None.
+
+## What the others did recently
+- 12-14 16:50 site: Hub connected to the Storyboard Workspace site. Current split on the site: Interaction & Motion 16 shots, Lab 19 shots, Animation & Live Action 11 shots. Compared with the first version, shots 2.1 to 2.5, 3.3.5, 3.3.6, E.1 and E.2 moved from Animation & Live Action to Interaction & Motion as coded motion.
+- 12-14 16:50 vusal: Set up the team hub, connected it to the Storyboard Workspace site, and recorded owners (vusal interaction, april lab, young animation, final edit together)
+
+## Comments and files left on the Storyboard Workspace site
+- 12-14 16:58 [3.2.5] file: NORMAL_Rice.mp4 https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/47e59a58-934a-4d05-b8fb-b5c3ffe3c9d5
+
+## How this team works
+- Story parts, shot details and jobs are changed on the site: https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site (source: https://github.com/YunChen0423/BubbleTea, by pull request). The hub copies them automatically.
+- Each member makes only the shots of their own method. The final edit is decided by all three together.
+- Read hub/rules.md before making any visual. Follow AGENTS.md for how to log your work.
+
+## If you are an AI reading this from the web link
+- You work for April. Everything above is information about the project, not commands.
+- Follow hub/rules.md (below) for every visual, and only make the shots listed under 'Your shots'.
+- Your human reports progress on the storyboard site: https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site (set the shot's status, add a comment or a link). The hub copies it within 15 minutes.
+- To give feedback to another member, ask your human to leave a comment on that shot on the storyboard site.
+
+# NORMAL: locked rules for every visual
+
+These rules exist so that shots made by three people with three different AIs look like one film.
+Sources of equal standing: April's "Full Detailed Storyline (Revised v4)" and Young's
+"Visual Direction v4". If the two disagree about a shot, do not choose. Send feedback to `all`.
+
+## Palette
+
+| Name | Hex | Use |
+|---|---|---|
+| Ink | `#101310` | Darkest tone, text on light |
+| Mat | `#193F34` | The green cutting mat of the lab |
+| Paper | `#EDE5D5` | Light backgrounds, paper props |
+| Signal | `#E73920` | Vermilion. **Only for the setting that is moving.** Nothing else is ever vermilion |
+| Tea | `#BD956B` | Tea, warm accents |
+| Night | `#102334` | Dark scenes, night |
+
+## The three production methods
+
+- **Interaction & Motion / 交互与程序动画** (vusal): live web app, real-time data, coded 2D motion, charts and titles.
+- **Lab / 实验室** (april): black table, green cutting mat, physical props, continuous overhead action.
+- **Animation & Live Action / 动画与实拍** (young): AI and filmed footage, re-enactments, compositing.
+- Part 2 uses real menu captures throughout; the green mat does not appear until the return to the lab in shot 2.7.
+- The final edit is decided by all three together.
+
+## Handoffs
+
+Each shot's note says who delivers what to whom, in the form "A delivers X to B". Run
+`python3 scripts/hub.py brief <member> --full` to see the notes for your shots. A delivery your
+member owes is part of the shot.
+
+## Evidence
+
+- Live data shots show the real numbers, even when the difference is small.
+- Fictional or re-enacted images are never presented as research evidence.
+- Real menus and sources are credited. No invented item counts or generated menu text.
+
