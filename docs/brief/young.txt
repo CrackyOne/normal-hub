@@ -55,7 +55,7 @@ Generated 12-14 17:35 local time. Film runtime 5:17.
 
 ## Team goal
 Until next lesson: add something (visuals, files, progress) to 5 of your own shots.
-Progress: 1 of 5 (shots with something added: 1.1).
+Progress: 0 of 5 (nothing added to any shot yet).
 A shot counts once it has a status beyond todo, a logged step, or a file or link on the storyboard site.
 
 ## Feedback waiting for you (act on these first)

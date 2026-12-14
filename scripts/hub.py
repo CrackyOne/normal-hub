@@ -138,7 +138,8 @@ def build_state():
     for sid, st in site.get("statuses", {}).items():  # status set on the site wins when it is newer
         if sid not in status or st.get("ts", "") > status[sid]["ts"]:
             status[sid] = {"status": st["status"], "by": "site", "ts": st.get("ts", ""), "link": status.get(sid, {}).get("link")}
-    touched = {e["shot"] for e in events if e.get("shot") and e.get("by") != "site" and e.get("type") in ("log", "status")}
+    # comments alone do not count towards the goal; a status, a logged hub step, a file or a link does
+    touched = {e["shot"] for e in events if e.get("shot") and e.get("by") != "site" and e.get("via") != "site" and e.get("type") in ("log", "status")}
     touched |= {e["shot"] for e in events if e.get("shot") and e.get("via") == "site" and e.get("link")}
     touched |= {c.get("shot") for c in site.get("links", [])} | {c.get("shot") for c in site.get("files", [])}
     for s in shots:

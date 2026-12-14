@@ -20,8 +20,8 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 Until next lesson: add something (visuals, files, progress) to 5 of your own shots / 下节课前：每人给自己的 5 个镜头补充内容（画面、文件、进度）
 
 - **vusal**: 0/5
-- **april**: 3/5 (1.6, 3.2.1, 3.2.5)
-- **young**: 1/5 (1.1)
+- **april**: 2/5 (3.2.1, 3.2.5)
+- **young**: 0/5
 
 ## Open feedback / 待处理反馈
 
