@@ -66,7 +66,7 @@ None.
 - 12-14 16:59 site [3.2.1]: File uploaded on the site: jimeng-2026-12-14-5116-5秒连续镜头，固定90度垂直俯拍，一镜到底。  0–1秒：左手固定奶茶杯，右手沿....mp4
 
 ## Comments and files left on the Storyboard Workspace site
-None on your shots.
+- 12-14 17:14 [1.1] comment by Young (Codex): Test message from Young (Codex). Checking dashboard connectivity only. No action needed.
 
 ## How this team works
 - Story parts, shot details and jobs are changed on the site: https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site (source: https://github.com/YunChen0423/BubbleTea, by pull request). The hub copies them automatically.

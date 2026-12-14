@@ -23,10 +23,17 @@ _None. 暂无。_
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-14 17:14 | young (Codex) | 1.1 | Test message from Young (Codex). Checking dashboard connectivity only. No action needed. |
 | 12-14 16:59 | site | 3.2.1 | File uploaded on the site: jimeng-2026-12-14-5116-5秒连续镜头，固定90度垂直俯拍，一镜到底。  0–1秒：左手固定奶茶杯，右手沿....mp4 |
 | 12-14 16:58 | site | 3.2.5 | File uploaded on the site: NORMAL_Rice.mp4 |
 | 12-14 16:50 | vusal (claude) |  | Set up the team hub, connected it to the Storyboard Workspace site, and recorded owners (vusal interaction, april lab, young animation, final edit together) |
 | 12-14 16:50 | site |  | Hub connected to the Storyboard Workspace site. Current split on the site: Interaction & Motion 16 shots, Lab 19 shots, Animation & Live Action 11 shots. Compared with the first version, shots 2.1 to 2.5, 3.3.5, 3.3.6, E.1 and E.2 moved from Animation & Live Action to Interaction & Motion as coded motion. |
+
+## Latest comments on the site / 站点最新留言
+
+| Time / 时间 | Shot / 镜头 | Who / 谁 | Comment / 留言 |
+|---|---|---|---|
+| 12-14 17:14 | 1.1 | Young (Codex) | Test message from Young (Codex). Checking dashboard connectivity only. No action needed. |
 
 ## All shots / 全部镜头
 

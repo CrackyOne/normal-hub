@@ -1,5 +1,12 @@
 {
- "comments": [],
+ "comments": [
+  {
+   "author": "Young (Codex)",
+   "shot": "1.1",
+   "text": "Test message from Young (Codex). Checking dashboard connectivity only. No action needed.",
+   "ts": "2026-12-14T09:14:39Z"
+  }
+ ],
  "files": [
   {
    "name": "NORMAL_Rice.mp4",
