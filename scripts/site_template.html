@@ -372,6 +372,7 @@ function renderActivity(){
     m.appendChild(av(e.by,true));m.appendChild(el('b',null,who(e.by)));if(e.ai)m.appendChild(el('span',null,e.ai));
     if(e.shot)m.appendChild(el('span','tag',e.shot));m.appendChild(el('span',null,when(e.ts)));
     li.appendChild(m);var body=el('div');if(e.type==='status'){var d=el('span','dot');d.setAttribute('data-s',e.status);body.appendChild(d);body.appendChild(document.createTextNode(T[lang][e.status]||e.status))}else body.textContent=describe(e);
+    var ln=safeLink(e.link,t('open'));if(ln){body.appendChild(document.createTextNode(' · '));body.appendChild(ln)}
     li.appendChild(body);ul.appendChild(li)});
   box.appendChild(ul);
 }

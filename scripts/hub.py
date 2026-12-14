@@ -112,6 +112,29 @@ def build_state():
         elif t == "resolve" and e.get("id") in feedback:
             feedback[e["id"]].update(open=False, reply=e.get("msg"), resolved_by=e["by"], resolved_ts=e["ts"])
     site = load_site_board()
+    # things people (or their AIs) left on the storyboard site become activity too
+    def site_by(author):
+        low = str(author or "").lower()
+        for m in team["members"]:
+            if low.startswith(m) or m in low.split():
+                return m
+        return "site"
+    known = {x["id"] for x in shots}
+    for c in site.get("comments", []):
+        who_ = site_by(c.get("author"))
+        label = "" if who_ != "site" or not c.get("author") else f"{c['author']}: "
+        events.append({"ts": c.get("ts", ""), "by": who_, "type": "log", "via": "site", "ai": _ai_of(c.get("author")),
+                       "shot": c.get("shot") if c.get("shot") in known else None, "msg": label + str(c.get("text", ""))})
+    for kind in ("links", "files"):
+        for c in site.get(kind, []):
+            events.append({"ts": c.get("ts", ""), "by": "site", "type": "log", "via": "site",
+                           "shot": c.get("shot") if c.get("shot") in known else None,
+                           "msg": ("Link added on the site: " if kind == "links" else "File uploaded on the site: ") + str(c.get("name", ""))[:120],
+                           "link": c.get("url")})
+    for sid, st in site.get("statuses", {}).items():
+        if sid in known:
+            events.append({"ts": st.get("ts", ""), "by": "site", "type": "status", "via": "site", "shot": sid, "status": st["status"]})
+    events.sort(key=lambda e: e.get("ts", ""))
     for sid, st in site.get("statuses", {}).items():  # status set on the site wins when it is newer
         if sid not in status or st.get("ts", "") > status[sid]["ts"]:
             status[sid] = {"status": st["status"], "by": "site", "ts": st.get("ts", ""), "link": status.get(sid, {}).get("link")}
@@ -127,6 +150,11 @@ def build_state():
         st = status.get(t["id"], {})
         tasks.append({**t, "owner": task_owner.get(t["id"]), "status": st.get("status", "todo"), "link": st.get("link")})
     return team, shots, events, owners, tasks, feedback
+
+
+def _ai_of(author):
+    a = str(author or "")
+    return a[a.find("(") + 1:a.rfind(")")] if "(" in a and a.rfind(")") > a.find("(") else None
 
 
 def describe(e):
@@ -394,7 +422,7 @@ def build_site(team, shots, events, owners, tasks, feedback):
                   {"id": "E", "en": "Close", "zh": "片尾"}],
         "shots": [{k: s.get(k) for k in keep} for s in shots],
         "feedback": [{k: f.get(k) for k in ("id", "by", "to", "shot", "msg", "ts")} for f in feedback.values() if f["open"]],
-        "events": [{k: e.get(k) for k in ("ts", "by", "type", "shot", "msg", "status", "to", "member", "method", "ai") if e.get(k)}
+        "events": [{k: e.get(k) for k in ("ts", "by", "type", "shot", "msg", "status", "to", "member", "method", "ai", "link", "via") if e.get(k)}
                    for e in events[-60:][::-1]],
     }
     blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
