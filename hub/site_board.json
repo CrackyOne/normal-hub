@@ -1,7 +1,19 @@
 {
  "comments": [],
- "files": [],
+ "files": [
+  {
+   "name": "NORMAL_Rice.mp4",
+   "shot": "3.2.5",
+   "ts": "2026-12-14T08:58:05Z",
+   "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/47e59a58-934a-4d05-b8fb-b5c3ffe3c9d5"
+  }
+ ],
  "links": [],
- "notes": {},
+ "notes": {
+  "team1.3": {
+   "text": "I",
+   "ts": "2026-12-14T08:57:07Z"
+  }
+ },
  "statuses": {}
 }
