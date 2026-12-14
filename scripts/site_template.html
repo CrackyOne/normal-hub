@@ -105,6 +105,11 @@ main{max-width:1440px;margin:0 auto;padding:16px 20px 40px;display:grid;grid-tem
 .load small{color:var(--muted);font-size:.75rem;display:block}
 .load .bar{height:14px;border-radius:4px;margin-top:10px;min-width:40px}
 .load .l{display:flex;gap:10px;align-items:center}
+.goalline{margin:0 0 12px;font-size:.8125rem;color:var(--muted);max-width:60ch}
+.pips{display:flex;align-items:center;gap:5px;margin-top:9px;font-size:.75rem;color:var(--muted)}
+.pips i{width:16px;height:16px;border-radius:50%;border:1.5px solid var(--todo)}
+.pips i.on{background:var(--tea);border-color:var(--tea)}
+.pips span{margin-left:6px}
 .load .bar + small{margin-top:7px}
 
 .list{list-style:none;margin:0;padding:0}
@@ -187,7 +192,7 @@ footer{grid-column:span 12;color:var(--muted);font-size:.8125rem;max-width:80ch;
 var D=JSON.parse(document.getElementById('data').textContent);
 var TOTAL=D.shots.reduce(function(n,s){return n+s.seconds},0);
 var T={
- en:{hub:'Team hub',site:'Storyboard site',guide:'How to join',tracksTitle:'Film timeline',navTimeline:'Timeline',navPeople:'Team',loadTitle:'Team workload by screen time',nowTitle:'In production and in review',kFinished:'Finished',kDoing:'In production',kReview:'In review',kFeedback:'Open feedback',kLast:'Last activity',noLast:'Nothing yet',noNow:'Nothing is in production yet. A shot appears here when its owner starts it.',brief:'AI brief',
+ en:{hub:'Team hub',site:'Storyboard site',guide:'How to join',tracksTitle:'Film timeline',navTimeline:'Timeline',navPeople:'Team',loadTitle:'Team: workload and goal',nowTitle:'In production and in review',kFinished:'Finished',kDoing:'In production',kReview:'In review',kFeedback:'Open feedback',goal:'Goal',kLast:'Last activity',noLast:'Nothing yet',noNow:'Nothing is in production yet. A shot appears here when its owner starts it.',brief:'AI brief',
   tracksSub:'One block per shot, as wide as its screen time. Select a block to read it.',
   feedbackTitle:'Open feedback',activityTitle:'Latest activity',shotsTitle:'All shots',
   todo:'To do',doing:'In production',review:'In review',done:'Done',
@@ -201,7 +206,7 @@ var T={
   owner:'Owner',status:'Status',result:'Result',siteNote:'Note on the site',edit:'Final edit',together:'all three together',
   foot:'Story parts and jobs are changed on the storyboard site. This page copies them every 15 minutes and adds what each member\'s AI logged. Nothing can be edited here.',
   noRows:'No shots match these filters.',site_:'site',min:' min ago',h:' h ago',now:'just now'},
- zh:{hub:'团队中心',site:'分镜协作站点',guide:'如何加入',tracksTitle:'全片时间轴',navTimeline:'时间轴',navPeople:'团队',loadTitle:'团队工作量（按时长）',nowTitle:'制作中与待审核',kFinished:'已完成',kDoing:'制作中',kReview:'待审核',kFeedback:'待处理反馈',kLast:'最近动态',noLast:'暂无',noNow:'还没有镜头在制作中。负责人开始制作后会显示在这里。',brief:'AI 简报',
+ zh:{hub:'团队中心',site:'分镜协作站点',guide:'如何加入',tracksTitle:'全片时间轴',navTimeline:'时间轴',navPeople:'团队',loadTitle:'团队：工作量与目标',nowTitle:'制作中与待审核',kFinished:'已完成',kDoing:'制作中',kReview:'待审核',kFeedback:'待处理反馈',goal:'目标',kLast:'最近动态',noLast:'暂无',noNow:'还没有镜头在制作中。负责人开始制作后会显示在这里。',brief:'AI 简报',
   tracksSub:'每个色块是一个镜头，宽度等于时长。点击查看。',
   feedbackTitle:'待处理反馈',activityTitle:'最新动态',shotsTitle:'全部镜头',
   todo:'未开始',doing:'制作中',review:'待审核',done:'已完成',
@@ -321,6 +326,7 @@ function show(id){
 
 function renderLoad(){
   var box=document.getElementById('load');box.textContent='';
+  if(D.goal)box.appendChild(el('p','goalline',(lang==='zh'&&D.goal.title_zh?D.goal.title_zh:D.goal.title)+(D.goal.due?' · '+D.goal.due:'')));
   var maxSec=Math.max.apply(null,Object.keys(D.methods).map(function(k){return D.shots.filter(function(s){return s.method===k}).reduce(function(n,s){return n+s.seconds},0)}));
   Object.keys(D.methods).forEach(function(k){
     var ss=D.shots.filter(function(s){return s.method===k});var sec=ss.reduce(function(n,s){return n+s.seconds},0);
@@ -331,6 +337,8 @@ function renderLoad(){
     var bar=el('div','bar');bar.style.width=(100*sec/maxSec)+'%';['done','review','doing'].forEach(function(st){var b=el('i');b.setAttribute('data-s',st);
       b.style.width=(sec?100*ss.filter(function(s){return s.status===st}).reduce(function(n,s){return n+s.seconds},0)/sec:0)+'%';bar.appendChild(b)});
     d.appendChild(bar);
+    if(D.goal){var got=ss.filter(function(s){return s.touched});var pp=el('div','pips');for(var n=0;n<D.goal.per_member;n++){pp.appendChild(el('i',n<got.length?'on':null))}
+      pp.appendChild(el('span',null,t('goal')+' '+Math.min(got.length,D.goal.per_member)+'/'+D.goal.per_member+(got.length?' · '+got.map(function(s){return s.id}).join(', '):'')));d.appendChild(pp)}
     var dn=ss.filter(function(s){return s.status==='done'}).length;
     d.appendChild(el('small',null,ss.length+' '+t('shots')+' · '+sec+' s · '+t('done')+' '+dn+'/'+ss.length));
     if(D.pages&&M(k).owner){var a=safeLink(D.pages+'brief/'+M(k).owner+'.txt',t('brief'));if(a){var sm=el('small');sm.appendChild(a);d.appendChild(sm)}}

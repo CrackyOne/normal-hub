@@ -15,6 +15,14 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 | **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 11 todo |
 | **Final edit** 最终剪辑 | all three together | | | todo |
 
+## Goal / 目标
+
+Until next lesson: add something (visuals, files, progress) to 5 of your own shots / 下节课前：每人给自己的 5 个镜头补充内容（画面、文件、进度）
+
+- **vusal**: 0/5
+- **april**: 3/5 (1.6, 3.2.1, 3.2.5)
+- **young**: 1/5 (1.1)
+
 ## Open feedback / 待处理反馈
 
 _None. 暂无。_

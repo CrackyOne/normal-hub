@@ -1,5 +1,5 @@
 # NORMAL hub brief for Young (AI: ChatGPT / Codex)
-Generated 12-14 17:24 local time. Film runtime 5:17.
+Generated 12-14 17:35 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -52,6 +52,11 @@ Generated 12-14 17:24 local time. Film runtime 5:17.
     What: Return to side-by-side worlds. Both clocks advance to 05:00. World A is still watching; World B is asleep.
     On screen: Same person. Different settings.
     Note: Hypothetical paths, not causal evidence that disabling autoplay improves sleep. Interaction & Motion delivers paired clocks and split layout to Animation & Live Action.
+
+## Team goal
+Until next lesson: add something (visuals, files, progress) to 5 of your own shots.
+Progress: 1 of 5 (shots with something added: 1.1).
+A shot counts once it has a status beyond todo, a logged step, or a file or link on the storyboard site.
 
 ## Feedback waiting for you (act on these first)
 None.

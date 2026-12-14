@@ -1,5 +1,5 @@
 # NORMAL hub brief for Vusal (Luesedem) (AI: Claude)
-Generated 12-14 17:24 local time. Film runtime 5:17.
+Generated 12-14 17:35 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -72,6 +72,11 @@ Generated 12-14 17:24 local time. Film runtime 5:17.
     What: Display team, research and material sources. Phones show sources.
     On screen: Team · Research · Materials
     Note: Interaction & Motion syncs phone sources and delivers rolling credits to Animation & Live Action. Check citations, credits and permissions. NUS remains pending.
+
+## Team goal
+Until next lesson: add something (visuals, files, progress) to 5 of your own shots.
+Progress: 0 of 5 (nothing added to any shot yet).
+A shot counts once it has a status beyond todo, a logged step, or a file or link on the storyboard site.
 
 ## Feedback waiting for you (act on these first)
 None.

@@ -60,5 +60,11 @@
     "source_raw_url": "https://raw.githubusercontent.com/YunChen0423/BubbleTea/main/worker/board.html"
   },
   "hub_repository": "https://github.com/CrackyOne/normal-hub",
-  "dashboard_url": "https://crackyone.github.io/normal-hub/"
+  "dashboard_url": "https://crackyone.github.io/normal-hub/",
+  "goal": {
+    "title": "Until next lesson: add something (visuals, files, progress) to 5 of your own shots",
+    "title_zh": "下节课前：每人给自己的 5 个镜头补充内容（画面、文件、进度）",
+    "per_member": 5,
+    "due": null
+  }
 }

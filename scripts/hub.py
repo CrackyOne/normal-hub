@@ -138,9 +138,13 @@ def build_state():
     for sid, st in site.get("statuses", {}).items():  # status set on the site wins when it is newer
         if sid not in status or st.get("ts", "") > status[sid]["ts"]:
             status[sid] = {"status": st["status"], "by": "site", "ts": st.get("ts", ""), "link": status.get(sid, {}).get("link")}
+    touched = {e["shot"] for e in events if e.get("shot") and e.get("by") != "site" and e.get("type") in ("log", "status")}
+    touched |= {e["shot"] for e in events if e.get("shot") and e.get("via") == "site" and e.get("link")}
+    touched |= {c.get("shot") for c in site.get("links", [])} | {c.get("shot") for c in site.get("files", [])}
     for s in shots:
         s["owner"] = owners.get(s["method"])
         s["site_note"] = site.get("notes", {}).get(s["id"], {}).get("text")
+        s["touched"] = s["id"] in touched or status.get(s["id"], {}).get("status", "todo") != "todo"
         st = status.get(s["id"], {})
         s["status"] = st.get("status", "todo")
         s["link"] = st.get("link")
@@ -211,6 +215,13 @@ def cmd_brief(a):
     for t in tasks:
         if t["owner"] == me:
             P(f"- [{t['status']}] {t['id']} {t['title']}")
+    goal = team.get("goal")
+    if goal and my_methods:
+        got = [x["id"] for x in shots if x["method"] in my_methods and x.get("touched")]
+        P(f"\n## Team goal\n{goal['title']}" + (f" (due {goal['due']})" if goal.get("due") else "") + ".")
+        P(f"Progress: {min(len(got), goal['per_member'])} of {goal['per_member']}"
+          + (f" (shots with something added: {', '.join(got)})" if got else " (nothing added to any shot yet)") + ".")
+        P("A shot counts once it has a status beyond todo, a logged step, or a file or link on the storyboard site.")
     P("\n## Feedback waiting for you (act on these first)")
     mine = [f for f in feedback.values() if f["open"] and f.get("to") in (me, "all")]
     if not mine:
@@ -343,6 +354,12 @@ def cmd_build(a):
     for t in tasks:
         L.append(f"| **{t['title']}** {t.get('title_zh', '')} | {t['owner'] or '_not agreed yet / 待定_'} | | | {t['status']} |")
 
+    goal = team.get("goal")
+    if goal:
+        L.append(f"\n## Goal / 目标\n\n{goal['title']} / {goal.get('title_zh', '')}\n")
+        for k, m in team["methods"].items():
+            got = [x["id"] for x in shots if x["method"] == k and x.get("touched")]
+            L.append(f"- **{owners[k] or m['name']}**: {min(len(got), goal['per_member'])}/{goal['per_member']}" + (f" ({', '.join(got)})" if got else ""))
     L.append("\n## Open feedback / 待处理反馈\n")
     openf = [f for f in feedback.values() if f["open"]]
     if not openf:
@@ -406,7 +423,7 @@ def build_site(team, shots, events, owners, tasks, feedback):
     template = (ROOT / "scripts" / "site_template.html").read_text(encoding="utf-8")
     methods = {k: {**m, "owner": owners.get(k)} for k, m in team["methods"].items()}
     keep = ("id", "part", "start", "end", "seconds", "method", "title", "title_zh", "desc", "desc_zh",
-            "screen_text", "phone", "technique", "note", "note_zh", "owner", "status", "link", "site_note")
+            "screen_text", "phone", "technique", "note", "note_zh", "owner", "status", "link", "site_note", "touched")
     data = {
         "generated": now_iso(),
         "runtime": team["runtime"],
@@ -416,6 +433,7 @@ def build_site(team, shots, events, owners, tasks, feedback):
         "members": {k: {"name": v["name"], "ai": v["ai"]} for k, v in team["members"].items()},
         "methods": methods,
         "statuses": team["statuses"],
+        "goal": team.get("goal"),
         "parts": [{"id": "1", "en": "Part 1 · The normal of a cup", "zh": "Part 1 · 一杯奶茶的正常"},
                   {"id": "2", "en": "Part 2 · The normal of a place", "zh": "Part 2 · 一个地方的正常"},
                   {"id": "3", "en": "Part 3 · Beyond Boba", "zh": "Part 3 · 不止奶茶"},
