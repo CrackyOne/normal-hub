@@ -5,35 +5,38 @@
   "members": {
     "vusal": {
       "name": "Vusal (Luesedem)",
-      "ai": "Claude"
+      "ai": "Claude",
+      "github": "CrackyOne"
     },
     "april": {
       "name": "April",
-      "ai": "ChatGPT / Codex"
+      "ai": "ChatGPT / Codex",
+      "github": "YunChen0423"
     },
     "young": {
       "name": "Young",
-      "ai": "ChatGPT / Codex"
+      "ai": "ChatGPT / Codex",
+      "github": "jamessaleem250-dotcom"
     }
   },
   "methods": {
     "interaction": {
-      "name": "Interaction",
-      "name_zh": "交互",
-      "what": "Live web app, real-time data, phone and big-screen sync",
-      "owner": null
+      "name": "Interaction & Motion",
+      "name_zh": "交互与程序动画",
+      "what": "Live app · coded 2D motion · charts & titles",
+      "owner": "vusal"
     },
     "lab": {
       "name": "Lab",
       "name_zh": "实验室",
-      "what": "Workbench, physical props, continuous overhead action",
-      "owner": null
+      "what": "Overhead filming · physical props · matched actions",
+      "owner": "april"
     },
     "animation": {
       "name": "Animation & Live Action",
       "name_zh": "动画与实拍",
-      "what": "Motion graphics, data graphics, re-enactments, AI macro, typography",
-      "owner": null
+      "what": "AI & footage · re-enactments · compositing",
+      "owner": "young"
     }
   },
   "extra_tasks": [
@@ -41,7 +44,7 @@
       "id": "EDIT",
       "title": "Final edit",
       "title_zh": "最终剪辑",
-      "owner": null
+      "owner": "all three together"
     }
   ],
   "statuses": [
@@ -49,5 +52,11 @@
     "doing",
     "review",
     "done"
-  ]
+  ],
+  "site": {
+    "name": "NORMAL Storyboard Workspace",
+    "live_url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site",
+    "repository": "https://github.com/YunChen0423/BubbleTea",
+    "source_raw_url": "https://raw.githubusercontent.com/YunChen0423/BubbleTea/main/worker/board.html"
+  }
 }

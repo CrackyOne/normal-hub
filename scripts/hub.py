@@ -44,6 +44,13 @@ def load_events():
     return out
 
 
+def load_site_board():
+    try:
+        return json.loads((HUB / "site_board.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {"statuses": {}, "notes": {}, "comments": [], "links": [], "files": []}
+
+
 def now_iso():
     return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -103,8 +110,13 @@ def build_state():
             feedback[e["id"]] = {**e, "open": True, "reply": None}
         elif t == "resolve" and e.get("id") in feedback:
             feedback[e["id"]].update(open=False, reply=e.get("msg"), resolved_by=e["by"], resolved_ts=e["ts"])
+    site = load_site_board()
+    for sid, st in site.get("statuses", {}).items():  # status set on the site wins when it is newer
+        if sid not in status or st.get("ts", "") > status[sid]["ts"]:
+            status[sid] = {"status": st["status"], "by": "site", "ts": st.get("ts", ""), "link": status.get(sid, {}).get("link")}
     for s in shots:
         s["owner"] = owners.get(s["method"])
+        s["site_note"] = site.get("notes", {}).get(s["id"], {}).get("text")
         st = status.get(s["id"], {})
         s["status"] = st.get("status", "todo")
         s["link"] = st.get("link")
@@ -188,8 +200,26 @@ def cmd_brief(a):
         P("Nothing logged yet.")
     for e in others:
         P(f"- {local(e['ts'], team)} {e['by']}" + (f" [{e['shot']}]" if e.get("shot") else "") + f": {describe(e)}")
-    P("\n## Rules")
-    P("Read hub/rules.md before making any visual. Follow AGENTS.md for how to log your work.")
+    site = load_site_board()
+    mine_ids = {s["id"] for s in shots if s["method"] in my_methods}
+    P("\n## Comments and files left on the Storyboard Workspace site")
+    items = [("comment", c) for c in site.get("comments", [])] + [("link", c) for c in site.get("links", [])] \
+        + [("file", c) for c in site.get("files", [])]
+    items.sort(key=lambda x: x[1].get("ts", ""))
+    items = [i for i in items if i[1].get("shot") in mine_ids][-10:] if not a.all_site else items[-30:]
+    if not items:
+        P("None on your shots." if not a.all_site else "None.")
+    for kind, c in items:
+        body = c.get("text") or f"{c.get('name', '')} {c.get('url', '')}"
+        P(f"- {local(c.get('ts'), team)} [{c.get('shot')}] {kind}" + (f" by {c['author']}" if c.get("author") else "") + f": {body}")
+    for s in shots:
+        if s["id"] in mine_ids and s.get("site_note"):
+            P(f"- note on [{s['id']}]: {s['site_note']}")
+    P("\n## How this team works")
+    P(f"- Story parts, shot details and jobs are changed on the site: {team['site']['live_url']} "
+      f"(source: {team['site']['repository']}, by pull request). The hub copies them automatically.")
+    P("- Each member makes only the shots of their own method. The final edit is decided by all three together.")
+    P("- Read hub/rules.md before making any visual. Follow AGENTS.md for how to log your work.")
 
 
 def cmd_log(a):
@@ -269,6 +299,8 @@ def cmd_build(a):
     L.append(f"**Film progress by screen time / 全片进度（按时长）:** `{bar(done, total, 30)}` "
              f"{mmss(done)} of {mmss(total)} done ({round(100 * done / total)}%)\n")
 
+    L.append(f"Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点]({team['site']['live_url']}). "
+             "This hub copies shots, statuses and comments from it every few minutes.\n")
     L.append("## Who does what / 分工\n")
     L.append("| Method / 小组 | Owner / 负责人 | Screen time / 时长 | Shots / 镜头 | Progress by seconds / 进度 |")
     L.append("|---|---|---|---|---|")
@@ -303,6 +335,14 @@ def cmd_build(a):
             L.append(f"| {local(e['ts'], team)} | {e['by']}" + (f" ({e['ai']})" if e.get("ai") else "")
                      + f" | {e.get('shot') or ''} | {cell(describe(e))} |")
 
+    site = load_site_board()
+    sc = sorted(site.get("comments", []), key=lambda c: c.get("ts", ""))[-10:][::-1]
+    if sc:
+        L.append("\n## Latest comments on the site / 站点最新留言\n")
+        L.append("| Time / 时间 | Shot / 镜头 | Who / 谁 | Comment / 留言 |")
+        L.append("|---|---|---|---|")
+        for c in sc:
+            L.append(f"| {local(c.get('ts'), team)} | {c.get('shot', '')} | {cell(c.get('author', ''))} | {cell(c.get('text', ''))} |")
     L.append("\n## All shots / 全部镜头\n")
     icon = {"todo": "⬜ todo", "doing": "🟦 doing", "review": "🟨 review", "done": "✅ done"}
     parts = {"1": "Part 1 · The normal of a cup", "2": "Part 2 · The normal of a place",
@@ -366,6 +406,7 @@ def main():
     s.add_argument("member")
     s.add_argument("--full", action="store_true", help="include full shot descriptions")
     s.add_argument("--recent", type=int, default=15)
+    s.add_argument("--all-site", action="store_true", help="show site comments for every shot, not only yours")
     s.set_defaults(fn=cmd_brief)
 
     s = sub.add_parser("log", help="record one thing that was done")
