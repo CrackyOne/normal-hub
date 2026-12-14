@@ -10,8 +10,7 @@ what you do so the whole team can see it on the dashboard. You only set it up on
 3. Vusal invites you. Accept the invitation from the email GitHub sends, or at
    [github.com/notifications](https://github.com/notifications).
 
-You can already open the dashboard in your browser now: open the repository and click
-`DASHBOARD.md`.
+The dashboard is at https://crackyone.github.io/normal-hub/ and needs no account to view.
 
 ## 2. Connect your Codex (choose A or B)
 

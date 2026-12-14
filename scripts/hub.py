@@ -10,6 +10,7 @@ Standard library only. Run from anywhere:  python3 scripts/hub.py <command> ...
 import argparse
 import datetime as dt
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -256,7 +257,7 @@ def cmd_feedback(a):
     to = a.to.lower()
     if to != "all":
         to = member(team, to)
-    fid = "F-" + dt.datetime.now(dt.timezone.utc).strftime("%m%d-%H%M%S") + "-" + who
+    fid = "F-" + dt.datetime.now(dt.timezone.utc).strftime("%m%d-%H%M%S") + "-" + who + "-" + os.urandom(2).hex()
     e = {"type": "feedback", "id": fid, "to": to, "msg": a.message}
     sid = check_shot(team, a.shot)
     if sid:
@@ -369,6 +370,38 @@ def cmd_build(a):
         L.append("")
     (ROOT / "DASHBOARD.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print("DASHBOARD.md rebuilt.")
+    build_site(team, shots, events, owners, tasks, feedback)
+
+
+def build_site(team, shots, events, owners, tasks, feedback):
+    """Write docs/index.html: the visual dashboard, one self-contained file."""
+    template = (ROOT / "scripts" / "site_template.html").read_text(encoding="utf-8")
+    methods = {k: {**m, "owner": owners.get(k)} for k, m in team["methods"].items()}
+    keep = ("id", "part", "start", "end", "seconds", "method", "title", "title_zh", "desc", "desc_zh",
+            "screen_text", "phone", "technique", "note", "note_zh", "owner", "status", "link", "site_note")
+    data = {
+        "generated": now_iso(),
+        "runtime": team["runtime"],
+        "repo": team.get("hub_repository", ""),
+        "site": {"live_url": team["site"]["live_url"]},
+        "members": {k: {"name": v["name"], "ai": v["ai"]} for k, v in team["members"].items()},
+        "methods": methods,
+        "statuses": team["statuses"],
+        "parts": [{"id": "1", "en": "Part 1 · The normal of a cup", "zh": "Part 1 · 一杯奶茶的正常"},
+                  {"id": "2", "en": "Part 2 · The normal of a place", "zh": "Part 2 · 一个地方的正常"},
+                  {"id": "3", "en": "Part 3 · Beyond Boba", "zh": "Part 3 · 不止奶茶"},
+                  {"id": "E", "en": "Close", "zh": "片尾"}],
+        "shots": [{k: s.get(k) for k in keep} for s in shots],
+        "feedback": [{k: f.get(k) for k in ("id", "by", "to", "shot", "msg", "ts")} for f in feedback.values() if f["open"]],
+        "events": [{k: e.get(k) for k in ("ts", "by", "type", "shot", "msg", "status", "to", "member", "method", "ai") if e.get(k)}
+                   for e in events[-60:][::-1]],
+    }
+    blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+    out = ROOT / "docs"
+    out.mkdir(exist_ok=True)
+    (out / "index.html").write_text(template.replace("/*DATA*/", blob), encoding="utf-8")
+    (out / ".nojekyll").write_text("", encoding="utf-8")
+    print("docs/index.html rebuilt.")
 
 
 def cell(text):

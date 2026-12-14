@@ -58,5 +58,7 @@
     "live_url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site",
     "repository": "https://github.com/YunChen0423/BubbleTea",
     "source_raw_url": "https://raw.githubusercontent.com/YunChen0423/BubbleTea/main/worker/board.html"
-  }
+  },
+  "hub_repository": "https://github.com/CrackyOne/normal-hub",
+  "dashboard_url": "https://crackyone.github.io/normal-hub/"
 }

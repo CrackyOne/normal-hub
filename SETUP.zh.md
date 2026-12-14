@@ -10,7 +10,7 @@
 3. Vusal 会邀请你。在 GitHub 发来的邮件里接受邀请，或者打开
    [github.com/notifications](https://github.com/notifications) 接受。
 
-这时你已经可以在浏览器里看看板了：打开仓库，点击 `DASHBOARD.md`。
+看板地址：https://crackyone.github.io/normal-hub/ ，不需要账号就能查看。
 
 ## 2. 连接你的 Codex（A 或 B 选一个）
 

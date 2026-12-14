@@ -2,7 +2,7 @@
 
 One place where Vusal, April and Young, and each of their AIs, see who is doing what on the film **NORMAL**.
 
-**➡ [Open the live dashboard / 打开看板](DASHBOARD.md)**
+**➡ [Open the live dashboard / 打开看板](https://crackyone.github.io/normal-hub/)** (plain version: [DASHBOARD.md](DASHBOARD.md))
 
 **➡ New here? [Setup guide in English](SETUP.md) · [中文设置指南](SETUP.zh.md)**
 
