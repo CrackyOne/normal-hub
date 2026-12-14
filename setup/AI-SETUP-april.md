@@ -26,8 +26,23 @@ Check each of these and remember the answers. Do not guess.
 2. Can you run shell commands on April's computer (Codex CLI, Codex app, Codex in an editor)?
 3. Can you write files on April's computer?
 
-If you cannot open either link, stop here, tell April "I cannot open links", and ask them to
-paste the text of the brief. Then continue from Step 3 using the pasted text.
+If neither link opens (some networks and sandboxes block them), try git, which often still works:
+
+```
+git clone https://github.com/CrackyOne/normal-hub ~/normal-hub
+```
+
+The repository is public, so no account or invitation is needed to read it. The brief is then the
+file `~/normal-hub/docs/brief/april.txt`. At the start of every later session run
+`git -C ~/normal-hub pull` first and read that file again. If you use this route, write this file
+path into the standing instructions in Step 2 in place of the two web links.
+
+If git fails too, stop here, tell April "I cannot reach the hub from this environment", and ask
+them to open https://crackyone.github.io/normal-hub/brief/april.txt in their browser and paste the text.
+Then continue from Step 2 using the pasted text, and ask for a fresh paste at the start of each session.
+
+If the storyboard site answers HTTP 403 or "blocked" in Step 3, that is this environment's network
+being refused, not a setting anyone can change. Do not retry. Use the ready-to-paste note wording.
 
 ## Step 2. Install the standing instructions
 
