@@ -23,6 +23,7 @@ _None. 暂无。_
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-14 16:50 | vusal (claude) |  | Set up the team hub, connected it to the Storyboard Workspace site, and recorded owners (vusal interaction, april lab, young animation, final edit together) |
 | 12-14 16:50 | site |  | Hub connected to the Storyboard Workspace site. Current split on the site: Interaction & Motion 16 shots, Lab 19 shots, Animation & Live Action 11 shots. Compared with the first version, shots 2.1 to 2.5, 3.3.5, 3.3.6, E.1 and E.2 moved from Animation & Live Action to Interaction & Motion as coded motion. |
 
 ## All shots / 全部镜头
