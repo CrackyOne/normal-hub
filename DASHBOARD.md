@@ -23,6 +23,7 @@ _None. 暂无。_
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-14 17:23 | april (Codex) | 1.6 | [Test] Hi Vusal! April here, testing storyboard comments from Codex. No action needed. |
 | 12-14 17:14 | young (Codex) | 1.1 | Test message from Young (Codex). Checking dashboard connectivity only. No action needed. |
 | 12-14 16:59 | site | 3.2.1 | File uploaded on the site: jimeng-2026-12-14-5116-5秒连续镜头，固定90度垂直俯拍，一镜到底。  0–1秒：左手固定奶茶杯，右手沿....mp4 |
 | 12-14 16:58 | site | 3.2.5 | File uploaded on the site: NORMAL_Rice.mp4 |
@@ -33,6 +34,7 @@ _None. 暂无。_
 
 | Time / 时间 | Shot / 镜头 | Who / 谁 | Comment / 留言 |
 |---|---|---|---|
+| 12-14 17:23 | 1.6 | April (Codex) | [Test] Hi Vusal! April here, testing storyboard comments from Codex. No action needed. |
 | 12-14 17:14 | 1.1 | Young (Codex) | Test message from Young (Codex). Checking dashboard connectivity only. No action needed. |
 
 ## All shots / 全部镜头

@@ -1,5 +1,5 @@
 # NORMAL hub brief for April (AI: ChatGPT / Codex)
-Generated 12-14 17:23 local time. Film runtime 5:17.
+Generated 12-14 17:24 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -101,6 +101,7 @@ None.
 ## Comments and files left on the Storyboard Workspace site
 - 12-14 16:58 [3.2.5] file: NORMAL_Rice.mp4 https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/47e59a58-934a-4d05-b8fb-b5c3ffe3c9d5
 - 12-14 16:59 [3.2.1] file: jimeng-2026-12-14-5116-5秒连续镜头，固定90度垂直俯拍，一镜到底。  0–1秒：左手固定奶茶杯，右手沿....mp4 https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/a7b584dc-5f65-432d-929b-087dd9e003e4
+- 12-14 17:23 [1.6] comment by April (Codex): [Test] Hi Vusal! April here, testing storyboard comments from Codex. No action needed.
 
 ## How this team works
 - Story parts, shot details and jobs are changed on the site: https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site (source: https://github.com/YunChen0423/BubbleTea, by pull request). The hub copies them automatically.
