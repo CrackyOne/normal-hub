@@ -1,0 +1,53 @@
+{
+  "film": "NORMAL",
+  "runtime": "5:17",
+  "timezone_offset_hours": 8,
+  "members": {
+    "vusal": {
+      "name": "Vusal (Luesedem)",
+      "ai": "Claude"
+    },
+    "april": {
+      "name": "April",
+      "ai": "ChatGPT / Codex"
+    },
+    "young": {
+      "name": "Young",
+      "ai": "ChatGPT / Codex"
+    }
+  },
+  "methods": {
+    "interaction": {
+      "name": "Interaction",
+      "name_zh": "交互",
+      "what": "Live web app, real-time data, phone and big-screen sync",
+      "owner": null
+    },
+    "lab": {
+      "name": "Lab",
+      "name_zh": "实验室",
+      "what": "Workbench, physical props, continuous overhead action",
+      "owner": null
+    },
+    "animation": {
+      "name": "Animation & Live Action",
+      "name_zh": "动画与实拍",
+      "what": "Motion graphics, data graphics, re-enactments, AI macro, typography",
+      "owner": null
+    }
+  },
+  "extra_tasks": [
+    {
+      "id": "EDIT",
+      "title": "Final edit",
+      "title_zh": "最终剪辑",
+      "owner": null
+    }
+  ],
+  "statuses": [
+    "todo",
+    "doing",
+    "review",
+    "done"
+  ]
+}
