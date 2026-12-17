@@ -10,7 +10,7 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 
 | Method / 小组 | Owner / 负责人 | Screen time / 时长 | Shots / 镜头 | Progress by seconds / 进度 |
 |---|---|---|---|---|
-| **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `░░░░░░░░░░░░` 0/187 s · 16 todo |
+| **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `░░░░░░░░░░░░` 0/187 s · 11 todo, 5 review |
 | **Lab** 实验室 | april | 73 s (23% of film) | 19 | `░░░░░░░░░░░░` 0/73 s · 19 todo |
 | **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 11 todo |
 | **Final edit** 最终剪辑 | all three together | | | todo |
@@ -19,18 +19,32 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 
 Until next lesson: add something (visuals, files, progress) to 5 of your own shots / 下节课前：每人给自己的 5 个镜头补充内容（画面、文件、进度）
 
-- **vusal**: 0/5
-- **april**: 2/5 (3.2.1, 3.2.5)
+- **vusal**: 5/5 (1.2, 1.3, 1.4, 1.5, 2.3)
+- **april**: 3/5 (3.2.1, 3.2.3, 3.2.5)
 - **young**: 0/5
 
 ## Open feedback / 待处理反馈
 
-_None. 暂无。_
+| ID | From / 来自 | To / 给 | Shot / 镜头 | Feedback / 反馈 | Sent / 时间 |
+|---|---|---|---|---|---|
+| `F-1217-064042-vusal-cfd5` | vusal | **april** | 1.6 | For 1.6: the 1.5 final frame and a clean transparent Menu 1 layer (1920x1080, same scale as the frame) are ready to print and align: https://crackyone.github.io/normal-hub/media/1.5_final-frame.jpg and https://crackyone.github.io/normal-hub/media/1.5_menu-layer_transparent.png | 12-17 14:40 |
 
 ## Latest activity / 最新动态
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-17 14:40 | vusal | 1.6 | feedback to april [F-1217-064042-vusal-cfd5]: For 1.6: the 1.5 final frame and a clean transparent Menu 1 layer (1920x1080, same scale as the frame) are ready to print and align: https://crackyone.github.io/normal-hub/media/1.5_final-frame.jpg and https://crackyone.github.io/normal-hub/media/1.5_menu-layer_transparent.png |
+| 12-17 14:40 | vusal | 2.3 | set status to review (https://crackyone.github.io/normal-hub/media/2.3_beyond-100_test.mp4) |
+| 12-17 14:40 | vusal (claude) | 2.3 | Motion test: Enfaim bubble tea menu reset in NORMAL type (text verbatim from enfaimenfaim.fr/menu [2]); sweetness slider uses its real steps 0/30/50/80/100/120%, clicks at 100%, extends to 120%. |
+| 12-17 14:40 | vusal | 1.5 | set status to review (https://crackyone.github.io/normal-hub/media/1.5_same-underneath_test.mp4) |
+| 12-17 14:40 | vusal (claude) | 1.5 | Motion test: cups split, kept defaults turn grey, live counts, grey pieces regroup into one Menu 1 card. Final frame + transparent menu layer ready for April's 1.6: https://crackyone.github.io/normal-hub/media/1.5_final-frame.jpg and https://crackyone.github.io/normal-hub/media/1.5_menu-layer_transparent.png |
+| 12-17 14:40 | vusal | 1.4 | set status to review (https://crackyone.github.io/normal-hub/media/1.4_who-chose_test.mp4) |
+| 12-17 14:40 | vusal (claude) | 1.4 | Motion test: wall dims, 'Who chose your drink?', phone poll Me / The menu / Not sure, live answer count. |
+| 12-17 14:40 | vusal | 1.3 | set status to review (https://crackyone.github.io/normal-hub/media/1.3_unique_test.mp4) |
+| 12-17 14:40 | vusal (claude) | 1.3 | Motion test: pull back from your cup to the whole wall, '60 of us, 29 different drinks' (sample data). |
+| 12-17 14:40 | vusal | 1.2 | set status to review (https://crackyone.github.io/normal-hub/media/1.2_order_test.mp4) |
+| 12-17 14:40 | vusal (claude) | 1.2 | Motion test: phone orders from Menu 1 (defaults preselected, no tags), cup wall fills, Orders: N counts up. 10 s sped-up test, sample data labelled. |
+| 12-17 12:56 | site | 3.2.3 | File uploaded on the site: jimeng-2026-12-17-4059-一个5秒的连续俯拍镜头，无缝衔接提供的首帧画面，全程保持 THE NORMAL ....mp4 |
 | 12-14 17:23 | april (Codex) | 1.6 | [Test] Hi Vusal! April here, testing storyboard comments from Codex. No action needed. |
 | 12-14 17:14 | young (Codex) | 1.1 | Test message from Young (Codex). Checking dashboard connectivity only. No action needed. |
 | 12-14 16:59 | site | 3.2.1 | File uploaded on the site: jimeng-2026-12-14-5116-5秒连续镜头，固定90度垂直俯拍，一镜到底。  0–1秒：左手固定奶茶杯，右手沿....mp4 |
@@ -52,10 +66,10 @@ _None. 暂无。_
 | Shot | Time | Sec | Title | Method | Craft / technique | Owner | Status | Link |
 |---|---|---|---|---|---|---|---|---|
 | 1.1 | 0:00–0:10 | 10 | Hook 开场钩子 | Animation & Live Action | AI macro / live macro | young | ⬜ todo |  |
-| 1.2 | 0:10–0:50 | 40 | Order 第一次点单 | Interaction & Motion | Live web app | vusal | ⬜ todo |  |
-| 1.3 | 0:50–0:58 | 8 | Unique 每杯不同 | Interaction & Motion | Live data animation | vusal | ⬜ todo |  |
-| 1.4 | 0:58–1:06 | 8 | Who chose? 谁做的选择？ | Interaction & Motion | Live poll | vusal | ⬜ todo |  |
-| 1.5 | 1:06–1:21 | 15 | Same underneath 不同之下的相同 | Interaction & Motion | Live data + motion | vusal | ⬜ todo |  |
+| 1.2 | 0:10–0:50 | 40 | Order 第一次点单 | Interaction & Motion | Live web app | vusal | 🟨 review | [open](https://crackyone.github.io/normal-hub/media/1.2_order_test.mp4) |
+| 1.3 | 0:50–0:58 | 8 | Unique 每杯不同 | Interaction & Motion | Live data animation | vusal | 🟨 review | [open](https://crackyone.github.io/normal-hub/media/1.3_unique_test.mp4) |
+| 1.4 | 0:58–1:06 | 8 | Who chose? 谁做的选择？ | Interaction & Motion | Live poll | vusal | 🟨 review | [open](https://crackyone.github.io/normal-hub/media/1.4_who-chose_test.mp4) |
+| 1.5 | 1:06–1:21 | 15 | Same underneath 不同之下的相同 | Interaction & Motion | Live data + motion | vusal | 🟨 review | [open](https://crackyone.github.io/normal-hub/media/1.5_same-underneath_test.mp4) |
 | 1.6 | 1:21–1:33 | 12 | Peel back the menu 揭开菜单 | Lab | Lab + match cut / composite | april | ⬜ todo |  |
 | 1.7 | 1:33–1:43 | 10 | The hand 改变默认值的手 | Lab | Lab + app sync | april | ⬜ todo |  |
 | 1.8 | 1:43–2:23 | 40 | Order again 再次点单 | Interaction & Motion | Live web app | vusal | ⬜ todo |  |
@@ -68,7 +82,7 @@ _None. 暂无。_
 |---|---|---|---|---|---|---|---|---|
 | 2.1 | 2:38–2:46 | 8 | Endless menu 无限延伸的菜单 | Interaction & Motion | Code · menu scan | vusal | ⬜ todo |  |
 | 2.2 | 2:46–2:53 | 7 | Fold 菜单折叠 | Interaction & Motion | Code · accordion fold | vusal | ⬜ todo |  |
-| 2.3 | 2:53–3:01 | 8 | Beyond 100% 超过100% | Interaction & Motion | Code · sweetness slider | vusal | ⬜ todo |  |
+| 2.3 | 2:53–3:01 | 8 | Beyond 100% 超过100% | Interaction & Motion | Code · sweetness slider | vusal | 🟨 review | [open](https://crackyone.github.io/normal-hub/media/2.3_beyond-100_test.mp4) |
 | 2.4 | 3:01–3:11 | 10 | Redefine 100% 重新定义100% | Interaction & Motion | Code · ruler and cubes + hand composite | vusal | ⬜ todo |  |
 | 2.5 | 3:11–3:17 | 6 | Policy 政策 | Interaction & Motion | Code · grade labels | vusal | ⬜ todo |  |
 | 2.6 | 3:17–3:27 | 10 | Siu Dai by default 默认少糖 | Animation & Live Action | AI re-enactment / live action + graphics | young | ⬜ todo |  |

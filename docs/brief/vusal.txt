@@ -1,5 +1,5 @@
 # NORMAL hub brief for Vusal (Luesedem) (AI: Claude)
-Generated 12-17 10:31 local time. Film runtime 5:17.
+Generated 12-17 14:41 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -8,19 +8,19 @@ Generated 12-17 10:31 local time. Film runtime 5:17.
 - Final edit: owner all three together; status todo.
 
 ## Your shots
-- [todo] 1.2 0:10-0:50 (40 s) Order / 第一次点单 | Live web app
+- [review] 1.2 0:10-0:50 (40 s) Order / 第一次点单 | Live web app
     What: The cup grid fills as orders arrive; Menu 1 remains small on the big screen. Phones show preselected Menu 1 without tags.
     On screen: Orders: N
     Note: Store order ID, options and retained defaults; no fabricated counts.
-- [todo] 1.3 0:50-0:58 (8 s) Unique / 每杯不同 | Live data animation
+- [review] 1.3 0:50-0:58 (8 s) Unique / 每杯不同 | Live data animation
     What: Pull back to the wall of everyone’s drinks with different tea bases, colours and toppings.
     On screen: N of us, M different drinks.
     Note: Use actual order data from 1.2; preserve cup identity.
-- [todo] 1.4 0:58-1:06 (8 s) Who chose? / 谁做的选择？ | Live poll
+- [review] 1.4 0:58-1:06 (8 s) Who chose? / 谁做的选择？ | Live poll
     What: Dim the cup wall; music drops and the question appears.
     On screen: Who chose your drink?
     Note: Collect responses for 1.5.
-- [todo] 1.5 1:06-1:21 (15 s) Same underneath / 不同之下的相同 | Live data + motion
+- [review] 1.5 1:06-1:21 (15 s) Same underneath / 不同之下的相同 | Live data + motion
     What: Cups split: tea and toppings stay colourful; retained defaults (size, sugar, ice, bag) turn grey and align. Show live counts. Grey pieces regroup into a single menu surface.
     On screen: N said “Me” · retained defaults (live counts)
     Note: Interaction & Motion delivers the exact 1.5 final frame and clean menu layers to Lab. Verify defaults against Menu 1.
@@ -44,7 +44,7 @@ Generated 12-17 10:31 local time. Film runtime 5:17.
     What: Accordion-fold the menu; drinks collapse into categories and then into a single BUBBLE TEA label. Pull back to reveal the label among rolls, poké and desserts in a restaurant menu. Credit specific examples.
     On screen: A category there.
     Note: Match 2.1 menu; use actual Enfaim menu [2]. Specific contexts, not national generalizations.
-- [todo] 2.3 2:53-3:01 (8 s) Beyond 100% / 超过100% | Code · sweetness slider
+- [review] 2.3 2:53-3:01 (8 s) Beyond 100% / 超过100% | Code · sweetness slider
     What: Zoom into Enfaim sweetness options. A 0–100% slider fills the frame; knob clicks at 100%, pauses, then extends to 120%. Reveal the actual menu with 120% highlighted.
     On screen: 100% of what?
     Note: Use real menu capture [2]; avoid hallucinated text.
@@ -75,14 +75,14 @@ Generated 12-17 10:31 local time. Film runtime 5:17.
 
 ## Team goal
 Until next lesson: add something (visuals, files, progress) to 5 of your own shots.
-Progress: 0 of 5 (nothing added to any shot yet).
+Progress: 5 of 5 (shots with something added: 1.2, 1.3, 1.4, 1.5, 2.3).
 A shot counts once it has a status beyond todo, a logged step, or a file or link on the storyboard site.
 
 ## Feedback waiting for you (act on these first)
 None.
 
 ## Your feedback to others that is still open
-None.
+- F-1217-064042-vusal-cfd5 to april on shot 1.6: For 1.6: the 1.5 final frame and a clean transparent Menu 1 layer (1920x1080, same scale as the frame) are ready to print and align: https://crackyone.github.io/normal-hub/media/1.5_final-frame.jpg and https://crackyone.github.io/normal-hub/media/1.5_menu-layer_transparent.png
 
 ## What the others did recently
 - 12-14 16:50 site: Hub connected to the Storyboard Workspace site. Current split on the site: Interaction & Motion 16 shots, Lab 19 shots, Animation & Live Action 11 shots. Compared with the first version, shots 2.1 to 2.5, 3.3.5, 3.3.6, E.1 and E.2 moved from Animation & Live Action to Interaction & Motion as coded motion.
@@ -90,6 +90,7 @@ None.
 - 12-14 16:59 site [3.2.1]: File uploaded on the site: jimeng-2026-12-14-5116-5秒连续镜头，固定90度垂直俯拍，一镜到底。  0–1秒：左手固定奶茶杯，右手沿....mp4
 - 12-14 17:14 young [1.1]: Test message from Young (Codex). Checking dashboard connectivity only. No action needed.
 - 12-14 17:23 april [1.6]: [Test] Hi Vusal! April here, testing storyboard comments from Codex. No action needed.
+- 12-17 12:56 site [3.2.3]: File uploaded on the site: jimeng-2026-12-17-4059-一个5秒的连续俯拍镜头，无缝衔接提供的首帧画面，全程保持 THE NORMAL ....mp4
 
 ## Comments and files left on the Storyboard Workspace site
 None on your shots.
