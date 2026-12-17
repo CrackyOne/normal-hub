@@ -103,6 +103,12 @@
    "shot": "3.4.8",
    "ts": "2026-12-17T11:41:58Z",
    "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/6fb781f8-f22f-451c-82de-f160ae0a6aee"
+  },
+  {
+   "name": "NORMAL_3.4.9.mov",
+   "shot": "3.4.9",
+   "ts": "2026-12-17T11:46:23Z",
+   "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/df157220-496a-4237-a978-fe7dfe0f4ef7"
   }
  ],
  "links": [
@@ -273,8 +279,8 @@
    "ts": "2026-12-17T11:42:04Z"
   },
   "3.4.9": {
-   "status": "doing",
-   "ts": "2026-12-17T11:41:46Z"
+   "status": "review",
+   "ts": "2026-12-17T11:46:23Z"
   }
  }
 }

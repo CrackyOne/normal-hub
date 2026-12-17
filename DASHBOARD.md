@@ -12,7 +12,7 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 |---|---|---|---|---|
 | **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `░░░░░░░░░░░░` 0/187 s · 8 todo, 3 doing, 5 review |
 | **Lab** 实验室 | april | 73 s (23% of film) | 19 | `░░░░░░░░░░░░` 0/73 s · 11 todo, 3 doing, 5 review |
-| **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 1 doing, 10 review |
+| **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 11 review |
 | **Final edit** 最终剪辑 | all three together | | | todo |
 
 ## Goal / 目标
@@ -33,12 +33,15 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-17 19:57 | vusal (claude) | 1.9 | Uploaded motion test (big screen + phone, 10 s, sample data): docs/media/1.9_compare_test.mp4. Set to review. |
+| 12-17 19:57 | vusal (claude) | 1.8 | Uploaded motion test (big screen + phone, 10 s, placeholder Menu 2 values): docs/media/1.8_order-again_test.mp4. Set to review. |
+| 12-17 19:46 | site | 3.4.9 | set status to review |
+| 12-17 19:46 | site | 3.4.9 | File uploaded on the site: NORMAL_3.4.9.mov |
 | 12-17 19:44 | vusal (claude) | 1.9 | First preview made (10 s, two walls side by side, sample data), waiting for Vusal's review before upload. |
 | 12-17 19:44 | vusal (claude) | 1.8 | First preview made (10 s test, placeholder Menu 2 values), waiting for Vusal's review before upload. |
 | 12-17 19:44 | vusal (claude) | 2.4 | Handed to Animation & Live Action (team decision). Interaction will finish 2.3 so the two can be joined: clean hold on the last frame, end frame and slider layer as handoff files. |
 | 12-17 19:42 | site | 3.4.8 | set status to review |
 | 12-17 19:41 | site | 3.4.8 | File uploaded on the site: NORMAL_3.4.8.mov |
-| 12-17 19:41 | site | 3.4.9 | set status to doing |
 | 12-17 19:41 | site | 2.4 | set status to doing |
 | 12-17 19:41 | site | 3.4.6 | set status to review |
 | 12-17 19:41 | site | 3.4.6 | File uploaded on the site: NORMAL_3.4.6.mov |
@@ -55,9 +58,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-17 19:38 | site | 2.6 | set status to review |
 | 12-17 19:38 | site | 2.6 | File uploaded on the site: NORMAL_2.6.mov |
 | 12-17 19:35 | vusal (claude) | 2.4 | In production: redefining 100% with sugar cubes and a compressed ruler, continues the 2.3 slider. Hand footage needed from Animation & Live Action. |
-| 12-17 19:35 | vusal (claude) | 1.9 | In production: Menu 1 vs Menu 2 cup-wall comparison, kept defaults, locked look. |
-| 12-17 19:35 | vusal (claude) | 1.8 | In production: second order round with Menu 2, reusing the 1.2 cup wall in the locked look. Needs Menu 2's four default values agreed with Lab (1.7). |
-| 12-17 19:34 | site | 1.9 | set status to doing |
 
 ## Latest comments on the site / 站点最新留言
 
@@ -123,7 +123,7 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 3.4.6 | 4:35–4:37 | 2 | World B 世界B | Animation & Live Action | Edit / motion | young | 🟨 review |  |
 | 3.4.7 | 4:37–4:40 | 3 | Remove 移除自动播放 | Lab | Lab overhead | april | 🟦 doing |  |
 | 3.4.8 | 4:40–4:45 | 5 | Pause 暂停选择 | Animation & Live Action | AI / live action + UI composite | young | 🟨 review |  |
-| 3.4.9 | 4:45–4:50 | 5 | Two nights 两种夜晚 | Animation & Live Action | Split screen / composite | young | 🟦 doing |  |
+| 3.4.9 | 4:45–4:50 | 5 | Two nights 两种夜晚 | Animation & Live Action | Split screen / composite | young | 🟨 review |  |
 | 3.5.1 | 4:50–4:53 | 3 | Samples 所有样本 | Lab | Lab overhead | april | ⬜ todo |  |
 | 3.5.2 | 4:53–4:57 | 4 | Components 设计组件 | Lab | Lab overhead | april | ⬜ todo |  |
 | 3.5.3 | 4:57–5:01 | 4 | Result 实验结果 | Lab | Lab + typography | april | ⬜ todo |  |
