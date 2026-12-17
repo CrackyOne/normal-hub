@@ -153,6 +153,18 @@
    "shot": "2.3",
    "ts": "2026-12-17T06:43:57Z",
    "url": "https://crackyone.github.io/normal-hub/media/2.3_beyond-100_test.mp4"
+  },
+  {
+   "name": "1.8 Order again (Menu 2) – motion test, screen + phone (Vusal, 17 Dec, sample data, placeholder Menu 2 values, 10 s sped up)",
+   "shot": "1.8",
+   "ts": "2026-12-17T11:58:08Z",
+   "url": "https://crackyone.github.io/normal-hub/media/1.8_order-again_test.mp4"
+  },
+  {
+   "name": "1.9 Menu 1 vs Menu 2 – motion test, screen + phone (Vusal, 17 Dec, sample data, placeholder Menu 2 values)",
+   "shot": "1.9",
+   "ts": "2026-12-17T11:58:24Z",
+   "url": "https://crackyone.github.io/normal-hub/media/1.9_compare_test.mp4"
   }
  ],
  "notes": {
@@ -195,12 +207,12 @@
    "ts": "2026-12-17T06:44:42Z"
   },
   "1.8": {
-   "status": "doing",
-   "ts": "2026-12-17T11:34:35Z"
+   "status": "review",
+   "ts": "2026-12-17T11:58:37Z"
   },
   "1.9": {
-   "status": "doing",
-   "ts": "2026-12-17T11:34:59Z"
+   "status": "review",
+   "ts": "2026-12-17T11:58:59Z"
   },
   "2.3": {
    "status": "review",

@@ -10,7 +10,7 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 
 | Method / 小组 | Owner / 负责人 | Screen time / 时长 | Shots / 镜头 | Progress by seconds / 进度 |
 |---|---|---|---|---|
-| **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `░░░░░░░░░░░░` 0/187 s · 8 todo, 3 doing, 5 review |
+| **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `░░░░░░░░░░░░` 0/187 s · 8 todo, 1 doing, 7 review |
 | **Lab** 实验室 | april | 73 s (23% of film) | 19 | `░░░░░░░░░░░░` 0/73 s · 11 todo, 3 doing, 5 review |
 | **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 11 review |
 | **Final edit** 最终剪辑 | all three together | | | todo |
@@ -33,6 +33,11 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-17 19:59 | vusal (claude) | 2.3 | Handoff files for 2.4 (now Animation & Live Action): media/2.3_slider-at-100_frame.jpg, media/2.3_end-frame.jpg, media/2.3_slider_source.html (exact slider geometry and style). |
+| 12-17 19:58 | site | 1.9 | set status to review |
+| 12-17 19:58 | site | 1.8 | set status to review |
+| 12-17 19:58 | site | 1.9 | Link added on the site: 1.9 Menu 1 vs Menu 2 – motion test, screen + phone (Vusal, 17 Dec, sample data, placeholder Menu 2 values) |
+| 12-17 19:58 | site | 1.8 | Link added on the site: 1.8 Order again (Menu 2) – motion test, screen + phone (Vusal, 17 Dec, sample data, placeholder Menu 2 values, 10 s sped |
 | 12-17 19:57 | vusal (claude) | 1.9 | Uploaded motion test (big screen + phone, 10 s, sample data): docs/media/1.9_compare_test.mp4. Set to review. |
 | 12-17 19:57 | vusal (claude) | 1.8 | Uploaded motion test (big screen + phone, 10 s, placeholder Menu 2 values): docs/media/1.8_order-again_test.mp4. Set to review. |
 | 12-17 19:46 | site | 3.4.9 | set status to review |
@@ -53,11 +58,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-17 19:40 | site | 3.2.7 | set status to review |
 | 12-17 19:39 | site | 3.4.3 | File uploaded on the site: NORMAL_3.4.3.mov |
 | 12-17 19:39 | site | 3.2.7 | File uploaded on the site: NORMAL_3.2.7.mov |
-| 12-17 19:39 | site | 2.7 | set status to review |
-| 12-17 19:38 | site | 2.7 | File uploaded on the site: NORMAL_2.7.mov |
-| 12-17 19:38 | site | 2.6 | set status to review |
-| 12-17 19:38 | site | 2.6 | File uploaded on the site: NORMAL_2.6.mov |
-| 12-17 19:35 | vusal (claude) | 2.4 | In production: redefining 100% with sugar cubes and a compressed ruler, continues the 2.3 slider. Hand footage needed from Animation & Live Action. |
 
 ## Latest comments on the site / 站点最新留言
 
@@ -80,8 +80,8 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 1.5 | 1:06–1:21 | 15 | Same underneath 不同之下的相同 | Interaction & Motion | Live data + motion | vusal | 🟨 review | [open](https://crackyone.github.io/normal-hub/media/1.5_same-underneath_test.mp4) |
 | 1.6 | 1:21–1:33 | 12 | Peel back the menu 揭开菜单 | Lab | Lab + match cut / composite | april | ⬜ todo |  |
 | 1.7 | 1:33–1:43 | 10 | The hand 改变默认值的手 | Lab | Lab + app sync | april | ⬜ todo |  |
-| 1.8 | 1:43–2:23 | 40 | Order again 再次点单 | Interaction & Motion | Live web app | vusal | 🟦 doing |  |
-| 1.9 | 2:23–2:33 | 10 | Unique again 再次比较 | Interaction & Motion | Live data animation | vusal | 🟦 doing |  |
+| 1.8 | 1:43–2:23 | 40 | Order again 再次点单 | Interaction & Motion | Live web app | vusal | 🟨 review |  |
+| 1.9 | 2:23–2:33 | 10 | Unique again 再次比较 | Interaction & Motion | Live data animation | vusal | 🟨 review |  |
 | 1.10 | 2:33–2:38 | 5 | Receipts / bridge 小票墙 / 转场 | Interaction & Motion | Live data + transition | vusal | ⬜ todo |  |
 
 ### Part 2 · The normal of a place (52 s)

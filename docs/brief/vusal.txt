@@ -1,5 +1,5 @@
 # NORMAL hub brief for Vusal (Luesedem) (AI: Claude)
-Generated 12-17 19:57 local time. Film runtime 5:17.
+Generated 12-17 19:59 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -24,11 +24,11 @@ Generated 12-17 19:57 local time. Film runtime 5:17.
     What: Cups split: tea and toppings stay colourful; retained defaults (size, sugar, ice, bag) turn grey and align. Show live counts. Grey pieces regroup into a single menu surface.
     On screen: N said “Me” · retained defaults (live counts)
     Note: Interaction & Motion delivers the exact 1.5 final frame and clean menu layers to Lab. Verify defaults against Menu 1.
-- [doing] 1.8 1:43-2:23 (40 s) Order again / 再次点单 | Live web app
+- [review] 1.8 1:43-2:23 (40 s) Order again / 再次点单 | Live web app
     What: Same cup grid and composition as 1.2; Menu 2 shown small.
     On screen: Orders (Menu 2): N
     Note: Same participants/order identities where possible; Menu 2 defaults reflect 1.7.
-- [doing] 1.9 2:23-2:33 (10 s) Unique again / 再次比较 | Live data animation
+- [review] 1.9 2:23-2:33 (10 s) Unique again / 再次比较 | Live data animation
     What: Compare both cup walls. Colours differ; the grey layer has moved. Display actual live data.
     On screen: Menu 1 vs Menu 2: retained defaults
     Note: Use both rounds; show the actual result even if the expected difference is small.
@@ -85,10 +85,6 @@ None.
 - F-1217-064042-vusal-cfd5 to april on shot 1.6: For 1.6: the 1.5 final frame and a clean transparent Menu 1 layer (1920x1080, same scale as the frame) are ready to print and align: https://crackyone.github.io/normal-hub/media/1.5_final-frame.jpg and https://crackyone.github.io/normal-hub/media/1.5_menu-layer_transparent.png
 
 ## What the others did recently
-- 12-17 19:34 site [1.9]: set status to doing
-- 12-17 19:38 site [2.6]: File uploaded on the site: NORMAL_2.6.mov
-- 12-17 19:38 site [2.6]: set status to review
-- 12-17 19:38 site [2.7]: File uploaded on the site: NORMAL_2.7.mov
 - 12-17 19:39 site [2.7]: set status to review
 - 12-17 19:39 site [3.2.7]: File uploaded on the site: NORMAL_3.2.7.mov
 - 12-17 19:39 site [3.4.3]: File uploaded on the site: NORMAL_3.4.3.mov
@@ -105,6 +101,10 @@ None.
 - 12-17 19:42 site [3.4.8]: set status to review
 - 12-17 19:46 site [3.4.9]: File uploaded on the site: NORMAL_3.4.9.mov
 - 12-17 19:46 site [3.4.9]: set status to review
+- 12-17 19:58 site [1.8]: Link added on the site: 1.8 Order again (Menu 2) – motion test, screen + phone (Vusal, 17 Dec, sample data, placeholder Menu 2 values, 10 s sped
+- 12-17 19:58 site [1.9]: Link added on the site: 1.9 Menu 1 vs Menu 2 – motion test, screen + phone (Vusal, 17 Dec, sample data, placeholder Menu 2 values)
+- 12-17 19:58 site [1.8]: set status to review
+- 12-17 19:58 site [1.9]: set status to review
 
 ## Comments and files left on the Storyboard Workspace site
 - 12-17 14:41 [1.2] link: 1.2 Order – motion test (Vusal, 17 Dec, sample data, 10 s sped up) https://crackyone.github.io/normal-hub/media/1.2_order_test.mp4
@@ -114,6 +114,8 @@ None.
 - 12-17 14:43 [1.5] link: 1.5 Final frame for 1.6 handoff (Vusal, 17 Dec, 1920x1080) https://crackyone.github.io/normal-hub/media/1.5_final-frame.jpg
 - 12-17 14:43 [1.5] link: 1.5 Clean menu layer, transparent PNG, for 1.6 print/align (Vusal, 17 Dec) https://crackyone.github.io/normal-hub/media/1.5_menu-layer_transparent.png
 - 12-17 14:43 [2.3] link: 2.3 Beyond 100% – slider test on Enfaim's real menu (Vusal, 17 Dec; menu text: enfaimenfaim.fr/menu) https://crackyone.github.io/normal-hub/media/2.3_beyond-100_test.mp4
+- 12-17 19:58 [1.8] link: 1.8 Order again (Menu 2) – motion test, screen + phone (Vusal, 17 Dec, sample data, placeholder Menu 2 values, 10 s sped up) https://crackyone.github.io/normal-hub/media/1.8_order-again_test.mp4
+- 12-17 19:58 [1.9] link: 1.9 Menu 1 vs Menu 2 – motion test, screen + phone (Vusal, 17 Dec, sample data, placeholder Menu 2 values) https://crackyone.github.io/normal-hub/media/1.9_compare_test.mp4
 
 ## How this team works
 - Story parts, shot details and jobs are changed on the site: https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site (source: https://github.com/YunChen0423/BubbleTea, by pull request). The hub copies them automatically.
