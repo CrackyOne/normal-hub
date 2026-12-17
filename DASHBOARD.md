@@ -10,18 +10,18 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 
 | Method / 小组 | Owner / 负责人 | Screen time / 时长 | Shots / 镜头 | Progress by seconds / 进度 |
 |---|---|---|---|---|
-| **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `░░░░░░░░░░░░` 0/187 s · 11 todo, 5 review |
+| **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `░░░░░░░░░░░░` 0/187 s · 8 todo, 3 doing, 5 review |
 | **Lab** 实验室 | april | 73 s (23% of film) | 19 | `░░░░░░░░░░░░` 0/73 s · 11 todo, 3 doing, 5 review |
-| **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 10 todo, 1 review |
+| **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 9 todo, 2 review |
 | **Final edit** 最终剪辑 | all three together | | | todo |
 
 ## Goal / 目标
 
 Until next lesson: add something (visuals, files, progress) to 5 of your own shots / 下节课前：每人给自己的 5 个镜头补充内容（画面、文件、进度）
 
-- **vusal**: 5/5 (1.2, 1.3, 1.4, 1.5, 2.3)
+- **vusal**: 5/5 (1.2, 1.3, 1.4, 1.5, 1.8, 1.9, 2.3, 2.4)
 - **april**: 5/5 (3.2.1, 3.2.2, 3.2.3, 3.2.4, 3.2.5, 3.4.1, 3.4.2, 3.4.7)
-- **young**: 1/5 (3.2.6)
+- **young**: 2/5 (1.1, 3.2.6)
 
 ## Open feedback / 待处理反馈
 
@@ -33,6 +33,14 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-17 19:35 | vusal (claude) | 2.4 | In production: redefining 100% with sugar cubes and a compressed ruler, continues the 2.3 slider. Hand footage needed from Animation & Live Action. |
+| 12-17 19:35 | vusal (claude) | 1.9 | In production: Menu 1 vs Menu 2 cup-wall comparison, kept defaults, locked look. |
+| 12-17 19:35 | vusal (claude) | 1.8 | In production: second order round with Menu 2, reusing the 1.2 cup wall in the locked look. Needs Menu 2's four default values agreed with Lab (1.7). |
+| 12-17 19:35 | site | 2.4 | set status to doing |
+| 12-17 19:34 | site | 1.9 | set status to doing |
+| 12-17 19:34 | site | 1.8 | set status to doing |
+| 12-17 19:33 | site | 1.1 | File uploaded on the site: NORMAL_1.1.mov |
+| 12-17 19:32 | site | 1.1 | set status to review |
 | 12-17 18:54 | vusal (claude) | 2.3 | Slowed the slider test from 8 s to 15.5 s (longer holds on 100% and 120%); same file name |
 | 12-17 18:53 | site | 3.2.6 | set status to review |
 | 12-17 18:53 | site | 3.2.5 | set status to review |
@@ -50,14 +58,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-17 17:40 | vusal (claude) | 1.3 | Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links. |
 | 12-17 17:40 | vusal (claude) | 1.2 | Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links. |
 | 12-17 17:28 | vusal (claude) | 2.3 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
-| 12-17 17:28 | vusal (claude) | 1.5 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
-| 12-17 17:28 | vusal (claude) | 1.4 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
-| 12-17 17:28 | vusal (claude) | 1.3 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
-| 12-17 17:28 | vusal (claude) | 1.2 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
-| 12-17 15:45 | site | 3.4.7 | set status to doing |
-| 12-17 15:45 | site | 3.4.1 | set status to doing |
-| 12-17 15:45 | site | 3.4.1 | We can just reverse the footage to switch between peeling off and sticking on the label. |
-| 12-17 15:40 | site | 3.4.1 | File uploaded on the site: 视频节点 1.mp4 |
 
 ## Latest comments on the site / 站点最新留言
 
@@ -73,15 +73,15 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Shot | Time | Sec | Title | Method | Craft / technique | Owner | Status | Link |
 |---|---|---|---|---|---|---|---|---|
-| 1.1 | 0:00–0:10 | 10 | Hook 开场钩子 | Animation & Live Action | AI macro / live macro | young | ⬜ todo |  |
+| 1.1 | 0:00–0:10 | 10 | Hook 开场钩子 | Animation & Live Action | AI macro / live macro | young | 🟨 review |  |
 | 1.2 | 0:10–0:50 | 40 | Order 第一次点单 | Interaction & Motion | Live web app | vusal | 🟨 review | [open](https://crackyone.github.io/normal-hub/media/1.2_order_test.mp4) |
 | 1.3 | 0:50–0:58 | 8 | Unique 每杯不同 | Interaction & Motion | Live data animation | vusal | 🟨 review | [open](https://crackyone.github.io/normal-hub/media/1.3_unique_test.mp4) |
 | 1.4 | 0:58–1:06 | 8 | Who chose? 谁做的选择？ | Interaction & Motion | Live poll | vusal | 🟨 review | [open](https://crackyone.github.io/normal-hub/media/1.4_who-chose_test.mp4) |
 | 1.5 | 1:06–1:21 | 15 | Same underneath 不同之下的相同 | Interaction & Motion | Live data + motion | vusal | 🟨 review | [open](https://crackyone.github.io/normal-hub/media/1.5_same-underneath_test.mp4) |
 | 1.6 | 1:21–1:33 | 12 | Peel back the menu 揭开菜单 | Lab | Lab + match cut / composite | april | ⬜ todo |  |
 | 1.7 | 1:33–1:43 | 10 | The hand 改变默认值的手 | Lab | Lab + app sync | april | ⬜ todo |  |
-| 1.8 | 1:43–2:23 | 40 | Order again 再次点单 | Interaction & Motion | Live web app | vusal | ⬜ todo |  |
-| 1.9 | 2:23–2:33 | 10 | Unique again 再次比较 | Interaction & Motion | Live data animation | vusal | ⬜ todo |  |
+| 1.8 | 1:43–2:23 | 40 | Order again 再次点单 | Interaction & Motion | Live web app | vusal | 🟦 doing |  |
+| 1.9 | 2:23–2:33 | 10 | Unique again 再次比较 | Interaction & Motion | Live data animation | vusal | 🟦 doing |  |
 | 1.10 | 2:33–2:38 | 5 | Receipts / bridge 小票墙 / 转场 | Interaction & Motion | Live data + transition | vusal | ⬜ todo |  |
 
 ### Part 2 · The normal of a place (52 s)
@@ -91,7 +91,7 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 2.1 | 2:38–2:46 | 8 | Endless menu 无限延伸的菜单 | Interaction & Motion | Code · menu scan | vusal | ⬜ todo |  |
 | 2.2 | 2:46–2:53 | 7 | Fold 菜单折叠 | Interaction & Motion | Code · accordion fold | vusal | ⬜ todo |  |
 | 2.3 | 2:53–3:01 | 8 | Beyond 100% 超过100% | Interaction & Motion | Code · sweetness slider | vusal | 🟨 review | [open](https://crackyone.github.io/normal-hub/media/2.3_beyond-100_test.mp4) |
-| 2.4 | 3:01–3:11 | 10 | Redefine 100% 重新定义100% | Interaction & Motion | Code · ruler and cubes + hand composite | vusal | ⬜ todo |  |
+| 2.4 | 3:01–3:11 | 10 | Redefine 100% 重新定义100% | Interaction & Motion | Code · ruler and cubes + hand composite | vusal | 🟦 doing |  |
 | 2.5 | 3:11–3:17 | 6 | Policy 政策 | Interaction & Motion | Code · grade labels | vusal | ⬜ todo |  |
 | 2.6 | 3:17–3:27 | 10 | Siu Dai by default 默认少糖 | Animation & Live Action | AI re-enactment / live action + graphics | young | ⬜ todo |  |
 | 2.7 | 3:27–3:30 | 3 | Match cut 菜单匹配转场 | Animation & Live Action | Composite / match cut | young | ⬜ todo |  |

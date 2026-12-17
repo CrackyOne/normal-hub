@@ -49,6 +49,12 @@
    "shot": "3.4.1",
    "ts": "2026-12-17T07:40:31Z",
    "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/67030f24-cd02-44e3-9161-db226390223a"
+  },
+  {
+   "name": "NORMAL_1.1.mov",
+   "shot": "1.1",
+   "ts": "2026-12-17T11:33:00Z",
+   "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/e636c3c3-ed45-4226-ad74-e021b0292a53"
   }
  ],
  "links": [
@@ -110,6 +116,10 @@
   }
  },
  "statuses": {
+  "1.1": {
+   "status": "review",
+   "ts": "2026-12-17T11:32:28Z"
+  },
   "1.2": {
    "status": "review",
    "ts": "2026-12-17T06:42:24Z"
@@ -126,9 +136,21 @@
    "status": "review",
    "ts": "2026-12-17T06:44:42Z"
   },
+  "1.8": {
+   "status": "doing",
+   "ts": "2026-12-17T11:34:35Z"
+  },
+  "1.9": {
+   "status": "doing",
+   "ts": "2026-12-17T11:34:59Z"
+  },
   "2.3": {
    "status": "review",
    "ts": "2026-12-17T06:44:12Z"
+  },
+  "2.4": {
+   "status": "doing",
+   "ts": "2026-12-17T11:35:13Z"
   },
   "3.2.1": {
    "status": "review",

@@ -1,5 +1,5 @@
 # NORMAL hub brief for Young (AI: ChatGPT / Codex)
-Generated 12-17 19:26 local time. Film runtime 5:17.
+Generated 12-17 19:35 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -8,7 +8,7 @@ Generated 12-17 19:26 local time. Film runtime 5:17.
 - Final edit: owner all three together; status todo.
 
 ## Your shots
-- [todo] 1.1 0:00-0:10 (10 s) Hook / 开场钩子 | AI macro / live macro
+- [review] 1.1 0:00-0:10 (10 s) Hook / 开场钩子 | AI macro / live macro
     What: Straw punctures the lid; pearls rise slowly. Amplify liquid and straw sounds.
     On screen: NORMAL · We’ll use one cup of bubble tea to look at it.
     Note: Interaction & Motion delivers the join screen to Animation & Live Action for the end-frame match. Concept only, not research evidence.
@@ -55,7 +55,7 @@ Generated 12-17 19:26 local time. Film runtime 5:17.
 
 ## Team goal
 Until next lesson: add something (visuals, files, progress) to 5 of your own shots.
-Progress: 1 of 5 (shots with something added: 3.2.6).
+Progress: 2 of 5 (shots with something added: 1.1, 3.2.6).
 A shot counts once it has a status beyond todo, a logged step, or a file or link on the storyboard site.
 
 ## Feedback waiting for you (act on these first)
@@ -65,14 +65,6 @@ None.
 None.
 
 ## What the others did recently
-- 12-17 17:28 vusal [1.3]: Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data.
-- 12-17 17:28 vusal [1.4]: Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data.
-- 12-17 17:28 vusal [1.5]: Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data.
-- 12-17 17:28 vusal [2.3]: Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data.
-- 12-17 17:40 vusal [1.2]: Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links.
-- 12-17 17:40 vusal [1.3]: Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links.
-- 12-17 17:40 vusal [1.4]: Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links.
-- 12-17 17:40 vusal [1.5]: Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links.
 - 12-17 18:46 vusal [1.2]: Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged
 - 12-17 18:46 vusal [1.3]: Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged
 - 12-17 18:46 vusal [1.4]: Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged
@@ -85,9 +77,18 @@ None.
 - 12-17 18:53 site [3.2.5]: set status to review
 - 12-17 18:53 site [3.2.6]: set status to review
 - 12-17 18:54 vusal [2.3]: Slowed the slider test from 8 s to 15.5 s (longer holds on 100% and 120%); same file name
+- 12-17 19:32 site [1.1]: set status to review
+- 12-17 19:33 site [1.1]: File uploaded on the site: NORMAL_1.1.mov
+- 12-17 19:34 site [1.8]: set status to doing
+- 12-17 19:34 site [1.9]: set status to doing
+- 12-17 19:35 site [2.4]: set status to doing
+- 12-17 19:35 vusal [1.8]: In production: second order round with Menu 2, reusing the 1.2 cup wall in the locked look. Needs Menu 2's four default values agreed with Lab (1.7).
+- 12-17 19:35 vusal [1.9]: In production: Menu 1 vs Menu 2 cup-wall comparison, kept defaults, locked look.
+- 12-17 19:35 vusal [2.4]: In production: redefining 100% with sugar cubes and a compressed ruler, continues the 2.3 slider. Hand footage needed from Animation & Live Action.
 
 ## Comments and files left on the Storyboard Workspace site
 - 12-14 17:14 [1.1] comment by Young (Codex): Test message from Young (Codex). Checking dashboard connectivity only. No action needed.
+- 12-17 19:33 [1.1] file: NORMAL_1.1.mov https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/e636c3c3-ed45-4226-ad74-e021b0292a53
 
 ## How this team works
 - Story parts, shot details and jobs are changed on the site: https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site (source: https://github.com/YunChen0423/BubbleTea, by pull request). The hub copies them automatically.
