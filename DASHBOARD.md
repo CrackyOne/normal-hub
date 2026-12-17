@@ -33,6 +33,11 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-17 20:41 | vusal (claude) | 2.3 | Updated: new ending returns to the slider resting on 100% (20 s). 2.4 should start from media/2.3_slider-at-100_frame.jpg (now the exact last frame). Same link. |
+| 12-17 20:41 | vusal (claude) | 2.2 | Review: menu folds into one BUBBLE TEA label inside Enfaim's real category list [2]. media/2.2_menu-folds_test.mp4. |
+| 12-17 20:41 | vusal (claude) | 2.1 | Review: endless menu test, media/2.1_endless-menu_test.mp4. Only the four series names are documented [1]; drink names/prices blank and grey sheets are slots: needs real menu captures. |
+| 12-17 20:41 | vusal (claude) | 1.10 | Review: receipt walls, Menu 1 and Menu 2 kept separate, preset values under each wall and on every receipt. media/1.10_receipts_test.mp4 (screen + phone, sample data). |
+| 12-17 20:41 | vusal (claude) | 1.9 | Updated: each menu's four preset values now large under its wall (Menu 2's on pink), so the two menus read as different. Same link. |
 | 12-17 20:14 | vusal (claude) | 2.3 | Preview of a new ending: after '100% of what?' the slider returns resting on 100% (0-100 range) so 2.4 can start from the same frame. Waiting for Vusal's OK before replacing the live file. |
 | 12-17 20:14 | vusal (claude) | 2.2 | In production: fold preview built (drinks fold into series, series into one BUBBLE TEA label that lands in Enfaim's real category list [2]). Not uploaded yet. |
 | 12-17 20:14 | vusal (claude) | 2.1 | In production: endless-menu preview built from source [1] (HEYTEA Tea House: 4 documented series, 17 drinks). Drink names/prices left blank; needs real menu captures for the surrounding sheets. |
@@ -53,11 +58,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-17 19:44 | vusal (claude) | 1.8 | First preview made (10 s test, placeholder Menu 2 values), waiting for Vusal's review before upload. |
 | 12-17 19:44 | vusal (claude) | 2.4 | Handed to Animation & Live Action (team decision). Interaction will finish 2.3 so the two can be joined: clean hold on the last frame, end frame and slider layer as handoff files. |
 | 12-17 19:42 | site | 3.4.8 | set status to review |
-| 12-17 19:41 | site | 3.4.8 | File uploaded on the site: NORMAL_3.4.8.mov |
-| 12-17 19:41 | site | 2.4 | set status to doing |
-| 12-17 19:41 | site | 3.4.6 | set status to review |
-| 12-17 19:41 | site | 3.4.6 | File uploaded on the site: NORMAL_3.4.6.mov |
-| 12-17 19:40 | site | 3.4.5 | set status to review |
 
 ## Latest comments on the site / 站点最新留言
 
