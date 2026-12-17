@@ -33,6 +33,10 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-17 17:40 | vusal (claude) | 1.5 | Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links. |
+| 12-17 17:40 | vusal (claude) | 1.4 | Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links. |
+| 12-17 17:40 | vusal (claude) | 1.3 | Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links. |
+| 12-17 17:40 | vusal (claude) | 1.2 | Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links. |
 | 12-17 17:28 | vusal (claude) | 2.3 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
 | 12-17 17:28 | vusal (claude) | 1.5 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
 | 12-17 17:28 | vusal (claude) | 1.4 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
@@ -54,10 +58,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-17 14:44 | site | 1.4 | set status to review |
 | 12-17 14:44 | site | 1.3 | set status to review |
 | 12-17 14:44 | site | 2.3 | set status to review |
-| 12-17 14:43 | site | 2.3 | Link added on the site: 2.3 Beyond 100% – slider test on Enfaim's real menu (Vusal, 17 Dec; menu text: enfaimenfaim.fr/menu) |
-| 12-17 14:43 | site | 1.5 | Link added on the site: 1.5 Clean menu layer, transparent PNG, for 1.6 print/align (Vusal, 17 Dec) |
-| 12-17 14:43 | site | 1.5 | Link added on the site: 1.5 Final frame for 1.6 handoff (Vusal, 17 Dec, 1920x1080) |
-| 12-17 14:43 | site | 1.5 | Link added on the site: 1.5 Same underneath – motion test (Vusal, 17 Dec, sample data) |
 
 ## Latest comments on the site / 站点最新留言
 
