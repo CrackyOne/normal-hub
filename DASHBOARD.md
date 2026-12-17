@@ -11,8 +11,8 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 | Method / 小组 | Owner / 负责人 | Screen time / 时长 | Shots / 镜头 | Progress by seconds / 进度 |
 |---|---|---|---|---|
 | **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `░░░░░░░░░░░░` 0/187 s · 11 todo, 5 review |
-| **Lab** 实验室 | april | 73 s (23% of film) | 19 | `░░░░░░░░░░░░` 0/73 s · 11 todo, 8 doing |
-| **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 10 todo, 1 doing |
+| **Lab** 实验室 | april | 73 s (23% of film) | 19 | `░░░░░░░░░░░░` 0/73 s · 11 todo, 3 doing, 5 review |
+| **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 10 todo, 1 review |
 | **Final edit** 最终剪辑 | all three together | | | todo |
 
 ## Goal / 目标
@@ -33,6 +33,13 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-17 18:54 | vusal (claude) | 2.3 | Slowed the slider test from 8 s to 15.5 s (longer holds on 100% and 120%); same file name |
+| 12-17 18:53 | site | 3.2.6 | set status to review |
+| 12-17 18:53 | site | 3.2.5 | set status to review |
+| 12-17 18:53 | site | 3.2.4 | set status to review |
+| 12-17 18:53 | site | 3.2.3 | set status to review |
+| 12-17 18:53 | site | 3.2.2 | set status to review |
+| 12-17 18:53 | site | 3.2.1 | set status to review |
 | 12-17 18:46 | vusal (claude) | 2.3 | Locked look: paper-slip headline, edge graphic moments; same file name |
 | 12-17 18:46 | vusal (claude) | 1.5 | Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged |
 | 12-17 18:46 | vusal (claude) | 1.4 | Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged |
@@ -47,17 +54,10 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-17 17:28 | vusal (claude) | 1.4 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
 | 12-17 17:28 | vusal (claude) | 1.3 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
 | 12-17 17:28 | vusal (claude) | 1.2 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
-| 12-17 15:48 | site | 3.2.4 | set status to doing |
-| 12-17 15:48 | site | 3.2.3 | set status to doing |
-| 12-17 15:47 | site | 3.2.6 | set status to doing |
-| 12-17 15:47 | site | 3.2.5 | set status to doing |
 | 12-17 15:45 | site | 3.4.7 | set status to doing |
 | 12-17 15:45 | site | 3.4.1 | set status to doing |
 | 12-17 15:45 | site | 3.4.1 | We can just reverse the footage to switch between peeling off and sticking on the label. |
 | 12-17 15:40 | site | 3.4.1 | File uploaded on the site: 视频节点 1.mp4 |
-| 12-17 15:40 | site | 3.4.2 | set status to doing |
-| 12-17 14:52 | site | 3.2.2 | set status to doing |
-| 12-17 14:51 | site | 3.2.1 | set status to doing |
 
 ## Latest comments on the site / 站点最新留言
 
@@ -102,12 +102,12 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 |---|---|---|---|---|---|---|---|---|
 | 3.1.1 | 3:30–3:33 | 3 | Return 回到实验室 | Lab | Lab overhead | april | ⬜ todo |  |
 | 3.1.2 | 3:33–3:37 | 4 | Reveal 揭示工作台 | Lab | Lab overhead | april | ⬜ todo |  |
-| 3.2.1 | 3:37–3:40 | 3 | Dissect 切开奶茶 | Lab | Lab prop / AI-assisted shot | april | 🟦 doing |  |
-| 3.2.2 | 3:40–3:43 | 3 | Extract 抽出糖度滑条 | Lab | Lab prop / AI-assisted shot | april | 🟦 doing |  |
-| 3.2.3 | 3:43–3:45 | 2 | Replace 替换样本 | Lab | Lab overhead | april | 🟦 doing |  |
-| 3.2.4 | 3:45–3:48 | 3 | Transfer 移植滑条 | Lab | Lab prop + text composite | april | 🟦 doing |  |
-| 3.2.5 | 3:48–3:50 | 2 | Push 推出米饭 | Lab | Lab overhead | april | 🟦 doing |  |
-| 3.2.6 | 3:50–3:53 | 3 | Canteen 食堂情境 | Animation & Live Action | AI re-enactment / live action | young | 🟦 doing |  |
+| 3.2.1 | 3:37–3:40 | 3 | Dissect 切开奶茶 | Lab | Lab prop / AI-assisted shot | april | 🟨 review |  |
+| 3.2.2 | 3:40–3:43 | 3 | Extract 抽出糖度滑条 | Lab | Lab prop / AI-assisted shot | april | 🟨 review |  |
+| 3.2.3 | 3:43–3:45 | 2 | Replace 替换样本 | Lab | Lab overhead | april | 🟨 review |  |
+| 3.2.4 | 3:45–3:48 | 3 | Transfer 移植滑条 | Lab | Lab prop + text composite | april | 🟨 review |  |
+| 3.2.5 | 3:48–3:50 | 2 | Push 推出米饭 | Lab | Lab overhead | april | 🟨 review |  |
+| 3.2.6 | 3:50–3:53 | 3 | Canteen 食堂情境 | Animation & Live Action | AI re-enactment / live action | young | 🟨 review |  |
 | 3.2.7 | 3:53–3:58 | 5 | Result 份量选择结果 | Animation & Live Action | Re-enactment + evidence card | young | ⬜ todo |  |
 | 3.3.1 | 3:58–4:01 | 3 | Define M 定义M码 | Lab | Lab overhead | april | ⬜ todo |  |
 | 3.3.2 | 4:01–4:04 | 3 | Two Ms 两个M码 | Lab | Lab × 2 + split screen | april | ⬜ todo |  |

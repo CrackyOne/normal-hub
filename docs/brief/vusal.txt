@@ -1,5 +1,5 @@
 # NORMAL hub brief for Vusal (Luesedem) (AI: Claude)
-Generated 12-17 18:46 local time. Film runtime 5:17.
+Generated 12-17 18:54 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -94,17 +94,17 @@ None.
 - 12-17 14:44 site [1.4]: set status to review
 - 12-17 14:44 site [1.5]: set status to review
 - 12-17 14:46 site [3.2.5]: File uploaded on the site: jimeng-2026-12-17-2330-一个10秒的高质量连续镜头，通过动作匹配剪辑，从 THE NORMAL LAB ....mp4
-- 12-17 14:51 site [3.2.1]: set status to doing
-- 12-17 14:52 site [3.2.2]: set status to doing
 - 12-17 15:40 site [3.4.2]: set status to doing
 - 12-17 15:40 site [3.4.1]: File uploaded on the site: 视频节点 1.mp4
 - 12-17 15:45 site [3.4.1]: We can just reverse the footage to switch between peeling off and sticking on the label.
 - 12-17 15:45 site [3.4.1]: set status to doing
 - 12-17 15:45 site [3.4.7]: set status to doing
-- 12-17 15:47 site [3.2.5]: set status to doing
-- 12-17 15:47 site [3.2.6]: set status to doing
-- 12-17 15:48 site [3.2.3]: set status to doing
-- 12-17 15:48 site [3.2.4]: set status to doing
+- 12-17 18:53 site [3.2.1]: set status to review
+- 12-17 18:53 site [3.2.2]: set status to review
+- 12-17 18:53 site [3.2.3]: set status to review
+- 12-17 18:53 site [3.2.4]: set status to review
+- 12-17 18:53 site [3.2.5]: set status to review
+- 12-17 18:53 site [3.2.6]: set status to review
 
 ## Comments and files left on the Storyboard Workspace site
 - 12-17 14:41 [1.2] link: 1.2 Order – motion test (Vusal, 17 Dec, sample data, 10 s sped up) https://crackyone.github.io/normal-hub/media/1.2_order_test.mp4
