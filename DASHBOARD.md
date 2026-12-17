@@ -12,7 +12,7 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 |---|---|---|---|---|
 | **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `░░░░░░░░░░░░` 0/187 s · 8 todo, 3 doing, 5 review |
 | **Lab** 实验室 | april | 73 s (23% of film) | 19 | `░░░░░░░░░░░░` 0/73 s · 11 todo, 3 doing, 5 review |
-| **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 9 todo, 2 review |
+| **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 1 doing, 10 review |
 | **Final edit** 最终剪辑 | all three together | | | todo |
 
 ## Goal / 目标
@@ -21,7 +21,7 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 - **vusal**: 5/5 (1.2, 1.3, 1.4, 1.5, 1.8, 1.9, 2.3, 2.4)
 - **april**: 5/5 (3.2.1, 3.2.2, 3.2.3, 3.2.4, 3.2.5, 3.4.1, 3.4.2, 3.4.7)
-- **young**: 2/5 (1.1, 3.2.6)
+- **young**: 5/5 (1.1, 2.6, 2.7, 3.2.6, 3.2.7, 3.4.3, 3.4.4, 3.4.5, 3.4.6, 3.4.8, 3.4.9)
 
 ## Open feedback / 待处理反馈
 
@@ -33,31 +33,31 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-17 19:44 | vusal (claude) | 1.9 | First preview made (10 s, two walls side by side, sample data), waiting for Vusal's review before upload. |
+| 12-17 19:44 | vusal (claude) | 1.8 | First preview made (10 s test, placeholder Menu 2 values), waiting for Vusal's review before upload. |
+| 12-17 19:44 | vusal (claude) | 2.4 | Handed to Animation & Live Action (team decision). Interaction will finish 2.3 so the two can be joined: clean hold on the last frame, end frame and slider layer as handoff files. |
+| 12-17 19:42 | site | 3.4.8 | set status to review |
+| 12-17 19:41 | site | 3.4.8 | File uploaded on the site: NORMAL_3.4.8.mov |
+| 12-17 19:41 | site | 3.4.9 | set status to doing |
+| 12-17 19:41 | site | 2.4 | set status to doing |
+| 12-17 19:41 | site | 3.4.6 | set status to review |
+| 12-17 19:41 | site | 3.4.6 | File uploaded on the site: NORMAL_3.4.6.mov |
+| 12-17 19:40 | site | 3.4.5 | set status to review |
+| 12-17 19:40 | site | 3.4.5 | File uploaded on the site: NORMAL_3.4.5.mov |
+| 12-17 19:40 | site | 3.4.4 | File uploaded on the site: NORMAL_3.4.4.mov |
+| 12-17 19:40 | site | 3.4.4 | set status to review |
+| 12-17 19:40 | site | 3.4.3 | set status to review |
+| 12-17 19:40 | site | 3.2.7 | set status to review |
+| 12-17 19:39 | site | 3.4.3 | File uploaded on the site: NORMAL_3.4.3.mov |
+| 12-17 19:39 | site | 3.2.7 | File uploaded on the site: NORMAL_3.2.7.mov |
+| 12-17 19:39 | site | 2.7 | set status to review |
+| 12-17 19:38 | site | 2.7 | File uploaded on the site: NORMAL_2.7.mov |
+| 12-17 19:38 | site | 2.6 | set status to review |
+| 12-17 19:38 | site | 2.6 | File uploaded on the site: NORMAL_2.6.mov |
 | 12-17 19:35 | vusal (claude) | 2.4 | In production: redefining 100% with sugar cubes and a compressed ruler, continues the 2.3 slider. Hand footage needed from Animation & Live Action. |
 | 12-17 19:35 | vusal (claude) | 1.9 | In production: Menu 1 vs Menu 2 cup-wall comparison, kept defaults, locked look. |
 | 12-17 19:35 | vusal (claude) | 1.8 | In production: second order round with Menu 2, reusing the 1.2 cup wall in the locked look. Needs Menu 2's four default values agreed with Lab (1.7). |
-| 12-17 19:35 | site | 2.4 | set status to doing |
 | 12-17 19:34 | site | 1.9 | set status to doing |
-| 12-17 19:34 | site | 1.8 | set status to doing |
-| 12-17 19:33 | site | 1.1 | File uploaded on the site: NORMAL_1.1.mov |
-| 12-17 19:32 | site | 1.1 | set status to review |
-| 12-17 18:54 | vusal (claude) | 2.3 | Slowed the slider test from 8 s to 15.5 s (longer holds on 100% and 120%); same file name |
-| 12-17 18:53 | site | 3.2.6 | set status to review |
-| 12-17 18:53 | site | 3.2.5 | set status to review |
-| 12-17 18:53 | site | 3.2.4 | set status to review |
-| 12-17 18:53 | site | 3.2.3 | set status to review |
-| 12-17 18:53 | site | 3.2.2 | set status to review |
-| 12-17 18:53 | site | 3.2.1 | set status to review |
-| 12-17 18:46 | vusal (claude) | 2.3 | Locked look: paper-slip headline, edge graphic moments; same file name |
-| 12-17 18:46 | vusal (claude) | 1.5 | Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged |
-| 12-17 18:46 | vusal (claude) | 1.4 | Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged |
-| 12-17 18:46 | vusal (claude) | 1.3 | Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged |
-| 12-17 18:46 | vusal (claude) | 1.2 | Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged |
-| 12-17 17:40 | vusal (claude) | 1.5 | Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links. |
-| 12-17 17:40 | vusal (claude) | 1.4 | Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links. |
-| 12-17 17:40 | vusal (claude) | 1.3 | Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links. |
-| 12-17 17:40 | vusal (claude) | 1.2 | Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links. |
-| 12-17 17:28 | vusal (claude) | 2.3 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
 
 ## Latest comments on the site / 站点最新留言
 
@@ -93,8 +93,8 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 2.3 | 2:53–3:01 | 8 | Beyond 100% 超过100% | Interaction & Motion | Code · sweetness slider | vusal | 🟨 review | [open](https://crackyone.github.io/normal-hub/media/2.3_beyond-100_test.mp4) |
 | 2.4 | 3:01–3:11 | 10 | Redefine 100% 重新定义100% | Interaction & Motion | Code · ruler and cubes + hand composite | vusal | 🟦 doing |  |
 | 2.5 | 3:11–3:17 | 6 | Policy 政策 | Interaction & Motion | Code · grade labels | vusal | ⬜ todo |  |
-| 2.6 | 3:17–3:27 | 10 | Siu Dai by default 默认少糖 | Animation & Live Action | AI re-enactment / live action + graphics | young | ⬜ todo |  |
-| 2.7 | 3:27–3:30 | 3 | Match cut 菜单匹配转场 | Animation & Live Action | Composite / match cut | young | ⬜ todo |  |
+| 2.6 | 3:17–3:27 | 10 | Siu Dai by default 默认少糖 | Animation & Live Action | AI re-enactment / live action + graphics | young | 🟨 review |  |
+| 2.7 | 3:27–3:30 | 3 | Match cut 菜单匹配转场 | Animation & Live Action | Composite / match cut | young | 🟨 review |  |
 
 ### Part 3 · Beyond Boba (91 s)
 
@@ -108,7 +108,7 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 3.2.4 | 3:45–3:48 | 3 | Transfer 移植滑条 | Lab | Lab prop + text composite | april | 🟨 review |  |
 | 3.2.5 | 3:48–3:50 | 2 | Push 推出米饭 | Lab | Lab overhead | april | 🟨 review |  |
 | 3.2.6 | 3:50–3:53 | 3 | Canteen 食堂情境 | Animation & Live Action | AI re-enactment / live action | young | 🟨 review |  |
-| 3.2.7 | 3:53–3:58 | 5 | Result 份量选择结果 | Animation & Live Action | Re-enactment + evidence card | young | ⬜ todo |  |
+| 3.2.7 | 3:53–3:58 | 5 | Result 份量选择结果 | Animation & Live Action | Re-enactment + evidence card | young | 🟨 review |  |
 | 3.3.1 | 3:58–4:01 | 3 | Define M 定义M码 | Lab | Lab overhead | april | ⬜ todo |  |
 | 3.3.2 | 4:01–4:04 | 3 | Two Ms 两个M码 | Lab | Lab × 2 + split screen | april | ⬜ todo |  |
 | 3.3.3 | 4:04–4:07 | 3 | Multiply 实验台增殖 | Lab | Lab footage + mosaic / AI optional | april | ⬜ todo |  |
@@ -117,13 +117,13 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 3.3.6 | 4:13–4:16 | 3 | One body 同一身体 | Interaction & Motion | Code · fixed waist marker | vusal | ⬜ todo |  |
 | 3.4.1 | 4:16–4:19 | 3 | Autoplay 贴上自动播放 | Lab | Lab overhead | april | 🟦 doing |  |
 | 3.4.2 | 4:19–4:21 | 2 | Push 推出手机 | Lab | Lab overhead | april | 🟦 doing |  |
-| 3.4.3 | 4:21–4:25 | 4 | World A 世界A | Animation & Live Action | AI scene / live action | young | ⬜ todo |  |
-| 3.4.4 | 4:25–4:30 | 5 | Time passes 时间流逝 | Animation & Live Action | AI continuity + time overlay | young | ⬜ todo |  |
-| 3.4.5 | 4:30–4:35 | 5 | Parallel world 平行世界 | Animation & Live Action | Split screen / composite | young | ⬜ todo |  |
-| 3.4.6 | 4:35–4:37 | 2 | World B 世界B | Animation & Live Action | Edit / motion | young | ⬜ todo |  |
+| 3.4.3 | 4:21–4:25 | 4 | World A 世界A | Animation & Live Action | AI scene / live action | young | 🟨 review |  |
+| 3.4.4 | 4:25–4:30 | 5 | Time passes 时间流逝 | Animation & Live Action | AI continuity + time overlay | young | 🟨 review |  |
+| 3.4.5 | 4:30–4:35 | 5 | Parallel world 平行世界 | Animation & Live Action | Split screen / composite | young | 🟨 review |  |
+| 3.4.6 | 4:35–4:37 | 2 | World B 世界B | Animation & Live Action | Edit / motion | young | 🟨 review |  |
 | 3.4.7 | 4:37–4:40 | 3 | Remove 移除自动播放 | Lab | Lab overhead | april | 🟦 doing |  |
-| 3.4.8 | 4:40–4:45 | 5 | Pause 暂停选择 | Animation & Live Action | AI / live action + UI composite | young | ⬜ todo |  |
-| 3.4.9 | 4:45–4:50 | 5 | Two nights 两种夜晚 | Animation & Live Action | Split screen / composite | young | ⬜ todo |  |
+| 3.4.8 | 4:40–4:45 | 5 | Pause 暂停选择 | Animation & Live Action | AI / live action + UI composite | young | 🟨 review |  |
+| 3.4.9 | 4:45–4:50 | 5 | Two nights 两种夜晚 | Animation & Live Action | Split screen / composite | young | 🟦 doing |  |
 | 3.5.1 | 4:50–4:53 | 3 | Samples 所有样本 | Lab | Lab overhead | april | ⬜ todo |  |
 | 3.5.2 | 4:53–4:57 | 4 | Components 设计组件 | Lab | Lab overhead | april | ⬜ todo |  |
 | 3.5.3 | 4:57–5:01 | 4 | Result 实验结果 | Lab | Lab + typography | april | ⬜ todo |  |

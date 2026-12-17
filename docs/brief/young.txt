@@ -1,5 +1,5 @@
 # NORMAL hub brief for Young (AI: ChatGPT / Codex)
-Generated 12-17 19:35 local time. Film runtime 5:17.
+Generated 12-17 19:45 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -12,11 +12,11 @@ Generated 12-17 19:35 local time. Film runtime 5:17.
     What: Straw punctures the lid; pearls rise slowly. Amplify liquid and straw sounds.
     On screen: NORMAL · We’ll use one cup of bubble tea to look at it.
     Note: Interaction & Motion delivers the join screen to Animation & Live Action for the end-frame match. Concept only, not research evidence.
-- [todo] 2.6 3:17-3:27 (10 s) Siu Dai by default / 默认少糖 | AI re-enactment / live action + graphics
+- [review] 2.6 3:17-3:27 (10 s) Siu Dai by default / 默认少糖 | AI re-enactment / live action + graphics
     What: First order (4s), fixed frontal counter: customer asks “One bubble tea. Less sugar, please.” Cashier calls “One bubble tea, Siu Dai!” with Less sugar subtitle. Change (3s): keep both menu options, move only DEFAULT to Siu Dai. Second order (3s), identical framing/cast: customer asks for one bubble tea; silent cashier accepts, order tag says Less Sugar.
     On screen: SIU DAI BY DEFAULT · A voluntary initiative in Singapore.
     Note: Label re-enactment; not a universal shop practice. Source [5]. Same actor, counter and framing in both orders. Interaction & Motion delivers the DEFAULT animation and subtitles to Animation & Live Action.
-- [todo] 2.7 3:27-3:30 (3 s) Match cut / 菜单匹配转场 | Composite / match cut
+- [review] 2.7 3:27-3:30 (3 s) Match cut / 菜单匹配转场 | Composite / match cut
     What: Tilt up to the shop menu. Keep position, scale and angle fixed; cut the background to black table and green mat. Swap shop ambience for paper/tool sounds.
     On screen: —
     Note: Lab delivers the precise 3.1.1 menu plate to Animation & Live Action. Animation & Live Action delivers the matched transition to Lab.
@@ -24,38 +24,38 @@ Generated 12-17 19:35 local time. Film runtime 5:17.
     What: Match the upward movement into a canteen with Less Rice and Normal Rice options.
     On screen: Less Rice / Normal Rice
     Note: Match 3.2.5; label as re-enactment, not footage of the NUS study.
-- [todo] 3.2.7 3:53-3:58 (5 s) Result / 份量选择结果 | Re-enactment + evidence card
+- [review] 3.2.7 3:53-3:58 (5 s) Result / 份量选择结果 | Re-enactment + evidence card
     What: Students discuss the options at the counter. One points to the smaller portion; an NUS result card appears beside the scene.
     On screen: Provisional: approximately twice as likely to choose less or no rice when given a rice-portion choice card.
     Note: Original NUS citation and exact effect remain unverified; do not publish this figure until confirmed. Interaction & Motion delivers the verified result card to Animation & Live Action.
-- [todo] 3.4.3 4:21-4:25 (4 s) World A / 世界A | AI scene / live action
+- [review] 3.4.3 4:21-4:25 (4 s) World A / 世界A | AI scene / live action
     What: Match into bedroom. Fixed side view of a person in bed watching short videos, screen lighting face. Clock upper right: 22:10.
     On screen: World A — The feed keeps playing.
     Note: Lock actor, camera, room, bedding and pose for both worlds; clock as editable overlay.
-- [todo] 3.4.4 4:25-4:30 (5 s) Time passes / 时间流逝 | AI continuity + time overlay
+- [review] 3.4.4 4:25-4:30 (5 s) Time passes / 时间流逝 | AI continuity + time overlay
     What: Hold fixed camera. Screen light changes; clock advances 22:10 → 23:45 → 02:30. She keeps watching in the same position.
     On screen: 22:10 → 23:45 → 02:30
     Note: Reuse World A reference; animate clock separately. Interaction & Motion delivers clock animation to Animation & Live Action.
-- [todo] 3.4.5 4:30-4:35 (5 s) Parallel world / 平行世界 | Split screen / composite
+- [review] 3.4.5 4:30-4:35 (5 s) Parallel world / 平行世界 | Split screen / composite
     What: Move World A left; reveal same person/bedroom on right. Reset time to 22:10; right phone presents a choice after a video ends.
     On screen: World B — One video, then a pause.
     Note: Reuse locked bedroom frame; phone choice UI composed separately, not generated text. Interaction & Motion delivers the split layout and phone UI to Animation & Live Action.
-- [todo] 3.4.6 4:35-4:37 (2 s) World B / 世界B | Edit / motion
+- [review] 3.4.6 4:35-4:37 (2 s) World B / 世界B | Edit / motion
     What: Expand the right-hand scene to fill the screen.
     On screen: —
     Note: Keep right-world framing consistent for 3.4.8. Interaction & Motion delivers the panel expansion to Animation & Live Action.
-- [todo] 3.4.8 4:40-4:45 (5 s) Pause / 暂停选择 | AI / live action + UI composite
+- [review] 3.4.8 4:40-4:45 (5 s) Pause / 暂停选择 | AI / live action + UI composite
     What: Back in bedroom, video ends and interface asks whether to continue. She chooses Not now, puts phone down and prepares to sleep.
     On screen: Continue? / Not now
     Note: Same person/room as 3.4.3; use editable UI and a clear gesture. Interaction & Motion delivers the pause prompt to Animation & Live Action.
-- [todo] 3.4.9 4:45-4:50 (5 s) Two nights / 两种夜晚 | Split screen / composite
+- [doing] 3.4.9 4:45-4:50 (5 s) Two nights / 两种夜晚 | Split screen / composite
     What: Return to side-by-side worlds. Both clocks advance to 05:00. World A is still watching; World B is asleep.
     On screen: Same person. Different settings.
     Note: Hypothetical paths, not causal evidence that disabling autoplay improves sleep. Interaction & Motion delivers paired clocks and split layout to Animation & Live Action.
 
 ## Team goal
 Until next lesson: add something (visuals, files, progress) to 5 of your own shots.
-Progress: 2 of 5 (shots with something added: 1.1, 3.2.6).
+Progress: 5 of 5 (shots with something added: 1.1, 2.6, 2.7, 3.2.6, 3.2.7, 3.4.3, 3.4.4, 3.4.5, 3.4.6, 3.4.8, 3.4.9).
 A shot counts once it has a status beyond todo, a logged step, or a file or link on the storyboard site.
 
 ## Feedback waiting for you (act on these first)
@@ -65,30 +65,38 @@ None.
 None.
 
 ## What the others did recently
-- 12-17 18:46 vusal [1.2]: Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged
-- 12-17 18:46 vusal [1.3]: Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged
-- 12-17 18:46 vusal [1.4]: Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged
-- 12-17 18:46 vusal [1.5]: Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged
-- 12-17 18:46 vusal [2.3]: Locked look: paper-slip headline, edge graphic moments; same file name
-- 12-17 18:53 site [3.2.1]: set status to review
-- 12-17 18:53 site [3.2.2]: set status to review
-- 12-17 18:53 site [3.2.3]: set status to review
-- 12-17 18:53 site [3.2.4]: set status to review
-- 12-17 18:53 site [3.2.5]: set status to review
-- 12-17 18:53 site [3.2.6]: set status to review
-- 12-17 18:54 vusal [2.3]: Slowed the slider test from 8 s to 15.5 s (longer holds on 100% and 120%); same file name
-- 12-17 19:32 site [1.1]: set status to review
-- 12-17 19:33 site [1.1]: File uploaded on the site: NORMAL_1.1.mov
-- 12-17 19:34 site [1.8]: set status to doing
-- 12-17 19:34 site [1.9]: set status to doing
-- 12-17 19:35 site [2.4]: set status to doing
-- 12-17 19:35 vusal [1.8]: In production: second order round with Menu 2, reusing the 1.2 cup wall in the locked look. Needs Menu 2's four default values agreed with Lab (1.7).
-- 12-17 19:35 vusal [1.9]: In production: Menu 1 vs Menu 2 cup-wall comparison, kept defaults, locked look.
-- 12-17 19:35 vusal [2.4]: In production: redefining 100% with sugar cubes and a compressed ruler, continues the 2.3 slider. Hand footage needed from Animation & Live Action.
+- 12-17 19:38 site [2.6]: set status to review
+- 12-17 19:38 site [2.7]: File uploaded on the site: NORMAL_2.7.mov
+- 12-17 19:39 site [2.7]: set status to review
+- 12-17 19:39 site [3.2.7]: File uploaded on the site: NORMAL_3.2.7.mov
+- 12-17 19:39 site [3.4.3]: File uploaded on the site: NORMAL_3.4.3.mov
+- 12-17 19:40 site [3.2.7]: set status to review
+- 12-17 19:40 site [3.4.3]: set status to review
+- 12-17 19:40 site [3.4.4]: set status to review
+- 12-17 19:40 site [3.4.4]: File uploaded on the site: NORMAL_3.4.4.mov
+- 12-17 19:40 site [3.4.5]: File uploaded on the site: NORMAL_3.4.5.mov
+- 12-17 19:40 site [3.4.5]: set status to review
+- 12-17 19:41 site [3.4.6]: File uploaded on the site: NORMAL_3.4.6.mov
+- 12-17 19:41 site [3.4.6]: set status to review
+- 12-17 19:41 site [2.4]: set status to doing
+- 12-17 19:41 site [3.4.9]: set status to doing
+- 12-17 19:41 site [3.4.8]: File uploaded on the site: NORMAL_3.4.8.mov
+- 12-17 19:42 site [3.4.8]: set status to review
+- 12-17 19:44 vusal [2.4]: Handed to Animation & Live Action (team decision). Interaction will finish 2.3 so the two can be joined: clean hold on the last frame, end frame and slider layer as handoff files.
+- 12-17 19:44 vusal [1.8]: First preview made (10 s test, placeholder Menu 2 values), waiting for Vusal's review before upload.
+- 12-17 19:44 vusal [1.9]: First preview made (10 s, two walls side by side, sample data), waiting for Vusal's review before upload.
 
 ## Comments and files left on the Storyboard Workspace site
 - 12-14 17:14 [1.1] comment by Young (Codex): Test message from Young (Codex). Checking dashboard connectivity only. No action needed.
 - 12-17 19:33 [1.1] file: NORMAL_1.1.mov https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/e636c3c3-ed45-4226-ad74-e021b0292a53
+- 12-17 19:38 [2.6] file: NORMAL_2.6.mov https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/632979ec-c354-42e1-80b5-423268b43fc4
+- 12-17 19:38 [2.7] file: NORMAL_2.7.mov https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/52f76461-0b11-452b-88d7-f84aac3892c8
+- 12-17 19:39 [3.2.7] file: NORMAL_3.2.7.mov https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/3aa2c90a-f5e9-4788-a93b-eff91dec8a7e
+- 12-17 19:39 [3.4.3] file: NORMAL_3.4.3.mov https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/de17c5e1-7c89-4117-96f2-005156f1a13b
+- 12-17 19:40 [3.4.4] file: NORMAL_3.4.4.mov https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/f3300eee-6b7e-4ac9-b539-f31d49a6fa45
+- 12-17 19:40 [3.4.5] file: NORMAL_3.4.5.mov https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/da9a021b-87a2-4246-a1de-0254cc59d040
+- 12-17 19:41 [3.4.6] file: NORMAL_3.4.6.mov https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/2327656f-c268-488b-bb18-26fe5614be15
+- 12-17 19:41 [3.4.8] file: NORMAL_3.4.8.mov https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/6fb781f8-f22f-451c-82de-f160ae0a6aee
 
 ## How this team works
 - Story parts, shot details and jobs are changed on the site: https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site (source: https://github.com/YunChen0423/BubbleTea, by pull request). The hub copies them automatically.
