@@ -33,6 +33,11 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-17 18:46 | vusal (claude) | 2.3 | Locked look: paper-slip headline, edge graphic moments; same file name |
+| 12-17 18:46 | vusal (claude) | 1.5 | Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged |
+| 12-17 18:46 | vusal (claude) | 1.4 | Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged |
+| 12-17 18:46 | vusal (claude) | 1.3 | Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged |
+| 12-17 18:46 | vusal (claude) | 1.2 | Locked look (team-approved collage style): big screen without phone + phone screen joined side by side; same file name, link unchanged |
 | 12-17 17:40 | vusal (claude) | 1.5 | Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links. |
 | 12-17 17:40 | vusal (claude) | 1.4 | Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links. |
 | 12-17 17:40 | vusal (claude) | 1.3 | Print style tweak: key numbers now sit on pink tags (like the 80%/120% tags in April's guide). Same links. |
@@ -53,11 +58,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-17 15:40 | site | 3.4.2 | set status to doing |
 | 12-17 14:52 | site | 3.2.2 | set status to doing |
 | 12-17 14:51 | site | 3.2.1 | set status to doing |
-| 12-17 14:46 | site | 3.2.5 | File uploaded on the site: jimeng-2026-12-17-2330-一个10秒的高质量连续镜头，通过动作匹配剪辑，从 THE NORMAL LAB ....mp4 |
-| 12-17 14:44 | site | 1.5 | set status to review |
-| 12-17 14:44 | site | 1.4 | set status to review |
-| 12-17 14:44 | site | 1.3 | set status to review |
-| 12-17 14:44 | site | 2.3 | set status to review |
 
 ## Latest comments on the site / 站点最新留言
 
