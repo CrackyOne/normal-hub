@@ -31,3 +31,5 @@
 {"ts": "2026-12-17T11:44:47Z", "by": "vusal", "type": "log", "msg": "Handed to Animation & Live Action (team decision). Interaction will finish 2.3 so the two can be joined: clean hold on the last frame, end frame and slider layer as handoff files.", "shot": "2.4", "ai": "claude"}
 {"ts": "2026-12-17T11:44:47Z", "by": "vusal", "type": "log", "msg": "First preview made (10 s test, placeholder Menu 2 values), waiting for Vusal's review before upload.", "shot": "1.8", "ai": "claude"}
 {"ts": "2026-12-17T11:44:48Z", "by": "vusal", "type": "log", "msg": "First preview made (10 s, two walls side by side, sample data), waiting for Vusal's review before upload.", "shot": "1.9", "ai": "claude"}
+{"ts": "2026-12-17T11:57:37Z", "by": "vusal", "type": "log", "msg": "Uploaded motion test (big screen + phone, 10 s, placeholder Menu 2 values): docs/media/1.8_order-again_test.mp4. Set to review.", "shot": "1.8", "ai": "claude"}
+{"ts": "2026-12-17T11:57:37Z", "by": "vusal", "type": "log", "msg": "Uploaded motion test (big screen + phone, 10 s, sample data): docs/media/1.9_compare_test.mp4. Set to review.", "shot": "1.9", "ai": "claude"}
