@@ -33,3 +33,4 @@
 {"ts": "2026-12-17T11:44:48Z", "by": "vusal", "type": "log", "msg": "First preview made (10 s, two walls side by side, sample data), waiting for Vusal's review before upload.", "shot": "1.9", "ai": "claude"}
 {"ts": "2026-12-17T11:57:37Z", "by": "vusal", "type": "log", "msg": "Uploaded motion test (big screen + phone, 10 s, placeholder Menu 2 values): docs/media/1.8_order-again_test.mp4. Set to review.", "shot": "1.8", "ai": "claude"}
 {"ts": "2026-12-17T11:57:37Z", "by": "vusal", "type": "log", "msg": "Uploaded motion test (big screen + phone, 10 s, sample data): docs/media/1.9_compare_test.mp4. Set to review.", "shot": "1.9", "ai": "claude"}
+{"ts": "2026-12-17T11:59:42Z", "by": "vusal", "type": "log", "msg": "Handoff files for 2.4 (now Animation & Live Action): media/2.3_slider-at-100_frame.jpg, media/2.3_end-frame.jpg, media/2.3_slider_source.html (exact slider geometry and style).", "shot": "2.3", "ai": "claude"}
