@@ -109,6 +109,18 @@
    "shot": "3.4.9",
    "ts": "2026-12-17T11:46:23Z",
    "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/df157220-496a-4237-a978-fe7dfe0f4ef7"
+  },
+  {
+   "name": "NORMAL_2.4.mov",
+   "shot": "2.4",
+   "ts": "2026-12-17T12:55:31Z",
+   "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/2cee4b3d-ae6c-4754-bb7f-0f736ac990f1"
+  },
+  {
+   "name": "kling_20261217_作品_一个7秒的视频_从奶_5456_0 (2).mp4",
+   "shot": "3.1.1",
+   "ts": "2026-12-17T15:31:07Z",
+   "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/6dc66e8f-88d8-43a7-a24b-3aeb8b872dd6"
   }
  ],
  "links": [
@@ -165,12 +177,42 @@
    "shot": "1.9",
    "ts": "2026-12-17T11:58:24Z",
    "url": "https://crackyone.github.io/normal-hub/media/1.9_compare_test.mp4"
+  },
+  {
+   "name": "1.10 Receipts – motion test, screen + phone (Vusal, 17 Dec, sample data)",
+   "shot": "1.10",
+   "ts": "2026-12-17T12:41:38Z",
+   "url": "https://crackyone.github.io/normal-hub/media/1.10_receipts_test.mp4"
+  },
+  {
+   "name": "2.1 Endless menu – motion test (Vusal, 17 Dec; drink names blank, grey sheets await real menu captures)",
+   "shot": "2.1",
+   "ts": "2026-12-17T12:42:33Z",
+   "url": "https://crackyone.github.io/normal-hub/media/2.1_endless-menu_test.mp4"
+  },
+  {
+   "name": "2.2 Menu folds – motion test (Vusal, 17 Dec; Enfaim category list from enfaimenfaim.fr/menu)",
+   "shot": "2.2",
+   "ts": "2026-12-17T12:43:00Z",
+   "url": "https://crackyone.github.io/normal-hub/media/2.2_menu-folds_test.mp4"
   }
  ],
  "notes": {
   "3.4.1": {
    "text": "We can just reverse the footage to switch between peeling off and sticking on the label.",
    "ts": "2026-12-17T07:45:38Z"
+  },
+  "leadI": {
+   "text": "Vusal",
+   "ts": "2026-12-17T12:55:12Z"
+  },
+  "leadL": {
+   "text": "April",
+   "ts": "2026-12-17T12:55:07Z"
+  },
+  "leadO": {
+   "text": "Young",
+   "ts": "2026-12-17T12:55:02Z"
   },
   "team1.3": {
    "text": "I",
@@ -191,8 +233,8 @@
    "ts": "2026-12-17T11:32:28Z"
   },
   "1.10": {
-   "status": "doing",
-   "ts": "2026-12-17T12:14:14Z"
+   "status": "review",
+   "ts": "2026-12-17T12:42:03Z"
   },
   "1.2": {
    "status": "review",
@@ -219,20 +261,20 @@
    "ts": "2026-12-17T11:58:59Z"
   },
   "2.1": {
-   "status": "doing",
-   "ts": "2026-12-17T12:02:34Z"
+   "status": "review",
+   "ts": "2026-12-17T12:44:45Z"
   },
   "2.2": {
-   "status": "doing",
-   "ts": "2026-12-17T12:02:58Z"
+   "status": "review",
+   "ts": "2026-12-17T12:43:13Z"
   },
   "2.3": {
    "status": "review",
    "ts": "2026-12-17T06:44:12Z"
   },
   "2.4": {
-   "status": "doing",
-   "ts": "2026-12-17T11:41:41Z"
+   "status": "review",
+   "ts": "2026-12-17T12:55:31Z"
   },
   "2.6": {
    "status": "review",
@@ -241,6 +283,14 @@
   "2.7": {
    "status": "review",
    "ts": "2026-12-17T11:39:31Z"
+  },
+  "3.1.1": {
+   "status": "doing",
+   "ts": "2026-12-17T13:11:11Z"
+  },
+  "3.1.2": {
+   "status": "doing",
+   "ts": "2026-12-17T13:11:14Z"
   },
   "3.2.1": {
    "status": "review",
@@ -269,6 +319,22 @@
   "3.2.7": {
    "status": "review",
    "ts": "2026-12-17T11:40:00Z"
+  },
+  "3.3.1": {
+   "status": "doing",
+   "ts": "2026-12-17T13:13:04Z"
+  },
+  "3.3.2": {
+   "status": "doing",
+   "ts": "2026-12-17T13:13:08Z"
+  },
+  "3.3.3": {
+   "status": "doing",
+   "ts": "2026-12-17T13:13:12Z"
+  },
+  "3.3.4": {
+   "status": "doing",
+   "ts": "2026-12-17T13:13:15Z"
   },
   "3.4.1": {
    "status": "doing",

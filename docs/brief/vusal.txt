@@ -1,5 +1,5 @@
 # NORMAL hub brief for Vusal (Luesedem) (AI: Claude)
-Generated 12-17 20:41 local time. Film runtime 5:17.
+Generated 12-18 01:10 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -32,15 +32,15 @@ Generated 12-17 20:41 local time. Film runtime 5:17.
     What: Compare both cup walls. Colours differ; the grey layer has moved. Display actual live data.
     On screen: Menu 1 vs Menu 2: retained defaults
     Note: Use both rounds; show the actual result even if the expected difference is small.
-- [doing] 1.10 2:33-2:38 (5 s) Receipts / bridge / 小票墙 / 转场 | Live data + transition
+- [review] 1.10 2:33-2:38 (5 s) Receipts / bridge / 小票墙 / 转场 | Live data + transition
     What: Orders become receipts, forming a wall. Fade to the question.
     On screen: If every brand sets its own normal, who sets it beyond a brand?
     Note: Interaction & Motion matches the question frame and timing to 2.1. Preserve live order numbers.
-- [doing] 2.1 2:38-2:46 (8 s) Endless menu / 无限延伸的菜单 | Code · menu scan
+- [review] 2.1 2:38-2:46 (8 s) Endless menu / 无限延伸的菜单 | Code · menu scan
     What: Fade the question. Start close on the upper-left of an oversized tea menu; pan across milk tea, tea latte, lemon tea, pure tea and other documented categories. Accelerate scan and sound; pull back sharply to reveal the seemingly endless menu assembled from real menus.
     On screen: An entire menu here.
     Note: Use documented HEYTEA menu categories [1]; no invented item counts.
-- [doing] 2.2 2:46-2:53 (7 s) Fold / 菜单折叠 | Code · accordion fold
+- [review] 2.2 2:46-2:53 (7 s) Fold / 菜单折叠 | Code · accordion fold
     What: Accordion-fold the menu; drinks collapse into categories and then into a single BUBBLE TEA label. Pull back to reveal the label among rolls, poké and desserts in a restaurant menu. Credit specific examples.
     On screen: A category there.
     Note: Match 2.1 menu; use actual Enfaim menu [2]. Specific contexts, not national generalizations.
@@ -48,7 +48,7 @@ Generated 12-17 20:41 local time. Film runtime 5:17.
     What: Zoom into Enfaim sweetness options. A 0–100% slider fills the frame; knob clicks at 100%, pauses, then extends to 120%. Reveal the actual menu with 120% highlighted.
     On screen: 100% of what?
     Note: Use real menu capture [2]; avoid hallucinated text.
-- [doing] 2.4 3:01-3:11 (10 s) Redefine 100% / 重新定义100% | Code · ruler and cubes + hand composite
+- [review] 2.4 3:01-3:11 (10 s) Redefine 100% / 重新定义100% | Code · ruler and cubes + hand composite
     What: Rebuild a 0–100% scale with sugar cubes above. Knob stays at 100%; a hand compresses the ruler to half its length, half the cubes fall away, and the end still reads 100%. Split-screen before/after; identify LiHO's new 100% as former 50%.
     On screen: Same percentage. Different amount.
     Note: Animation & Live Action delivers hand footage to Interaction & Motion for the coded ruler, label and cube animation. Relative added sugar only, not measured grams or total sugar [3].
@@ -85,37 +85,38 @@ None.
 - F-1217-064042-vusal-cfd5 to april on shot 1.6: For 1.6: the 1.5 final frame and a clean transparent Menu 1 layer (1920x1080, same scale as the frame) are ready to print and align: https://crackyone.github.io/normal-hub/media/1.5_final-frame.jpg and https://crackyone.github.io/normal-hub/media/1.5_menu-layer_transparent.png
 
 ## What the others did recently
-- 12-17 19:40 site [3.2.7]: set status to review
-- 12-17 19:40 site [3.4.3]: set status to review
-- 12-17 19:40 site [3.4.4]: set status to review
-- 12-17 19:40 site [3.4.4]: File uploaded on the site: NORMAL_3.4.4.mov
-- 12-17 19:40 site [3.4.5]: File uploaded on the site: NORMAL_3.4.5.mov
-- 12-17 19:40 site [3.4.5]: set status to review
-- 12-17 19:41 site [3.4.6]: File uploaded on the site: NORMAL_3.4.6.mov
-- 12-17 19:41 site [3.4.6]: set status to review
-- 12-17 19:41 site [2.4]: set status to doing
-- 12-17 19:41 site [3.4.8]: File uploaded on the site: NORMAL_3.4.8.mov
-- 12-17 19:42 site [3.4.8]: set status to review
-- 12-17 19:46 site [3.4.9]: File uploaded on the site: NORMAL_3.4.9.mov
 - 12-17 19:46 site [3.4.9]: set status to review
 - 12-17 19:58 site [1.8]: Link added on the site: 1.8 Order again (Menu 2) – motion test, screen + phone (Vusal, 17 Dec, sample data, placeholder Menu 2 values, 10 s sped
 - 12-17 19:58 site [1.9]: Link added on the site: 1.9 Menu 1 vs Menu 2 – motion test, screen + phone (Vusal, 17 Dec, sample data, placeholder Menu 2 values)
 - 12-17 19:58 site [1.8]: set status to review
 - 12-17 19:58 site [1.9]: set status to review
-- 12-17 20:02 site [2.1]: set status to doing
-- 12-17 20:02 site [2.2]: set status to doing
-- 12-17 20:14 site [1.10]: set status to doing
+- 12-17 20:41 site [1.10]: Link added on the site: 1.10 Receipts – motion test, screen + phone (Vusal, 17 Dec, sample data)
+- 12-17 20:42 site [1.10]: set status to review
+- 12-17 20:42 site [2.1]: Link added on the site: 2.1 Endless menu – motion test (Vusal, 17 Dec; drink names blank, grey sheets await real menu captures)
+- 12-17 20:43 site [2.2]: Link added on the site: 2.2 Menu folds – motion test (Vusal, 17 Dec; Enfaim category list from enfaimenfaim.fr/menu)
+- 12-17 20:43 site [2.2]: set status to review
+- 12-17 20:44 site [2.1]: set status to review
+- 12-17 20:55 site [2.4]: File uploaded on the site: NORMAL_2.4.mov
+- 12-17 20:55 site [2.4]: set status to review
+- 12-17 21:11 site [3.1.1]: set status to doing
+- 12-17 21:11 site [3.1.2]: set status to doing
+- 12-17 21:13 site [3.3.1]: set status to doing
+- 12-17 21:13 site [3.3.2]: set status to doing
+- 12-17 21:13 site [3.3.3]: set status to doing
+- 12-17 21:13 site [3.3.4]: set status to doing
+- 12-17 23:31 site [3.1.1]: File uploaded on the site: kling_20261217_作品_一个7秒的视频_从奶_5456_0 (2).mp4
 
 ## Comments and files left on the Storyboard Workspace site
-- 12-17 14:41 [1.2] link: 1.2 Order – motion test (Vusal, 17 Dec, sample data, 10 s sped up) https://crackyone.github.io/normal-hub/media/1.2_order_test.mp4
-- 12-17 14:42 [1.3] link: 1.3 Every cup different – motion test (Vusal, 17 Dec, sample data) https://crackyone.github.io/normal-hub/media/1.3_unique_test.mp4
-- 12-17 14:42 [1.4] link: 1.4 Who chose your drink? – motion test (Vusal, 17 Dec, sample data) https://crackyone.github.io/normal-hub/media/1.4_who-chose_test.mp4
 - 12-17 14:43 [1.5] link: 1.5 Same underneath – motion test (Vusal, 17 Dec, sample data) https://crackyone.github.io/normal-hub/media/1.5_same-underneath_test.mp4
 - 12-17 14:43 [1.5] link: 1.5 Final frame for 1.6 handoff (Vusal, 17 Dec, 1920x1080) https://crackyone.github.io/normal-hub/media/1.5_final-frame.jpg
 - 12-17 14:43 [1.5] link: 1.5 Clean menu layer, transparent PNG, for 1.6 print/align (Vusal, 17 Dec) https://crackyone.github.io/normal-hub/media/1.5_menu-layer_transparent.png
 - 12-17 14:43 [2.3] link: 2.3 Beyond 100% – slider test on Enfaim's real menu (Vusal, 17 Dec; menu text: enfaimenfaim.fr/menu) https://crackyone.github.io/normal-hub/media/2.3_beyond-100_test.mp4
 - 12-17 19:58 [1.8] link: 1.8 Order again (Menu 2) – motion test, screen + phone (Vusal, 17 Dec, sample data, placeholder Menu 2 values, 10 s sped up) https://crackyone.github.io/normal-hub/media/1.8_order-again_test.mp4
 - 12-17 19:58 [1.9] link: 1.9 Menu 1 vs Menu 2 – motion test, screen + phone (Vusal, 17 Dec, sample data, placeholder Menu 2 values) https://crackyone.github.io/normal-hub/media/1.9_compare_test.mp4
+- 12-17 20:41 [1.10] link: 1.10 Receipts – motion test, screen + phone (Vusal, 17 Dec, sample data) https://crackyone.github.io/normal-hub/media/1.10_receipts_test.mp4
+- 12-17 20:42 [2.1] link: 2.1 Endless menu – motion test (Vusal, 17 Dec; drink names blank, grey sheets await real menu captures) https://crackyone.github.io/normal-hub/media/2.1_endless-menu_test.mp4
+- 12-17 20:43 [2.2] link: 2.2 Menu folds – motion test (Vusal, 17 Dec; Enfaim category list from enfaimenfaim.fr/menu) https://crackyone.github.io/normal-hub/media/2.2_menu-folds_test.mp4
+- 12-17 20:55 [2.4] file: NORMAL_2.4.mov https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/2cee4b3d-ae6c-4754-bb7f-0f736ac990f1
 
 ## How this team works
 - Story parts, shot details and jobs are changed on the site: https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site (source: https://github.com/YunChen0423/BubbleTea, by pull request). The hub copies them automatically.
