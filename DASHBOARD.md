@@ -33,6 +33,11 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-17 17:28 | vusal (claude) | 2.3 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
+| 12-17 17:28 | vusal (claude) | 1.5 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
+| 12-17 17:28 | vusal (claude) | 1.4 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
+| 12-17 17:28 | vusal (claude) | 1.3 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
+| 12-17 17:28 | vusal (claude) | 1.2 | Restyled the motion test to April's Print + Riso guide (warm white, cobalt, fluoro pink, one green mark; halftone only on cups). Same file links, same motion and data. |
 | 12-17 15:48 | site | 3.2.4 | set status to doing |
 | 12-17 15:48 | site | 3.2.3 | set status to doing |
 | 12-17 15:47 | site | 3.2.6 | set status to doing |
@@ -53,11 +58,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-17 14:43 | site | 1.5 | Link added on the site: 1.5 Clean menu layer, transparent PNG, for 1.6 print/align (Vusal, 17 Dec) |
 | 12-17 14:43 | site | 1.5 | Link added on the site: 1.5 Final frame for 1.6 handoff (Vusal, 17 Dec, 1920x1080) |
 | 12-17 14:43 | site | 1.5 | Link added on the site: 1.5 Same underneath – motion test (Vusal, 17 Dec, sample data) |
-| 12-17 14:42 | site | 1.4 | Link added on the site: 1.4 Who chose your drink? – motion test (Vusal, 17 Dec, sample data) |
-| 12-17 14:42 | site | 1.3 | Link added on the site: 1.3 Every cup different – motion test (Vusal, 17 Dec, sample data) |
-| 12-17 14:42 | site | 1.2 | set status to review |
-| 12-17 14:41 | site | 1.2 | Link added on the site: 1.2 Order – motion test (Vusal, 17 Dec, sample data, 10 s sped up) |
-| 12-17 14:40 | vusal | 1.6 | feedback to april [F-1217-064042-vusal-cfd5]: For 1.6: the 1.5 final frame and a clean transparent Menu 1 layer (1920x1080, same scale as the frame) are ready to print and align: https://crackyone.github.io/normal-hub/media/1.5_final-frame.jpg and https://crackyone.github.io/normal-hub/media/1.5_menu-layer_transparent.png |
 
 ## Latest comments on the site / 站点最新留言
 
