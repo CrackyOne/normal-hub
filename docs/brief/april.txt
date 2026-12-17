@@ -1,5 +1,5 @@
 # NORMAL hub brief for April (AI: ChatGPT / Codex)
-Generated 12-17 19:59 local time. Film runtime 5:17.
+Generated 12-17 20:14 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -97,13 +97,6 @@ A shot counts once it has a status beyond todo, a logged step, or a file or link
 None.
 
 ## What the others did recently
-- 12-17 19:40 site [3.4.4]: File uploaded on the site: NORMAL_3.4.4.mov
-- 12-17 19:40 site [3.4.5]: File uploaded on the site: NORMAL_3.4.5.mov
-- 12-17 19:40 site [3.4.5]: set status to review
-- 12-17 19:41 site [3.4.6]: File uploaded on the site: NORMAL_3.4.6.mov
-- 12-17 19:41 site [3.4.6]: set status to review
-- 12-17 19:41 site [2.4]: set status to doing
-- 12-17 19:41 site [3.4.8]: File uploaded on the site: NORMAL_3.4.8.mov
 - 12-17 19:42 site [3.4.8]: set status to review
 - 12-17 19:44 vusal [2.4]: Handed to Animation & Live Action (team decision). Interaction will finish 2.3 so the two can be joined: clean hold on the last frame, end frame and slider layer as handoff files.
 - 12-17 19:44 vusal [1.8]: First preview made (10 s test, placeholder Menu 2 values), waiting for Vusal's review before upload.
@@ -117,6 +110,13 @@ None.
 - 12-17 19:58 site [1.8]: set status to review
 - 12-17 19:58 site [1.9]: set status to review
 - 12-17 19:59 vusal [2.3]: Handoff files for 2.4 (now Animation & Live Action): media/2.3_slider-at-100_frame.jpg, media/2.3_end-frame.jpg, media/2.3_slider_source.html (exact slider geometry and style).
+- 12-17 20:02 site [2.1]: set status to doing
+- 12-17 20:02 site [2.2]: set status to doing
+- 12-17 20:14 site [1.10]: set status to doing
+- 12-17 20:14 vusal [1.10]: In production: receipt wall preview built (both menus' cups print as receipts, join into one wall, fade to the Part 1 question; phone shows your receipt). Preview with Vusal for review, not uploaded yet.
+- 12-17 20:14 vusal [2.1]: In production: endless-menu preview built from source [1] (HEYTEA Tea House: 4 documented series, 17 drinks). Drink names/prices left blank; needs real menu captures for the surrounding sheets.
+- 12-17 20:14 vusal [2.2]: In production: fold preview built (drinks fold into series, series into one BUBBLE TEA label that lands in Enfaim's real category list [2]). Not uploaded yet.
+- 12-17 20:14 vusal [2.3]: Preview of a new ending: after '100% of what?' the slider returns resting on 100% (0-100 range) so 2.4 can start from the same frame. Waiting for Vusal's OK before replacing the live file.
 
 ## Comments and files left on the Storyboard Workspace site
 - 12-14 16:58 [3.2.5] file: NORMAL_Rice.mp4 https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/47e59a58-934a-4d05-b8fb-b5c3ffe3c9d5
