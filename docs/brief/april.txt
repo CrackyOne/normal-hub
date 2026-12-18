@@ -1,5 +1,5 @@
 # NORMAL hub brief for April (AI: ChatGPT / Codex)
-Generated 12-18 08:33 local time. Film runtime 5:17.
+Generated 12-18 13:44 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -97,9 +97,6 @@ A shot counts once it has a status beyond todo, a logged step, or a file or link
 None.
 
 ## What the others did recently
-- 12-17 20:41 vusal [1.9]: Updated: each menu's four preset values now large under its wall (Menu 2's on pink), so the two menus read as different. Same link.
-- 12-17 20:41 vusal [1.10]: Review: receipt walls, Menu 1 and Menu 2 kept separate, preset values under each wall and on every receipt. media/1.10_receipts_test.mp4 (screen + phone, sample data).
-- 12-17 20:41 vusal [2.1]: Review: endless menu test, media/2.1_endless-menu_test.mp4. Only the four series names are documented [1]; drink names/prices blank and grey sheets are slots: needs real menu captures.
 - 12-17 20:41 vusal [2.2]: Review: menu folds into one BUBBLE TEA label inside Enfaim's real category list [2]. media/2.2_menu-folds_test.mp4.
 - 12-17 20:41 vusal [2.3]: Updated: new ending returns to the slider resting on 100% (20 s). 2.4 should start from media/2.3_slider-at-100_frame.jpg (now the exact last frame). Same link.
 - 12-17 20:41 site [1.10]: Link added on the site: 1.10 Receipts – motion test, screen + phone (Vusal, 17 Dec, sample data)
@@ -117,6 +114,9 @@ None.
 - 12-17 21:13 site [3.3.3]: set status to doing
 - 12-17 21:13 site [3.3.4]: set status to doing
 - 12-17 23:31 site [3.1.1]: File uploaded on the site: kling_20261217_作品_一个7秒的视频_从奶_5456_0 (2).mp4
+- 12-18 13:44 vusal [2.5]: In production: preview built (10 s), Nutri-Grade C/D marks land on a placeholder menu; not uploaded, waiting for Vusal's check
+- 12-18 13:44 vusal [3.3.5]: In production: preview built (8 s), LARGE band 29-34 in on a waist ruler [6]; waiting for Vusal's check
+- 12-18 13:44 vusal [3.3.6]: In production: preview built (9 s), 30.4 in marker, Reformation ~8 vs Uniqlo 12 [6]; waiting for Vusal's check
 
 ## Comments and files left on the Storyboard Workspace site
 - 12-14 16:58 [3.2.5] file: NORMAL_Rice.mp4 https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/47e59a58-934a-4d05-b8fb-b5c3ffe3c9d5

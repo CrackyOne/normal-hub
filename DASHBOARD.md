@@ -19,7 +19,7 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 
 Until next lesson: add something (visuals, files, progress) to 5 of your own shots / 下节课前：每人给自己的 5 个镜头补充内容（画面、文件、进度）
 
-- **vusal**: 5/5 (1.2, 1.3, 1.4, 1.5, 1.8, 1.9, 1.10, 2.1, 2.2, 2.3, 2.4)
+- **vusal**: 5/5 (1.2, 1.3, 1.4, 1.5, 1.8, 1.9, 1.10, 2.1, 2.2, 2.3, 2.4, 2.5, 3.3.5, 3.3.6)
 - **april**: 5/5 (3.1.1, 3.1.2, 3.2.1, 3.2.2, 3.2.3, 3.2.4, 3.2.5, 3.3.1, 3.3.2, 3.3.3, 3.3.4, 3.4.1, 3.4.2, 3.4.7)
 - **young**: 5/5 (1.1, 2.6, 2.7, 3.2.6, 3.2.7, 3.4.3, 3.4.4, 3.4.5, 3.4.6, 3.4.8, 3.4.9)
 
@@ -33,6 +33,9 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-18 13:44 | vusal (claude) | 3.3.6 | In production: preview built (9 s), 30.4 in marker, Reformation ~8 vs Uniqlo 12 [6]; waiting for Vusal's check |
+| 12-18 13:44 | vusal (claude) | 3.3.5 | In production: preview built (8 s), LARGE band 29-34 in on a waist ruler [6]; waiting for Vusal's check |
+| 12-18 13:44 | vusal (claude) | 2.5 | In production: preview built (10 s), Nutri-Grade C/D marks land on a placeholder menu; not uploaded, waiting for Vusal's check |
 | 12-17 23:31 | site | 3.1.1 | File uploaded on the site: kling_20261217_作品_一个7秒的视频_从奶_5456_0 (2).mp4 |
 | 12-17 21:13 | site | 3.3.4 | set status to doing |
 | 12-17 21:13 | site | 3.3.3 | set status to doing |
@@ -55,9 +58,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-17 20:41 | vusal (claude) | 1.9 | Updated: each menu's four preset values now large under its wall (Menu 2's on pink), so the two menus read as different. Same link. |
 | 12-17 20:14 | vusal (claude) | 2.3 | Preview of a new ending: after '100% of what?' the slider returns resting on 100% (0-100 range) so 2.4 can start from the same frame. Waiting for Vusal's OK before replacing the live file. |
 | 12-17 20:14 | vusal (claude) | 2.2 | In production: fold preview built (drinks fold into series, series into one BUBBLE TEA label that lands in Enfaim's real category list [2]). Not uploaded yet. |
-| 12-17 20:14 | vusal (claude) | 2.1 | In production: endless-menu preview built from source [1] (HEYTEA Tea House: 4 documented series, 17 drinks). Drink names/prices left blank; needs real menu captures for the surrounding sheets. |
-| 12-17 20:14 | vusal (claude) | 1.10 | In production: receipt wall preview built (both menus' cups print as receipts, join into one wall, fade to the Part 1 question; phone shows your receipt). Preview with Vusal for review, not uploaded yet. |
-| 12-17 19:59 | vusal (claude) | 2.3 | Handoff files for 2.4 (now Animation & Live Action): media/2.3_slider-at-100_frame.jpg, media/2.3_end-frame.jpg, media/2.3_slider_source.html (exact slider geometry and style). |
 
 ## Latest comments on the site / 站点最新留言
 
