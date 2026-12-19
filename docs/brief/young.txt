@@ -1,5 +1,5 @@
 # NORMAL hub brief for Young (AI: ChatGPT / Codex)
-Generated 12-19 14:52 local time. Film runtime 5:17.
+Generated 12-19 19:01 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -65,7 +65,6 @@ None.
 None.
 
 ## What the others did recently
-- 12-19 13:44 site [2.3]: set status to done
 - 12-19 14:43 vusal [2.4]: Remake uploaded next to Young's version: same idea, his hand and sugar cut-outs, rebuilt in code (13 s)
 - 12-19 14:43 vusal [2.5]: Motion test uploaded (10 s); C/D marks on placeholder drinks until a verified menu is in
 - 12-19 14:43 vusal [3.3.5]: Motion test uploaded (8 s); LARGE 29-34 in band [6]
@@ -74,7 +73,6 @@ None.
 - 12-19 14:43 site [2.5]: Link added on the site: 2.5 Policy – motion test (Vusal, 19 Dec; C/D marks on placeholder drinks)
 - 12-19 14:43 site [3.3.5]: Link added on the site: 3.3.5 One label – motion test (Vusal, 19 Dec; data: The Pudding)
 - 12-19 14:43 site [3.3.6]: Link added on the site: 3.3.6 One body – motion test (Vusal, 19 Dec; data: The Pudding)
-- 12-19 14:43 site [2.5]: set status to review
 - 12-19 14:43 site [3.3.5]: set status to review
 - 12-19 14:43 site [3.3.6]: set status to review
 - 12-19 14:46 vusal [E.1]: Two versions uploaded for the team to compare: warm white and inverted colours (9 s each)
@@ -85,6 +83,8 @@ None.
 - 12-19 14:52 vusal [E.2]: Credits motion test uploaded (9 s, warm white; names from the review app; source 7 NUS citation still to be confirmed)
 - 12-19 14:52 site [E.2]: Link added on the site: E.2 Credits – motion test, warm white (Vusal, 19 Dec; NUS citation to be confirmed)
 - 12-19 14:52 site [E.2]: set status to review
+- 12-19 15:15 site [2.4]: set status to review
+- 12-19 15:15 site [2.5]: set status to done
 
 ## Comments and files left on the Storyboard Workspace site
 - 12-17 19:33 [1.1] file: NORMAL_1.1.mov https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/e636c3c3-ed45-4226-ad74-e021b0292a53

@@ -2,7 +2,7 @@
 
 > This page is rebuilt automatically after every push. Do not edit it by hand. 此页面在每次推送后自动生成，请勿手动修改。
 
-**Film progress by screen time / 全片进度（按时长）:** `██████████████░░░░░░░░░░░░░░░░` 2:29 of 5:17 done (47%)
+**Film progress by screen time / 全片进度（按时长）:** `███████████████░░░░░░░░░░░░░░░` 2:35 of 5:17 done (49%)
 
 Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点](https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site). This hub copies shots, statuses and comments from it every few minutes.
 
@@ -10,7 +10,7 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 
 | Method / 小组 | Owner / 负责人 | Screen time / 时长 | Shots / 镜头 | Progress by seconds / 进度 |
 |---|---|---|---|---|
-| **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `██████████░░` 149/187 s · 6 review, 10 done |
+| **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `██████████░░` 155/187 s · 5 review, 11 done |
 | **Lab** 实验室 | april | 73 s (23% of film) | 19 | `░░░░░░░░░░░░` 0/73 s · 5 todo, 9 doing, 5 review |
 | **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 11 review |
 | **Final edit** 最终剪辑 | all three together | | | todo |
@@ -33,6 +33,8 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-19 15:15 | site | 2.5 | set status to done |
+| 12-19 15:15 | site | 2.4 | set status to review |
 | 12-19 14:52 | site | E.2 | set status to review |
 | 12-19 14:52 | site | E.2 | Link added on the site: E.2 Credits – motion test, warm white (Vusal, 19 Dec; NUS citation to be confirmed) |
 | 12-19 14:52 | vusal (claude) | E.2 | Credits motion test uploaded (9 s, warm white; names from the review app; source 7 NUS citation still to be confirmed) |
@@ -43,7 +45,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-19 14:46 | vusal (claude) | E.1 | Two versions uploaded for the team to compare: warm white and inverted colours (9 s each) |
 | 12-19 14:43 | site | 3.3.6 | set status to review |
 | 12-19 14:43 | site | 3.3.5 | set status to review |
-| 12-19 14:43 | site | 2.5 | set status to review |
 | 12-19 14:43 | site | 3.3.6 | Link added on the site: 3.3.6 One body – motion test (Vusal, 19 Dec; data: The Pudding) |
 | 12-19 14:43 | site | 3.3.5 | Link added on the site: 3.3.5 One label – motion test (Vusal, 19 Dec; data: The Pudding) |
 | 12-19 14:43 | site | 2.5 | Link added on the site: 2.5 Policy – motion test (Vusal, 19 Dec; C/D marks on placeholder drinks) |
@@ -57,7 +58,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-19 13:44 | site | 2.1 | set status to done |
 | 12-19 13:44 | site | 1.10 | set status to done |
 | 12-19 13:44 | site | 1.9 | set status to done |
-| 12-19 13:43 | site | 1.8 | set status to done |
 
 ## Latest comments on the site / 站点最新留言
 
@@ -92,7 +92,7 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 2.2 | 2:46–2:53 | 7 | Fold 菜单折叠 | Interaction & Motion | Code · accordion fold | vusal | ✅ done |  |
 | 2.3 | 2:53–3:01 | 8 | Beyond 100% 超过100% | Interaction & Motion | Code · sweetness slider | vusal | ✅ done | [open](https://crackyone.github.io/normal-hub/media/2.3_beyond-100_test.mp4) |
 | 2.4 | 3:01–3:11 | 10 | Redefine 100% 重新定义100% | Interaction & Motion | Code · ruler and cubes + hand composite | vusal | 🟨 review |  |
-| 2.5 | 3:11–3:17 | 6 | Policy 政策 | Interaction & Motion | Code · grade labels | vusal | 🟨 review |  |
+| 2.5 | 3:11–3:17 | 6 | Policy 政策 | Interaction & Motion | Code · grade labels | vusal | ✅ done |  |
 | 2.6 | 3:17–3:27 | 10 | Siu Dai by default 默认少糖 | Animation & Live Action | AI re-enactment / live action + graphics | young | 🟨 review |  |
 | 2.7 | 3:27–3:30 | 3 | Match cut 菜单匹配转场 | Animation & Live Action | Composite / match cut | young | 🟨 review |  |
 
