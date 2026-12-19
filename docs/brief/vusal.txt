@@ -1,5 +1,5 @@
 # NORMAL hub brief for Vusal (Luesedem) (AI: Claude)
-Generated 12-19 14:43 local time. Film runtime 5:17.
+Generated 12-19 14:46 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -52,19 +52,19 @@ Generated 12-19 14:43 local time. Film runtime 5:17.
     What: Rebuild a 0–100% scale with sugar cubes above. Knob stays at 100%; a hand compresses the ruler to half its length, half the cubes fall away, and the end still reads 100%. Split-screen before/after; identify LiHO's new 100% as former 50%.
     On screen: Same percentage. Different amount.
     Note: Animation & Live Action delivers hand footage to Interaction & Motion for the coded ruler, label and cube animation. Relative added sugar only, not measured grams or total sugar [3].
-- [todo] 2.5 3:11-3:17 (6 s) Policy / 政策 | Code · grade labels
+- [review] 2.5 3:11-3:17 (6 s) Policy / 政策 | Code · grade labels
     What: Pull back from slider into tea menu; reveal Singapore Nutri-Grade A–D. C/D labels descend like stickers onto applicable verified drinks. Credit the policy and date 30 Dec 2023.
     On screen: Nutri-Grade · 30 Dec 2023
     Note: Use official policy [4] and verified drink grades; never infer grades.
-- [todo] 3.3.5 4:10-4:13 (3 s) One label / 同一标签 | Code · size distribution
+- [review] 3.3.5 4:10-4:13 (3 s) One label / 同一标签 | Code · size distribution
     What: Shrink/fade windows into a horizontal waistline graphic inspired by The Pudding. Show actual brand dots/ranges; dim other sizes, highlight LARGE. Observed span: 29–34 inches.
     On screen: Same label. Different normals.
     Note: Use source chart [6]; do not invent brand dots or conflate fictional M tags with LARGE data.
-- [todo] 3.3.6 4:13-4:16 (3 s) One body / 同一身体 | Code · fixed waist marker
+- [review] 3.3.6 4:13-4:16 (3 s) One body / 同一身体 | Code · fixed waist marker
     What: Draw a fixed vertical marker at 30.4-inch waistline. Fade other points, magnify Reformation (closer to size 8) and Uniqlo (size 12). Keep waistline fixed while label changes.
     On screen: Same waistline: 30.4″
     Note: Keep actual values/source [6]; these are U.S. women’s size-chart examples.
-- [todo] E.1 5:01-5:09 (8 s) Question / 最后的问题 | Code · synchronized titles
+- [review] E.1 5:01-5:09 (8 s) Question / 最后的问题 | Code · synchronized titles
     What: Black screen with closing question; phones display the same line.
     On screen: You chose your drink. Who chose “normal”?
     Note: Interaction & Motion syncs both displays and delivers the closing question and cue to Animation & Live Action.
@@ -75,7 +75,7 @@ Generated 12-19 14:43 local time. Film runtime 5:17.
 
 ## Team goal
 Until next lesson: add something (visuals, files, progress) to 5 of your own shots.
-Progress: 5 of 5 (shots with something added: 1.2, 1.3, 1.4, 1.5, 1.8, 1.9, 1.10, 2.1, 2.2, 2.3, 2.4, 2.5, 3.3.5, 3.3.6).
+Progress: 5 of 5 (shots with something added: 1.2, 1.3, 1.4, 1.5, 1.8, 1.9, 1.10, 2.1, 2.2, 2.3, 2.4, 2.5, 3.3.5, 3.3.6, E.1).
 A shot counts once it has a status beyond todo, a logged step, or a file or link on the storyboard site.
 
 ## Feedback waiting for you (act on these first)
@@ -85,17 +85,6 @@ None.
 - F-1217-064042-vusal-cfd5 to april on shot 1.6: For 1.6: the 1.5 final frame and a clean transparent Menu 1 layer (1920x1080, same scale as the frame) are ready to print and align: https://crackyone.github.io/normal-hub/media/1.5_final-frame.jpg and https://crackyone.github.io/normal-hub/media/1.5_menu-layer_transparent.png
 
 ## What the others did recently
-- 12-17 20:43 site [2.2]: Link added on the site: 2.2 Menu folds – motion test (Vusal, 17 Dec; Enfaim category list from enfaimenfaim.fr/menu)
-- 12-17 20:55 site [2.4]: File uploaded on the site: NORMAL_2.4.mov
-- 12-17 20:55 site [2.4]: set status to review
-- 12-17 21:11 site [3.1.1]: set status to doing
-- 12-17 21:11 site [3.1.2]: set status to doing
-- 12-17 21:13 site [3.3.1]: set status to doing
-- 12-17 21:13 site [3.3.2]: set status to doing
-- 12-17 21:13 site [3.3.3]: set status to doing
-- 12-17 21:13 site [3.3.4]: set status to doing
-- 12-17 23:31 site [3.1.1]: File uploaded on the site: kling_20261217_作品_一个7秒的视频_从奶_5456_0 (2).mp4
-- 12-19 13:43 site [1.2]: set status to done
 - 12-19 13:43 site [1.3]: set status to done
 - 12-19 13:43 site [1.4]: set status to done
 - 12-19 13:43 site [1.5]: set status to done
@@ -105,18 +94,29 @@ None.
 - 12-19 13:44 site [2.1]: set status to done
 - 12-19 13:44 site [2.2]: set status to done
 - 12-19 13:44 site [2.3]: set status to done
+- 12-19 14:43 site [2.4]: Link added on the site: 2.4 Redefine 100% – remake in our look, next to Young's version (Vusal, 19 Dec; hand and sugar from Young's footage)
+- 12-19 14:43 site [2.5]: Link added on the site: 2.5 Policy – motion test (Vusal, 19 Dec; C/D marks on placeholder drinks)
+- 12-19 14:43 site [3.3.5]: Link added on the site: 3.3.5 One label – motion test (Vusal, 19 Dec; data: The Pudding)
+- 12-19 14:43 site [3.3.6]: Link added on the site: 3.3.6 One body – motion test (Vusal, 19 Dec; data: The Pudding)
+- 12-19 14:43 site [2.5]: set status to review
+- 12-19 14:43 site [3.3.5]: set status to review
+- 12-19 14:43 site [3.3.6]: set status to review
+- 12-19 14:46 site [E.1]: Link added on the site: E.1 Last question – version A, warm white (Vusal, 19 Dec)
+- 12-19 14:46 site [E.1]: Link added on the site: E.1 Last question – version B, inverted colours (Vusal, 19 Dec)
+- 12-19 14:46 site [E.1]: Link added on the site: E.1 side by side: warm white vs inverted (Vusal, 19 Dec)
+- 12-19 14:46 site [E.1]: set status to review
 
 ## Comments and files left on the Storyboard Workspace site
-- 12-17 14:43 [1.5] link: 1.5 Same underneath – motion test (Vusal, 17 Dec, sample data) https://crackyone.github.io/normal-hub/media/1.5_same-underneath_test.mp4
-- 12-17 14:43 [1.5] link: 1.5 Final frame for 1.6 handoff (Vusal, 17 Dec, 1920x1080) https://crackyone.github.io/normal-hub/media/1.5_final-frame.jpg
-- 12-17 14:43 [1.5] link: 1.5 Clean menu layer, transparent PNG, for 1.6 print/align (Vusal, 17 Dec) https://crackyone.github.io/normal-hub/media/1.5_menu-layer_transparent.png
-- 12-17 14:43 [2.3] link: 2.3 Beyond 100% – slider test on Enfaim's real menu (Vusal, 17 Dec; menu text: enfaimenfaim.fr/menu) https://crackyone.github.io/normal-hub/media/2.3_beyond-100_test.mp4
-- 12-17 19:58 [1.8] link: 1.8 Order again (Menu 2) – motion test, screen + phone (Vusal, 17 Dec, sample data, placeholder Menu 2 values, 10 s sped up) https://crackyone.github.io/normal-hub/media/1.8_order-again_test.mp4
-- 12-17 19:58 [1.9] link: 1.9 Menu 1 vs Menu 2 – motion test, screen + phone (Vusal, 17 Dec, sample data, placeholder Menu 2 values) https://crackyone.github.io/normal-hub/media/1.9_compare_test.mp4
-- 12-17 20:41 [1.10] link: 1.10 Receipts – motion test, screen + phone (Vusal, 17 Dec, sample data) https://crackyone.github.io/normal-hub/media/1.10_receipts_test.mp4
 - 12-17 20:42 [2.1] link: 2.1 Endless menu – motion test (Vusal, 17 Dec; drink names blank, grey sheets await real menu captures) https://crackyone.github.io/normal-hub/media/2.1_endless-menu_test.mp4
 - 12-17 20:43 [2.2] link: 2.2 Menu folds – motion test (Vusal, 17 Dec; Enfaim category list from enfaimenfaim.fr/menu) https://crackyone.github.io/normal-hub/media/2.2_menu-folds_test.mp4
 - 12-17 20:55 [2.4] file: NORMAL_2.4.mov https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/2cee4b3d-ae6c-4754-bb7f-0f736ac990f1
+- 12-19 14:43 [2.4] link: 2.4 Redefine 100% – remake in our look, next to Young's version (Vusal, 19 Dec; hand and sugar from Young's footage) https://crackyone.github.io/normal-hub/media/2.4_redefine-100_remake_test.mp4
+- 12-19 14:43 [2.5] link: 2.5 Policy – motion test (Vusal, 19 Dec; C/D marks on placeholder drinks) https://crackyone.github.io/normal-hub/media/2.5_policy_test.mp4
+- 12-19 14:43 [3.3.5] link: 3.3.5 One label – motion test (Vusal, 19 Dec; data: The Pudding) https://crackyone.github.io/normal-hub/media/3.3.5_one-label_test.mp4
+- 12-19 14:43 [3.3.6] link: 3.3.6 One body – motion test (Vusal, 19 Dec; data: The Pudding) https://crackyone.github.io/normal-hub/media/3.3.6_one-body_test.mp4
+- 12-19 14:46 [E.1] link: E.1 Last question – version A, warm white (Vusal, 19 Dec) https://crackyone.github.io/normal-hub/media/E.1_last-question_warm-white_test.mp4
+- 12-19 14:46 [E.1] link: E.1 Last question – version B, inverted colours (Vusal, 19 Dec) https://crackyone.github.io/normal-hub/media/E.1_last-question_inverted_test.mp4
+- 12-19 14:46 [E.1] link: E.1 side by side: warm white vs inverted (Vusal, 19 Dec) https://crackyone.github.io/normal-hub/media/E.1_compare.jpg
 
 ## How this team works
 - Story parts, shot details and jobs are changed on the site: https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site (source: https://github.com/YunChen0423/BubbleTea, by pull request). The hub copies them automatically.

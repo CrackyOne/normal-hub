@@ -195,6 +195,48 @@
    "shot": "2.2",
    "ts": "2026-12-17T12:43:00Z",
    "url": "https://crackyone.github.io/normal-hub/media/2.2_menu-folds_test.mp4"
+  },
+  {
+   "name": "2.4 Redefine 100% – remake in our look, next to Young's version (Vusal, 19 Dec; hand and sugar from Young's footage)",
+   "shot": "2.4",
+   "ts": "2026-12-19T06:43:44Z",
+   "url": "https://crackyone.github.io/normal-hub/media/2.4_redefine-100_remake_test.mp4"
+  },
+  {
+   "name": "2.5 Policy – motion test (Vusal, 19 Dec; C/D marks on placeholder drinks)",
+   "shot": "2.5",
+   "ts": "2026-12-19T06:43:45Z",
+   "url": "https://crackyone.github.io/normal-hub/media/2.5_policy_test.mp4"
+  },
+  {
+   "name": "3.3.5 One label – motion test (Vusal, 19 Dec; data: The Pudding)",
+   "shot": "3.3.5",
+   "ts": "2026-12-19T06:43:45Z",
+   "url": "https://crackyone.github.io/normal-hub/media/3.3.5_one-label_test.mp4"
+  },
+  {
+   "name": "3.3.6 One body – motion test (Vusal, 19 Dec; data: The Pudding)",
+   "shot": "3.3.6",
+   "ts": "2026-12-19T06:43:46Z",
+   "url": "https://crackyone.github.io/normal-hub/media/3.3.6_one-body_test.mp4"
+  },
+  {
+   "name": "E.1 Last question – version A, warm white (Vusal, 19 Dec)",
+   "shot": "E.1",
+   "ts": "2026-12-19T06:46:36Z",
+   "url": "https://crackyone.github.io/normal-hub/media/E.1_last-question_warm-white_test.mp4"
+  },
+  {
+   "name": "E.1 Last question – version B, inverted colours (Vusal, 19 Dec)",
+   "shot": "E.1",
+   "ts": "2026-12-19T06:46:36Z",
+   "url": "https://crackyone.github.io/normal-hub/media/E.1_last-question_inverted_test.mp4"
+  },
+  {
+   "name": "E.1 side by side: warm white vs inverted (Vusal, 19 Dec)",
+   "shot": "E.1",
+   "ts": "2026-12-19T06:46:37Z",
+   "url": "https://crackyone.github.io/normal-hub/media/E.1_compare.jpg"
   }
  ],
  "notes": {
@@ -276,6 +318,10 @@
    "status": "review",
    "ts": "2026-12-17T12:55:31Z"
   },
+  "2.5": {
+   "status": "review",
+   "ts": "2026-12-19T06:43:46Z"
+  },
   "2.6": {
    "status": "review",
    "ts": "2026-12-17T11:38:43Z"
@@ -336,6 +382,14 @@
    "status": "doing",
    "ts": "2026-12-17T13:13:15Z"
   },
+  "3.3.5": {
+   "status": "review",
+   "ts": "2026-12-19T06:43:47Z"
+  },
+  "3.3.6": {
+   "status": "review",
+   "ts": "2026-12-19T06:43:47Z"
+  },
   "3.4.1": {
    "status": "doing",
    "ts": "2026-12-17T07:45:56Z"
@@ -371,6 +425,10 @@
   "3.4.9": {
    "status": "review",
    "ts": "2026-12-17T11:46:23Z"
+  },
+  "E.1": {
+   "status": "review",
+   "ts": "2026-12-19T06:46:37Z"
   }
  }
 }

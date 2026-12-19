@@ -10,7 +10,7 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 
 | Method / 小组 | Owner / 负责人 | Screen time / 时长 | Shots / 镜头 | Progress by seconds / 进度 |
 |---|---|---|---|---|
-| **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `██████████░░` 149/187 s · 5 todo, 1 review, 10 done |
+| **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `██████████░░` 149/187 s · 1 todo, 5 review, 10 done |
 | **Lab** 实验室 | april | 73 s (23% of film) | 19 | `░░░░░░░░░░░░` 0/73 s · 5 todo, 9 doing, 5 review |
 | **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 11 review |
 | **Final edit** 最终剪辑 | all three together | | | todo |
@@ -19,7 +19,7 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 
 Until next lesson: add something (visuals, files, progress) to 5 of your own shots / 下节课前：每人给自己的 5 个镜头补充内容（画面、文件、进度）
 
-- **vusal**: 5/5 (1.2, 1.3, 1.4, 1.5, 1.8, 1.9, 1.10, 2.1, 2.2, 2.3, 2.4, 2.5, 3.3.5, 3.3.6)
+- **vusal**: 5/5 (1.2, 1.3, 1.4, 1.5, 1.8, 1.9, 1.10, 2.1, 2.2, 2.3, 2.4, 2.5, 3.3.5, 3.3.6, E.1)
 - **april**: 5/5 (3.1.1, 3.1.2, 3.2.1, 3.2.2, 3.2.3, 3.2.4, 3.2.5, 3.3.1, 3.3.2, 3.3.3, 3.3.4, 3.4.1, 3.4.2, 3.4.7)
 - **young**: 5/5 (1.1, 2.6, 2.7, 3.2.6, 3.2.7, 3.4.3, 3.4.4, 3.4.5, 3.4.6, 3.4.8, 3.4.9)
 
@@ -33,6 +33,18 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-19 14:46 | site | E.1 | set status to review |
+| 12-19 14:46 | site | E.1 | Link added on the site: E.1 side by side: warm white vs inverted (Vusal, 19 Dec) |
+| 12-19 14:46 | site | E.1 | Link added on the site: E.1 Last question – version B, inverted colours (Vusal, 19 Dec) |
+| 12-19 14:46 | site | E.1 | Link added on the site: E.1 Last question – version A, warm white (Vusal, 19 Dec) |
+| 12-19 14:46 | vusal (claude) | E.1 | Two versions uploaded for the team to compare: warm white and inverted colours (9 s each) |
+| 12-19 14:43 | site | 3.3.6 | set status to review |
+| 12-19 14:43 | site | 3.3.5 | set status to review |
+| 12-19 14:43 | site | 2.5 | set status to review |
+| 12-19 14:43 | site | 3.3.6 | Link added on the site: 3.3.6 One body – motion test (Vusal, 19 Dec; data: The Pudding) |
+| 12-19 14:43 | site | 3.3.5 | Link added on the site: 3.3.5 One label – motion test (Vusal, 19 Dec; data: The Pudding) |
+| 12-19 14:43 | site | 2.5 | Link added on the site: 2.5 Policy – motion test (Vusal, 19 Dec; C/D marks on placeholder drinks) |
+| 12-19 14:43 | site | 2.4 | Link added on the site: 2.4 Redefine 100% – remake in our look, next to Young's version (Vusal, 19 Dec; hand and sugar from Young's footage) |
 | 12-19 14:43 | vusal (claude) | 3.3.6 | Motion test uploaded (9 s); 30.4 in waist, Reformation ~8 vs Uniqlo 12 [6] |
 | 12-19 14:43 | vusal (claude) | 3.3.5 | Motion test uploaded (8 s); LARGE 29-34 in band [6] |
 | 12-19 14:43 | vusal (claude) | 2.5 | Motion test uploaded (10 s); C/D marks on placeholder drinks until a verified menu is in |
@@ -46,18 +58,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-19 13:43 | site | 1.5 | set status to done |
 | 12-19 13:43 | site | 1.4 | set status to done |
 | 12-19 13:43 | site | 1.3 | set status to done |
-| 12-19 13:43 | site | 1.2 | set status to done |
-| 12-18 13:44 | vusal (claude) | 3.3.6 | In production: preview built (9 s), 30.4 in marker, Reformation ~8 vs Uniqlo 12 [6]; waiting for Vusal's check |
-| 12-18 13:44 | vusal (claude) | 3.3.5 | In production: preview built (8 s), LARGE band 29-34 in on a waist ruler [6]; waiting for Vusal's check |
-| 12-18 13:44 | vusal (claude) | 2.5 | In production: preview built (10 s), Nutri-Grade C/D marks land on a placeholder menu; not uploaded, waiting for Vusal's check |
-| 12-17 23:31 | site | 3.1.1 | File uploaded on the site: kling_20261217_作品_一个7秒的视频_从奶_5456_0 (2).mp4 |
-| 12-17 21:13 | site | 3.3.4 | set status to doing |
-| 12-17 21:13 | site | 3.3.3 | set status to doing |
-| 12-17 21:13 | site | 3.3.2 | set status to doing |
-| 12-17 21:13 | site | 3.3.1 | set status to doing |
-| 12-17 21:11 | site | 3.1.2 | set status to doing |
-| 12-17 21:11 | site | 3.1.1 | set status to doing |
-| 12-17 20:55 | site | 2.4 | set status to review |
 
 ## Latest comments on the site / 站点最新留言
 
@@ -92,7 +92,7 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 2.2 | 2:46–2:53 | 7 | Fold 菜单折叠 | Interaction & Motion | Code · accordion fold | vusal | ✅ done |  |
 | 2.3 | 2:53–3:01 | 8 | Beyond 100% 超过100% | Interaction & Motion | Code · sweetness slider | vusal | ✅ done | [open](https://crackyone.github.io/normal-hub/media/2.3_beyond-100_test.mp4) |
 | 2.4 | 3:01–3:11 | 10 | Redefine 100% 重新定义100% | Interaction & Motion | Code · ruler and cubes + hand composite | vusal | 🟨 review |  |
-| 2.5 | 3:11–3:17 | 6 | Policy 政策 | Interaction & Motion | Code · grade labels | vusal | ⬜ todo |  |
+| 2.5 | 3:11–3:17 | 6 | Policy 政策 | Interaction & Motion | Code · grade labels | vusal | 🟨 review |  |
 | 2.6 | 3:17–3:27 | 10 | Siu Dai by default 默认少糖 | Animation & Live Action | AI re-enactment / live action + graphics | young | 🟨 review |  |
 | 2.7 | 3:27–3:30 | 3 | Match cut 菜单匹配转场 | Animation & Live Action | Composite / match cut | young | 🟨 review |  |
 
@@ -113,8 +113,8 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 3.3.2 | 4:01–4:04 | 3 | Two Ms 两个M码 | Lab | Lab × 2 + split screen | april | 🟦 doing |  |
 | 3.3.3 | 4:04–4:07 | 3 | Multiply 实验台增殖 | Lab | Lab footage + mosaic / AI optional | april | 🟦 doing |  |
 | 3.3.4 | 4:07–4:10 | 3 | Freeze 定格标签 | Lab | Lab mosaic + editing | april | 🟦 doing |  |
-| 3.3.5 | 4:10–4:13 | 3 | One label 同一标签 | Interaction & Motion | Code · size distribution | vusal | ⬜ todo |  |
-| 3.3.6 | 4:13–4:16 | 3 | One body 同一身体 | Interaction & Motion | Code · fixed waist marker | vusal | ⬜ todo |  |
+| 3.3.5 | 4:10–4:13 | 3 | One label 同一标签 | Interaction & Motion | Code · size distribution | vusal | 🟨 review |  |
+| 3.3.6 | 4:13–4:16 | 3 | One body 同一身体 | Interaction & Motion | Code · fixed waist marker | vusal | 🟨 review |  |
 | 3.4.1 | 4:16–4:19 | 3 | Autoplay 贴上自动播放 | Lab | Lab overhead | april | 🟦 doing |  |
 | 3.4.2 | 4:19–4:21 | 2 | Push 推出手机 | Lab | Lab overhead | april | 🟦 doing |  |
 | 3.4.3 | 4:21–4:25 | 4 | World A 世界A | Animation & Live Action | AI scene / live action | young | 🟨 review |  |
@@ -132,6 +132,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Shot | Time | Sec | Title | Method | Craft / technique | Owner | Status | Link |
 |---|---|---|---|---|---|---|---|---|
-| E.1 | 5:01–5:09 | 8 | Question 最后的问题 | Interaction & Motion | Code · synchronized titles | vusal | ⬜ todo |  |
+| E.1 | 5:01–5:09 | 8 | Question 最后的问题 | Interaction & Motion | Code · synchronized titles | vusal | 🟨 review |  |
 | E.2 | 5:09–5:17 | 8 | Credits 片尾与来源 | Interaction & Motion | Code · rolling credits | vusal | ⬜ todo |  |
 
