@@ -1,5 +1,5 @@
 # NORMAL hub brief for April (AI: ChatGPT / Codex)
-Generated 12-19 08:35 local time. Film runtime 5:17.
+Generated 12-19 13:44 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -97,16 +97,6 @@ A shot counts once it has a status beyond todo, a logged step, or a file or link
 None.
 
 ## What the others did recently
-- 12-17 20:41 vusal [2.2]: Review: menu folds into one BUBBLE TEA label inside Enfaim's real category list [2]. media/2.2_menu-folds_test.mp4.
-- 12-17 20:41 vusal [2.3]: Updated: new ending returns to the slider resting on 100% (20 s). 2.4 should start from media/2.3_slider-at-100_frame.jpg (now the exact last frame). Same link.
-- 12-17 20:41 site [1.10]: Link added on the site: 1.10 Receipts – motion test, screen + phone (Vusal, 17 Dec, sample data)
-- 12-17 20:42 site [1.10]: set status to review
-- 12-17 20:42 site [2.1]: Link added on the site: 2.1 Endless menu – motion test (Vusal, 17 Dec; drink names blank, grey sheets await real menu captures)
-- 12-17 20:43 site [2.2]: Link added on the site: 2.2 Menu folds – motion test (Vusal, 17 Dec; Enfaim category list from enfaimenfaim.fr/menu)
-- 12-17 20:43 site [2.2]: set status to review
-- 12-17 20:44 site [2.1]: set status to review
-- 12-17 20:55 site [2.4]: File uploaded on the site: NORMAL_2.4.mov
-- 12-17 20:55 site [2.4]: set status to review
 - 12-17 21:11 site [3.1.1]: set status to doing
 - 12-17 21:11 site [3.1.2]: set status to doing
 - 12-17 21:13 site [3.3.1]: set status to doing
@@ -117,6 +107,16 @@ None.
 - 12-18 13:44 vusal [2.5]: In production: preview built (10 s), Nutri-Grade C/D marks land on a placeholder menu; not uploaded, waiting for Vusal's check
 - 12-18 13:44 vusal [3.3.5]: In production: preview built (8 s), LARGE band 29-34 in on a waist ruler [6]; waiting for Vusal's check
 - 12-18 13:44 vusal [3.3.6]: In production: preview built (9 s), 30.4 in marker, Reformation ~8 vs Uniqlo 12 [6]; waiting for Vusal's check
+- 12-19 13:43 site [1.2]: set status to done
+- 12-19 13:43 site [1.3]: set status to done
+- 12-19 13:43 site [1.4]: set status to done
+- 12-19 13:43 site [1.5]: set status to done
+- 12-19 13:43 site [1.8]: set status to done
+- 12-19 13:44 site [1.9]: set status to done
+- 12-19 13:44 site [1.10]: set status to done
+- 12-19 13:44 site [2.1]: set status to done
+- 12-19 13:44 site [2.2]: set status to done
+- 12-19 13:44 site [2.3]: set status to done
 
 ## Comments and files left on the Storyboard Workspace site
 - 12-14 16:58 [3.2.5] file: NORMAL_Rice.mp4 https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/47e59a58-934a-4d05-b8fb-b5c3ffe3c9d5
