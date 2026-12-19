@@ -33,6 +33,10 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-19 14:43 | vusal (claude) | 3.3.6 | Motion test uploaded (9 s); 30.4 in waist, Reformation ~8 vs Uniqlo 12 [6] |
+| 12-19 14:43 | vusal (claude) | 3.3.5 | Motion test uploaded (8 s); LARGE 29-34 in band [6] |
+| 12-19 14:43 | vusal (claude) | 2.5 | Motion test uploaded (10 s); C/D marks on placeholder drinks until a verified menu is in |
+| 12-19 14:43 | vusal (claude) | 2.4 | Remake uploaded next to Young's version: same idea, his hand and sugar cut-outs, rebuilt in code (13 s) |
 | 12-19 13:44 | site | 2.3 | set status to done |
 | 12-19 13:44 | site | 2.2 | set status to done |
 | 12-19 13:44 | site | 2.1 | set status to done |
@@ -54,10 +58,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-17 21:11 | site | 3.1.2 | set status to doing |
 | 12-17 21:11 | site | 3.1.1 | set status to doing |
 | 12-17 20:55 | site | 2.4 | set status to review |
-| 12-17 20:55 | site | 2.4 | File uploaded on the site: NORMAL_2.4.mov |
-| 12-17 20:43 | site | 2.2 | Link added on the site: 2.2 Menu folds – motion test (Vusal, 17 Dec; Enfaim category list from enfaimenfaim.fr/menu) |
-| 12-17 20:42 | site | 2.1 | Link added on the site: 2.1 Endless menu – motion test (Vusal, 17 Dec; drink names blank, grey sheets await real menu captures) |
-| 12-17 20:41 | site | 1.10 | Link added on the site: 1.10 Receipts – motion test, screen + phone (Vusal, 17 Dec, sample data) |
 
 ## Latest comments on the site / 站点最新留言
 
