@@ -46,3 +46,7 @@
 {"ts": "2026-12-18T05:44:35Z", "by": "vusal", "type": "log", "msg": "In production: preview built (10 s), Nutri-Grade C/D marks land on a placeholder menu; not uploaded, waiting for Vusal's check", "shot": "2.5", "ai": "claude"}
 {"ts": "2026-12-18T05:44:35Z", "by": "vusal", "type": "log", "msg": "In production: preview built (8 s), LARGE band 29-34 in on a waist ruler [6]; waiting for Vusal's check", "shot": "3.3.5", "ai": "claude"}
 {"ts": "2026-12-18T05:44:35Z", "by": "vusal", "type": "log", "msg": "In production: preview built (9 s), 30.4 in marker, Reformation ~8 vs Uniqlo 12 [6]; waiting for Vusal's check", "shot": "3.3.6", "ai": "claude"}
+{"ts": "2026-12-19T06:43:24Z", "by": "vusal", "type": "log", "msg": "Remake uploaded next to Young's version: same idea, his hand and sugar cut-outs, rebuilt in code (13 s)", "shot": "2.4", "ai": "claude"}
+{"ts": "2026-12-19T06:43:24Z", "by": "vusal", "type": "log", "msg": "Motion test uploaded (10 s); C/D marks on placeholder drinks until a verified menu is in", "shot": "2.5", "ai": "claude"}
+{"ts": "2026-12-19T06:43:24Z", "by": "vusal", "type": "log", "msg": "Motion test uploaded (8 s); LARGE 29-34 in band [6]", "shot": "3.3.5", "ai": "claude"}
+{"ts": "2026-12-19T06:43:24Z", "by": "vusal", "type": "log", "msg": "Motion test uploaded (9 s); 30.4 in waist, Reformation ~8 vs Uniqlo 12 [6]", "shot": "3.3.6", "ai": "claude"}
