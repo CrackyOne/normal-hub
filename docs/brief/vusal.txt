@@ -1,5 +1,5 @@
 # NORMAL hub brief for Vusal (Luesedem) (AI: Claude)
-Generated 12-19 14:46 local time. Film runtime 5:17.
+Generated 12-19 14:52 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -68,14 +68,14 @@ Generated 12-19 14:46 local time. Film runtime 5:17.
     What: Black screen with closing question; phones display the same line.
     On screen: You chose your drink. Who chose “normal”?
     Note: Interaction & Motion syncs both displays and delivers the closing question and cue to Animation & Live Action.
-- [todo] E.2 5:09-5:17 (8 s) Credits / 片尾与来源 | Code · rolling credits
+- [review] E.2 5:09-5:17 (8 s) Credits / 片尾与来源 | Code · rolling credits
     What: Display team, research and material sources. Phones show sources.
     On screen: Team · Research · Materials
     Note: Interaction & Motion syncs phone sources and delivers rolling credits to Animation & Live Action. Check citations, credits and permissions. NUS remains pending.
 
 ## Team goal
 Until next lesson: add something (visuals, files, progress) to 5 of your own shots.
-Progress: 5 of 5 (shots with something added: 1.2, 1.3, 1.4, 1.5, 1.8, 1.9, 1.10, 2.1, 2.2, 2.3, 2.4, 2.5, 3.3.5, 3.3.6, E.1).
+Progress: 5 of 5 (shots with something added: 1.2, 1.3, 1.4, 1.5, 1.8, 1.9, 1.10, 2.1, 2.2, 2.3, 2.4, 2.5, 3.3.5, 3.3.6, E.1, E.2).
 A shot counts once it has a status beyond todo, a logged step, or a file or link on the storyboard site.
 
 ## Feedback waiting for you (act on these first)
@@ -85,8 +85,6 @@ None.
 - F-1217-064042-vusal-cfd5 to april on shot 1.6: For 1.6: the 1.5 final frame and a clean transparent Menu 1 layer (1920x1080, same scale as the frame) are ready to print and align: https://crackyone.github.io/normal-hub/media/1.5_final-frame.jpg and https://crackyone.github.io/normal-hub/media/1.5_menu-layer_transparent.png
 
 ## What the others did recently
-- 12-19 13:43 site [1.3]: set status to done
-- 12-19 13:43 site [1.4]: set status to done
 - 12-19 13:43 site [1.5]: set status to done
 - 12-19 13:43 site [1.8]: set status to done
 - 12-19 13:44 site [1.9]: set status to done
@@ -105,9 +103,10 @@ None.
 - 12-19 14:46 site [E.1]: Link added on the site: E.1 Last question – version B, inverted colours (Vusal, 19 Dec)
 - 12-19 14:46 site [E.1]: Link added on the site: E.1 side by side: warm white vs inverted (Vusal, 19 Dec)
 - 12-19 14:46 site [E.1]: set status to review
+- 12-19 14:52 site [E.2]: Link added on the site: E.2 Credits – motion test, warm white (Vusal, 19 Dec; NUS citation to be confirmed)
+- 12-19 14:52 site [E.2]: set status to review
 
 ## Comments and files left on the Storyboard Workspace site
-- 12-17 20:42 [2.1] link: 2.1 Endless menu – motion test (Vusal, 17 Dec; drink names blank, grey sheets await real menu captures) https://crackyone.github.io/normal-hub/media/2.1_endless-menu_test.mp4
 - 12-17 20:43 [2.2] link: 2.2 Menu folds – motion test (Vusal, 17 Dec; Enfaim category list from enfaimenfaim.fr/menu) https://crackyone.github.io/normal-hub/media/2.2_menu-folds_test.mp4
 - 12-17 20:55 [2.4] file: NORMAL_2.4.mov https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/2cee4b3d-ae6c-4754-bb7f-0f736ac990f1
 - 12-19 14:43 [2.4] link: 2.4 Redefine 100% – remake in our look, next to Young's version (Vusal, 19 Dec; hand and sugar from Young's footage) https://crackyone.github.io/normal-hub/media/2.4_redefine-100_remake_test.mp4
@@ -117,6 +116,7 @@ None.
 - 12-19 14:46 [E.1] link: E.1 Last question – version A, warm white (Vusal, 19 Dec) https://crackyone.github.io/normal-hub/media/E.1_last-question_warm-white_test.mp4
 - 12-19 14:46 [E.1] link: E.1 Last question – version B, inverted colours (Vusal, 19 Dec) https://crackyone.github.io/normal-hub/media/E.1_last-question_inverted_test.mp4
 - 12-19 14:46 [E.1] link: E.1 side by side: warm white vs inverted (Vusal, 19 Dec) https://crackyone.github.io/normal-hub/media/E.1_compare.jpg
+- 12-19 14:52 [E.2] link: E.2 Credits – motion test, warm white (Vusal, 19 Dec; NUS citation to be confirmed) https://crackyone.github.io/normal-hub/media/E.2_credits_test.mp4
 
 ## How this team works
 - Story parts, shot details and jobs are changed on the site: https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site (source: https://github.com/YunChen0423/BubbleTea, by pull request). The hub copies them automatically.

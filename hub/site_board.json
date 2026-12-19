@@ -237,6 +237,12 @@
    "shot": "E.1",
    "ts": "2026-12-19T06:46:37Z",
    "url": "https://crackyone.github.io/normal-hub/media/E.1_compare.jpg"
+  },
+  {
+   "name": "E.2 Credits – motion test, warm white (Vusal, 19 Dec; NUS citation to be confirmed)",
+   "shot": "E.2",
+   "ts": "2026-12-19T06:52:41Z",
+   "url": "https://crackyone.github.io/normal-hub/media/E.2_credits_test.mp4"
   }
  ],
  "notes": {
@@ -429,6 +435,10 @@
   "E.1": {
    "status": "review",
    "ts": "2026-12-19T06:46:37Z"
+  },
+  "E.2": {
+   "status": "review",
+   "ts": "2026-12-19T06:52:42Z"
   }
  }
 }

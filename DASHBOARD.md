@@ -10,7 +10,7 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 
 | Method / 小组 | Owner / 负责人 | Screen time / 时长 | Shots / 镜头 | Progress by seconds / 进度 |
 |---|---|---|---|---|
-| **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `██████████░░` 149/187 s · 1 todo, 5 review, 10 done |
+| **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `██████████░░` 149/187 s · 6 review, 10 done |
 | **Lab** 实验室 | april | 73 s (23% of film) | 19 | `░░░░░░░░░░░░` 0/73 s · 5 todo, 9 doing, 5 review |
 | **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 11 review |
 | **Final edit** 最终剪辑 | all three together | | | todo |
@@ -19,7 +19,7 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 
 Until next lesson: add something (visuals, files, progress) to 5 of your own shots / 下节课前：每人给自己的 5 个镜头补充内容（画面、文件、进度）
 
-- **vusal**: 5/5 (1.2, 1.3, 1.4, 1.5, 1.8, 1.9, 1.10, 2.1, 2.2, 2.3, 2.4, 2.5, 3.3.5, 3.3.6, E.1)
+- **vusal**: 5/5 (1.2, 1.3, 1.4, 1.5, 1.8, 1.9, 1.10, 2.1, 2.2, 2.3, 2.4, 2.5, 3.3.5, 3.3.6, E.1, E.2)
 - **april**: 5/5 (3.1.1, 3.1.2, 3.2.1, 3.2.2, 3.2.3, 3.2.4, 3.2.5, 3.3.1, 3.3.2, 3.3.3, 3.3.4, 3.4.1, 3.4.2, 3.4.7)
 - **young**: 5/5 (1.1, 2.6, 2.7, 3.2.6, 3.2.7, 3.4.3, 3.4.4, 3.4.5, 3.4.6, 3.4.8, 3.4.9)
 
@@ -33,6 +33,9 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-19 14:52 | site | E.2 | set status to review |
+| 12-19 14:52 | site | E.2 | Link added on the site: E.2 Credits – motion test, warm white (Vusal, 19 Dec; NUS citation to be confirmed) |
+| 12-19 14:52 | vusal (claude) | E.2 | Credits motion test uploaded (9 s, warm white; names from the review app; source 7 NUS citation still to be confirmed) |
 | 12-19 14:46 | site | E.1 | set status to review |
 | 12-19 14:46 | site | E.1 | Link added on the site: E.1 side by side: warm white vs inverted (Vusal, 19 Dec) |
 | 12-19 14:46 | site | E.1 | Link added on the site: E.1 Last question – version B, inverted colours (Vusal, 19 Dec) |
@@ -55,9 +58,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-19 13:44 | site | 1.10 | set status to done |
 | 12-19 13:44 | site | 1.9 | set status to done |
 | 12-19 13:43 | site | 1.8 | set status to done |
-| 12-19 13:43 | site | 1.5 | set status to done |
-| 12-19 13:43 | site | 1.4 | set status to done |
-| 12-19 13:43 | site | 1.3 | set status to done |
 
 ## Latest comments on the site / 站点最新留言
 
@@ -133,5 +133,5 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | Shot | Time | Sec | Title | Method | Craft / technique | Owner | Status | Link |
 |---|---|---|---|---|---|---|---|---|
 | E.1 | 5:01–5:09 | 8 | Question 最后的问题 | Interaction & Motion | Code · synchronized titles | vusal | 🟨 review |  |
-| E.2 | 5:09–5:17 | 8 | Credits 片尾与来源 | Interaction & Motion | Code · rolling credits | vusal | ⬜ todo |  |
+| E.2 | 5:09–5:17 | 8 | Credits 片尾与来源 | Interaction & Motion | Code · rolling credits | vusal | 🟨 review |  |
 
