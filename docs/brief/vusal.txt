@@ -1,5 +1,5 @@
 # NORMAL hub brief for Vusal (Luesedem) (AI: Claude)
-Generated 12-21 01:30 local time. Film runtime 5:17.
+Generated 12-21 04:38 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -59,7 +59,7 @@ Generated 12-21 01:30 local time. Film runtime 5:17.
 - [review] 3.3.5 4:10-4:13 (3 s) One label / 同一标签 | Code · size distribution
     What: Shrink/fade windows into a horizontal waistline graphic inspired by The Pudding. Show actual brand dots/ranges; dim other sizes, highlight LARGE. Observed span: 29–34 inches.
     On screen: Same label. Different normals.
-    Note: Use source chart [6]; do not invent brand dots or conflate fictional M tags with LARGE data.
+    Note: Use source chart [6]; do not invent brand dots or conflate fictional L tags with LARGE data.
 - [review] 3.3.6 4:13-4:16 (3 s) One body / 同一身体 | Code · fixed waist marker
     What: Draw a fixed vertical marker at 30.4-inch waistline. Fade other points, magnify Reformation (closer to size 8) and Uniqlo (size 12). Keep waistline fixed while label changes.
     On screen: Same waistline: 30.4″
@@ -85,50 +85,26 @@ None.
 - F-1217-064042-vusal-cfd5 to april on shot 1.6: For 1.6: the 1.5 final frame and a clean transparent Menu 1 layer (1920x1080, same scale as the frame) are ready to print and align: https://crackyone.github.io/normal-hub/media/1.5_final-frame.jpg and https://crackyone.github.io/normal-hub/media/1.5_menu-layer_transparent.png
 
 ## What the others did recently
-- 12-19 14:46 site [E.1]: Link added on the site: E.1 Last question – version A, warm white (Vusal, 19 Dec)
-- 12-19 14:46 site [E.1]: Link added on the site: E.1 Last question – version B, inverted colours (Vusal, 19 Dec)
-- 12-19 14:46 site [E.1]: Link added on the site: E.1 side by side: warm white vs inverted (Vusal, 19 Dec)
-- 12-19 14:46 site [E.1]: set status to review
-- 12-19 14:52 site [E.2]: Link added on the site: E.2 Credits – motion test, warm white (Vusal, 19 Dec; NUS citation to be confirmed)
-- 12-19 14:52 site [E.2]: set status to review
-- 12-19 15:15 site [2.4]: set status to review
-- 12-19 15:15 site [2.5]: set status to done
-- 12-20 23:31 site [3.2.1]: set status to review
-- 12-20 23:31 site [3.2.2]: set status to review
-- 12-21 00:34 april [1.6]: Hey Vusal! For the transition from the digital menu to THE NORMAL LAB, I would like to create a playful transition where a real human hand physically removes the menu from the digital interface.
-
-The animation could last around 3–4 seconds:
-
-- Start with the final frame of 1.5, keeping the digital Menu 1 and all the live statistics unchanged.
-- A realistic hand wearing an off-white sleeve enters from the bottom-right corner and grabs the bottom-right corner of the menu.
-- As the hand lifts it, the digital menu behaves like a real sheet of paper, gradually bending and curling, with realistic shadows.
-- The hand lifts the entire menu and takes it out of the screen.
-
-The idea is that the hand literally takes the menu out of the digital world and brings it into the physical laboratory.
-
-My next video will start with a close-up of the THE NORMAL LAB title card. As the camera pulls back, the hands will simultaneously bring the same menu into the laboratory and place it on the cutting mat.
-
-Could you create the first part using programmatic animation, potentially combining a paper deformation effect with a realistic hand asset?
-
-Please keep the original menu design unchanged so that we can maintain visual continuity between the two scenes.
-- 12-21 00:34 april [1.7]: Hey Vusal! A small suggestion for the transition between Menu 1 and Menu 2: could we make the default selections on the phone update in sync with the hand moving the physical sliders in the lab?
-
-It would be great to replace the dropdowns with visible selectable options, similar to the tea and topping sections. The highlighted option would then change automatically as the hand adjusts each setting:
-
-- Size: Medium → Small
-- Sugar: 100% → 50%
-- Ice: Regular → Less
-- Bag: Yes → No
-
-This would make the changes much more noticeable for the audience and feel more natural for a bubble tea ordering interface. After all four settings have changed, we can move directly into the second ordering round.
-- 12-21 00:44 april [2.7]: combined 2.7&3.1.1
-- 12-21 00:44 site [2.7]: File uploaded on the site: 12月21日.mov
-- 12-21 00:44 site [2.7]: set status to review
-- 12-21 00:44 site [3.1.1]: set status to review
-- 12-21 01:11 site [1.6]: File uploaded on the site: kling_20261221_作品_5秒视频_16_9横_265_0.mp4
-- 12-21 01:11 site [1.7]: File uploaded on the site: kling_20261221_作品_Kling_AI_C_269_0.mp4
-- 12-21 01:11 site [1.6]: set status to review
-- 12-21 01:11 site [1.7]: set status to review
+- 12-21 02:06 site [3.3.4]: set status to review
+- 12-21 02:06 site [3.2.1]: set status to doing
+- 12-21 02:06 site [3.2.2]: set status to doing
+- 12-21 02:06 site [3.2.3]: set status to doing
+- 12-21 02:06 site [3.2.4]: set status to doing
+- 12-21 02:08 site [3.5.2]: File uploaded on the site: kling_20261221_作品_8秒_16_9_真实_526_0.mp4
+- 12-21 02:08 site [3.5.2]: set status to review
+- 12-21 02:08 site [3.5.3]: set status to review
+- 12-21 02:10 april [3.5.2]: I slightly revised the shot design here. I wanted to use different versions of NORMAL to express how normal can be designed, while introducing a more playful, unexpected three-dimensional perspective.
+- 12-21 02:36 site [3.2.5]: File uploaded on the site: 12月21日 (1).mov
+- 12-21 02:37 site [3.2.5]: set status to review
+- 12-21 02:37 site [3.2.6]: set status to review
+- 12-21 02:52 site [3.4.7]: File uploaded on the site: kling_20261221_作品_一个4秒的连续固定俯_618_0.mp4
+- 12-21 02:52 site [3.4.1]: set status to review
+- 12-21 02:52 site [3.4.7]: set status to review
+- 12-21 02:52 site [3.5.1]: set status to doing
+- 12-21 04:38 site [3.3.1]: Shot changed on the site (title, desc). title: 'Define M' -> 'Define L'; desc: 'At a fashion workbench, hands attach an M-size tag to a garment, with a clear ta' -> 'At a fashion workbench, hands attach an L-size tag to a garment, with a clear ta'
+- 12-21 04:38 site [3.3.2]: Shot changed on the site (title, desc). title: 'Two Ms' -> 'Two Ls'; desc: 'A second workbench enters from the right. Different hands attach identical M tag' -> 'A second workbench enters from the right. Different hands attach identical L tag'
+- 12-21 04:38 site [3.3.4]: Shot changed on the site (desc, note). desc: 'Different mats, garment colours, sizes and hands repeat the M-tag action. Freeze' -> 'Different mats, garment colours, sizes and hands repeat the L-tag action. Freeze'; note: 'Lab delivers the clean frozen mosaic to Interaction & Motion for 3.3.5. Fictiona' -> 'Lab delivers the clean frozen mosaic to Interaction & Motion for 3.3.5. Fictiona'
+- 12-21 04:38 site [3.3.5]: Shot changed on the site (note). note: 'Use source chart [6]; do not invent brand dots or conflate fictional M tags with' -> 'Use source chart [6]; do not invent brand dots or conflate fictional L tags with'
 
 ## Comments and files left on the Storyboard Workspace site
 - 12-17 20:43 [2.2] link: 2.2 Menu folds – motion test (Vusal, 17 Dec; Enfaim category list from enfaimenfaim.fr/menu) https://crackyone.github.io/normal-hub/media/2.2_menu-folds_test.mp4
