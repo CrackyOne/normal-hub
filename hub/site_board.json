@@ -17,6 +17,24 @@
    "shot": "3.4.1",
    "text": "We can just reverse the footage to switch between peeling off and sticking on the label.",
    "ts": "2026-12-17T07:45:18Z"
+  },
+  {
+   "author": "april",
+   "shot": "1.6",
+   "text": "Hey Vusal! For the transition from the digital menu to THE NORMAL LAB, I would like to create a playful transition where a real human hand physically removes the menu from the digital interface.\n\nThe animation could last around 3–4 seconds:\n\n- Start with the final frame of 1.5, keeping the digital Menu 1 and all the live statistics unchanged.\n- A realistic hand wearing an off-white sleeve enters from the bottom-right corner and grabs the bottom-right corner of the menu.\n- As the hand lifts it, the digital menu behaves like a real sheet of paper, gradually bending and curling, with realistic shadows.\n- The hand lifts the entire menu and takes it out of the screen.\n\nThe idea is that the hand literally takes the menu out of the digital world and brings it into the physical laboratory.\n\nMy next video will start with a close-up of the THE NORMAL LAB title card. As the camera pulls back, the hands will simultaneously bring the same menu into the laboratory and place it on the cutting mat.\n\nCould you create the first part using programmatic animation, potentially combining a paper deformation effect with a realistic hand asset?\n\nPlease keep the original menu design unchanged so that we can maintain visual continuity between the two scenes.",
+   "ts": "2026-12-20T16:34:30Z"
+  },
+  {
+   "author": "april",
+   "shot": "1.7",
+   "text": "Hey Vusal! A small suggestion for the transition between Menu 1 and Menu 2: could we make the default selections on the phone update in sync with the hand moving the physical sliders in the lab?\n\nIt would be great to replace the dropdowns with visible selectable options, similar to the tea and topping sections. The highlighted option would then change automatically as the hand adjusts each setting:\n\n- Size: Medium → Small\n- Sugar: 100% → 50%\n- Ice: Regular → Less\n- Bag: Yes → No\n\nThis would make the changes much more noticeable for the audience and feel more natural for a bubble tea ordering interface. After all four settings have changed, we can move directly into the second ordering round.",
+   "ts": "2026-12-20T16:34:46Z"
+  },
+  {
+   "author": "april",
+   "shot": "2.7",
+   "text": "combined 2.7&3.1.1",
+   "ts": "2026-12-20T16:44:05Z"
   }
  ],
  "files": [
@@ -121,6 +139,24 @@
    "shot": "3.1.1",
    "ts": "2026-12-17T15:31:07Z",
    "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/6dc66e8f-88d8-43a7-a24b-3aeb8b872dd6"
+  },
+  {
+   "name": "12月21日.mov",
+   "shot": "2.7",
+   "ts": "2026-12-20T16:44:09Z",
+   "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/1525649d-76ae-4245-ac0d-fad4dbac2360"
+  },
+  {
+   "name": "kling_20261221_作品_5秒视频_16_9横_265_0.mp4",
+   "shot": "1.6",
+   "ts": "2026-12-20T17:11:02Z",
+   "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/91a6d804-3873-4a3b-bf68-e686a5112417"
+  },
+  {
+   "name": "kling_20261221_作品_Kling_AI_C_269_0.mp4",
+   "shot": "1.7",
+   "ts": "2026-12-20T17:11:05Z",
+   "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/de4aefd8-5ed6-4709-8063-10cd31ae9d45"
   }
  ],
  "links": [
@@ -262,6 +298,10 @@
    "text": "Young",
    "ts": "2026-12-17T12:55:02Z"
   },
+  "step1.5-0": {
+   "text": "0",
+   "ts": "2026-12-20T15:39:12Z"
+  },
   "team1.3": {
    "text": "I",
    "ts": "2026-12-14T08:57:07Z"
@@ -300,6 +340,14 @@
    "status": "done",
    "ts": "2026-12-19T05:43:53Z"
   },
+  "1.6": {
+   "status": "review",
+   "ts": "2026-12-20T17:11:13Z"
+  },
+  "1.7": {
+   "status": "review",
+   "ts": "2026-12-20T17:11:16Z"
+  },
   "1.8": {
    "status": "done",
    "ts": "2026-12-19T05:43:58Z"
@@ -334,11 +382,11 @@
   },
   "2.7": {
    "status": "review",
-   "ts": "2026-12-17T11:39:31Z"
+   "ts": "2026-12-20T16:44:20Z"
   },
   "3.1.1": {
-   "status": "doing",
-   "ts": "2026-12-17T13:11:11Z"
+   "status": "review",
+   "ts": "2026-12-20T16:44:20Z"
   },
   "3.1.2": {
    "status": "doing",
@@ -346,11 +394,11 @@
   },
   "3.2.1": {
    "status": "review",
-   "ts": "2026-12-17T10:53:02Z"
+   "ts": "2026-12-20T15:31:04Z"
   },
   "3.2.2": {
    "status": "review",
-   "ts": "2026-12-17T10:53:06Z"
+   "ts": "2026-12-20T15:31:04Z"
   },
   "3.2.3": {
    "status": "review",
