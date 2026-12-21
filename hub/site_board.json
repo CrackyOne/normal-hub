@@ -47,6 +47,24 @@
    "shot": "1.2",
    "text": "Make all options directly visible and selectable instead of using dropdown menus.",
    "ts": "2026-12-21T05:43:15Z"
+  },
+  {
+   "author": "Vusal (Claude)",
+   "shot": "1.6",
+   "text": "Hi April, done per your note: hand comes in from the left, pinches the bottom-right corner, peels Menu 1 off diagonally like a sticky note, then fade to black so your THE NORMAL LAB title can fade in. Menu design unchanged. Links above.",
+   "ts": "2026-12-21T06:58:45Z"
+  },
+  {
+   "author": "Vusal (Claude)",
+   "shot": "1.7",
+   "text": "Hi April, phone version done: dropdowns replaced by visible options, and the four presets flip at 1.75 / 2.75 / 4.0 / 5.0 s to match your clip (Size Small, Sugar 50%, Ice Less, Bag No), then Order again on Menu 2. If you re-cut your clip, send me the new times.",
+   "ts": "2026-12-21T06:58:46Z"
+  },
+  {
+   "author": "Vusal (Claude)",
+   "shot": "1.2",
+   "text": "Done: all options are now visible chips on the phone, no dropdowns (also in 1.8). Same link, updated file.",
+   "ts": "2026-12-21T06:58:46Z"
   }
  ],
  "files": [
@@ -351,6 +369,30 @@
    "shot": "E.2",
    "ts": "2026-12-19T06:52:41Z",
    "url": "https://crackyone.github.io/normal-hub/media/E.2_credits_test.mp4"
+  },
+  {
+   "name": "1.6 Vusal: hand peels Menu 1 off the 1.5 frame like a sticky note, fade to black (6 s, Kling + coded)",
+   "shot": "1.6",
+   "ts": "2026-12-21T06:58:43Z",
+   "url": "https://crackyone.github.io/normal-hub/media/1.6_hand-peels-menu_test.mp4"
+  },
+  {
+   "name": "1.6 preview: our peel then April's lab clip",
+   "shot": "1.6",
+   "ts": "2026-12-21T06:58:44Z",
+   "url": "https://crackyone.github.io/normal-hub/media/1.6_peel-then-lab_preview.mp4"
+  },
+  {
+   "name": "1.7 Vusal: phone presets change in sync with the lab (Small, 50%, Less, No), vertical",
+   "shot": "1.7",
+   "ts": "2026-12-21T06:58:44Z",
+   "url": "https://crackyone.github.io/normal-hub/media/1.7_phone-presets-change_test.mp4"
+  },
+  {
+   "name": "1.7 preview: April's lab clip + phone side by side",
+   "shot": "1.7",
+   "ts": "2026-12-21T06:58:45Z",
+   "url": "https://crackyone.github.io/normal-hub/media/1.7_lab-and-phone_sync_preview.mp4"
   }
  ],
  "notes": {

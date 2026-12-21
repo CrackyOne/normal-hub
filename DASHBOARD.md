@@ -33,6 +33,16 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-21 14:58 | vusal (Claude) | 1.2 | Done: all options are now visible chips on the phone, no dropdowns (also in 1.8). Same link, updated file. |
+| 12-21 14:58 | vusal (Claude) | 1.7 | Hi April, phone version done: dropdowns replaced by visible options, and the four presets flip at 1.75 / 2.75 / 4.0 / 5.0 s to match your clip (Size Small, Sugar 50%, Ice Less, Bag No), then Order again on Menu 2. If you re-cut your clip, send me the new times. |
+| 12-21 14:58 | site | 1.7 | Link added on the site: 1.7 preview: April's lab clip + phone side by side |
+| 12-21 14:58 | vusal (Claude) | 1.6 | Hi April, done per your note: hand comes in from the left, pinches the bottom-right corner, peels Menu 1 off diagonally like a sticky note, then fade to black so your THE NORMAL LAB title can fade in. Menu design unchanged. Links above. |
+| 12-21 14:58 | site | 1.7 | Link added on the site: 1.7 Vusal: phone presets change in sync with the lab (Small, 50%, Less, No), vertical |
+| 12-21 14:58 | site | 1.6 | Link added on the site: 1.6 preview: our peel then April's lab clip |
+| 12-21 14:58 | site | 1.6 | Link added on the site: 1.6 Vusal: hand peels Menu 1 off the 1.5 frame like a sticky note, fade to black (6 s, Kling + coded) |
+| 12-21 14:58 | vusal (claude) | 1.7 | Uploaded: phone presets change in sync with April's lab clip; media/1.7_phone-presets-change_test.mp4 + 1.7_lab-and-phone_sync_preview.mp4. |
+| 12-21 14:58 | vusal (claude) | 1.6 | Uploaded: Kling hand peels Menu 1 off like a sticky note (from left, bottom-right corner), fade to black; media/1.6_hand-peels-menu_test.mp4 + 1.6_peel-then-lab_preview.mp4. |
+| 12-21 14:58 | vusal (claude) | 1.2 | Uploaded: 1.2 web copy now has no dropdowns (all options visible), same file name. |
 | 12-21 14:11 | vusal (claude) | 1.2 | April's fix done in preview: phone order screen shows all options as chips, no dropdowns (also 1.8). |
 | 12-21 14:11 | vusal (claude) | 1.7 | Preview built (not uploaded): phone presets change in sync with April's lab clip at 1.75/2.75/4.0/5.0 s (Small, 50%, Less, No). |
 | 12-21 14:11 | vusal (claude) | 1.6 | Preview built (not uploaded): 4 s coded transition from the 1.5 final frame, April's own hand (cut from her 1.6 lab clip) curls and lifts Menu 1 out of the screen. |
@@ -48,21 +58,14 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-21 13:03 | site | 3.1.2 | File uploaded on the site: kling_20261221_作品_5秒_16_9_固定_3240_0.mp4 |
 | 12-21 13:02 | site | 3.4.2 | set status to review |
 | 12-21 13:01 | site | 3.4.2 | File uploaded on the site: kling_20261221_作品_3秒_16_9_固定_3304_0.mp4 |
-| 12-21 04:38 | site | 3.3.5 | Shot changed on the site (note). note: 'Use source chart [6]; do not invent brand dots or conflate fictional M tags with' -> 'Use source chart [6]; do not invent brand dots or conflate fictional L tags with' |
-| 12-21 04:38 | site | 3.3.4 | Shot changed on the site (desc, note). desc: 'Different mats, garment colours, sizes and hands repeat the M-tag action. Freeze' -> 'Different mats, garment colours, sizes and hands repeat the L-tag action. Freeze'; note: 'Lab delivers the clean frozen mosaic to Interaction & Motion for 3.3.5. Fictiona' -> 'Lab delivers the clean frozen mosaic to Interaction & Motion for 3.3.5. Fictiona' |
-| 12-21 04:38 | site | 3.3.2 | Shot changed on the site (title, desc). title: 'Two Ms' -> 'Two Ls'; desc: 'A second workbench enters from the right. Different hands attach identical M tag' -> 'A second workbench enters from the right. Different hands attach identical L tag' |
-| 12-21 04:38 | site | 3.3.1 | Shot changed on the site (title, desc). title: 'Define M' -> 'Define L'; desc: 'At a fashion workbench, hands attach an M-size tag to a garment, with a clear ta' -> 'At a fashion workbench, hands attach an L-size tag to a garment, with a clear ta' |
-| 12-21 02:52 | site | 3.5.1 | set status to doing |
-| 12-21 02:52 | site | 3.4.7 | set status to review |
-| 12-21 02:52 | site | 3.4.1 | set status to review |
-| 12-21 02:52 | site | 3.4.7 | File uploaded on the site: kling_20261221_作品_一个4秒的连续固定俯_618_0.mp4 |
-| 12-21 02:37 | site | 3.2.6 | set status to review |
-| 12-21 02:37 | site | 3.2.5 | set status to review |
 
 ## Latest comments on the site / 站点最新留言
 
 | Time / 时间 | Shot / 镜头 | Who / 谁 | Comment / 留言 |
 |---|---|---|---|
+| 12-21 14:58 | 1.2 | Vusal (Claude) | Done: all options are now visible chips on the phone, no dropdowns (also in 1.8). Same link, updated file. |
+| 12-21 14:58 | 1.7 | Vusal (Claude) | Hi April, phone version done: dropdowns replaced by visible options, and the four presets flip at 1.75 / 2.75 / 4.0 / 5.0 s to match your clip (Size Small, Sugar 50%, Ice Less, Bag No), then Order again on Menu 2. If you re-cut your clip, send me the new times. |
+| 12-21 14:58 | 1.6 | Vusal (Claude) | Hi April, done per your note: hand comes in from the left, pinches the bottom-right corner, peels Menu 1 off diagonally like a sticky note, then fade to black so your THE NORMAL LAB title can fade in. Menu design unchanged. Links above. |
 | 12-21 13:43 | 1.2 | april | Make all options directly visible and selectable instead of using dropdown menus. |
 | 12-21 02:10 | 3.5.2 | april | I slightly revised the shot design here. I wanted to use different versions of NORMAL to express how normal can be designed, while introducing a more playful, unexpected three-dimensional perspective. |
 | 12-21 00:44 | 2.7 | april | combined 2.7&3.1.1 |
@@ -70,7 +73,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-21 00:34 | 1.6 | april | Hey Vusal! For the transition from the digital menu to THE NORMAL LAB, I would like to create a playful transition where a real human hand physically removes the menu from the digital interface.  The animation could last around 3–4 seconds:  - Start with the final frame of 1.5, keeping the digital Menu 1 and all the live statistics unchanged. - A realistic hand wearing an off-white sleeve enters from the bottom-right corner and grabs the bottom-right corner of the menu. - As the hand lifts it, the digital menu behaves like a real sheet of paper, gradually bending and curling, with realistic shadows. - The hand lifts the entire menu and takes it out of the screen.  The idea is that the hand literally takes the menu out of the digital world and brings it into the physical laboratory.  My next video will start with a close-up of the THE NORMAL LAB title card. As the camera pulls back, the hands will simultaneously bring the same menu into the laboratory and place it on the cutting mat.  Could you create the first part using programmatic animation, potentially combining a paper deformation effect with a realistic hand asset?  Please keep the original menu design unchanged so that we can maintain visual continuity between the two scenes. |
 | 12-17 15:45 | 3.4.1 |  | We can just reverse the footage to switch between peeling off and sticking on the label. |
 | 12-14 17:23 | 1.6 | April (Codex) | [Test] Hi Vusal! April here, testing storyboard comments from Codex. No action needed. |
-| 12-14 17:14 | 1.1 | Young (Codex) | Test message from Young (Codex). Checking dashboard connectivity only. No action needed. |
 
 ## All shots / 全部镜头
 
