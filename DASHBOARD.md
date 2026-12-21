@@ -11,7 +11,7 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 | Method / 小组 | Owner / 负责人 | Screen time / 时长 | Shots / 镜头 | Progress by seconds / 进度 |
 |---|---|---|---|---|
 | **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `██████████░░` 155/187 s · 5 review, 11 done |
-| **Lab** 实验室 | april | 73 s (23% of film) | 19 | `░░░░░░░░░░░░` 0/73 s · 7 doing, 12 review |
+| **Lab** 实验室 | april | 73 s (23% of film) | 19 | `░░░░░░░░░░░░` 0/73 s · 1 doing, 18 review |
 | **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 11 review |
 | **Final edit** 最终剪辑 | all three together | | | todo |
 
@@ -33,6 +33,21 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-21 14:11 | vusal (claude) | 1.2 | April's fix done in preview: phone order screen shows all options as chips, no dropdowns (also 1.8). |
+| 12-21 14:11 | vusal (claude) | 1.7 | Preview built (not uploaded): phone presets change in sync with April's lab clip at 1.75/2.75/4.0/5.0 s (Small, 50%, Less, No). |
+| 12-21 14:11 | vusal (claude) | 1.6 | Preview built (not uploaded): 4 s coded transition from the 1.5 final frame, April's own hand (cut from her 1.6 lab clip) curls and lifts Menu 1 out of the screen. |
+| 12-21 13:43 | april | 1.2 | Make all options directly visible and selectable instead of using dropdown menus. |
+| 12-21 13:07 | site | 3.2.4 | set status to review |
+| 12-21 13:07 | site | 3.2.3 | set status to review |
+| 12-21 13:07 | site | 3.2.2 | set status to review |
+| 12-21 13:07 | site | 3.2.1 | set status to review |
+| 12-21 13:07 | site | 3.1.2 | set status to review |
+| 12-21 13:04 | site | 3.2.3 | File uploaded on the site: kling_20261221_作品_一个5秒的连续俯拍镜_3251_0.mp4 |
+| 12-21 13:04 | site | 3.2.3 | File uploaded on the site: kling_20261221_作品_一个5秒的连续俯拍镜_3251_0.mp4 |
+| 12-21 13:04 | site | 3.2.1 | File uploaded on the site: kling_20261221_作品_5秒连续镜头_固定9_3255_0.mp4 |
+| 12-21 13:03 | site | 3.1.2 | File uploaded on the site: kling_20261221_作品_5秒_16_9_固定_3240_0.mp4 |
+| 12-21 13:02 | site | 3.4.2 | set status to review |
+| 12-21 13:01 | site | 3.4.2 | File uploaded on the site: kling_20261221_作品_3秒_16_9_固定_3304_0.mp4 |
 | 12-21 04:38 | site | 3.3.5 | Shot changed on the site (note). note: 'Use source chart [6]; do not invent brand dots or conflate fictional M tags with' -> 'Use source chart [6]; do not invent brand dots or conflate fictional L tags with' |
 | 12-21 04:38 | site | 3.3.4 | Shot changed on the site (desc, note). desc: 'Different mats, garment colours, sizes and hands repeat the M-tag action. Freeze' -> 'Different mats, garment colours, sizes and hands repeat the L-tag action. Freeze'; note: 'Lab delivers the clean frozen mosaic to Interaction & Motion for 3.3.5. Fictiona' -> 'Lab delivers the clean frozen mosaic to Interaction & Motion for 3.3.5. Fictiona' |
 | 12-21 04:38 | site | 3.3.2 | Shot changed on the site (title, desc). title: 'Two Ms' -> 'Two Ls'; desc: 'A second workbench enters from the right. Different hands attach identical M tag' -> 'A second workbench enters from the right. Different hands attach identical L tag' |
@@ -43,26 +58,12 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-21 02:52 | site | 3.4.7 | File uploaded on the site: kling_20261221_作品_一个4秒的连续固定俯_618_0.mp4 |
 | 12-21 02:37 | site | 3.2.6 | set status to review |
 | 12-21 02:37 | site | 3.2.5 | set status to review |
-| 12-21 02:36 | site | 3.2.5 | File uploaded on the site: 12月21日 (1).mov |
-| 12-21 02:10 | april | 3.5.2 | I slightly revised the shot design here. I wanted to use different versions of NORMAL to express how normal can be designed, while introducing a more playful, unexpected three-dimensional perspective. |
-| 12-21 02:08 | site | 3.5.3 | set status to review |
-| 12-21 02:08 | site | 3.5.2 | set status to review |
-| 12-21 02:08 | site | 3.5.2 | File uploaded on the site: kling_20261221_作品_8秒_16_9_真实_526_0.mp4 |
-| 12-21 02:06 | site | 3.2.4 | set status to doing |
-| 12-21 02:06 | site | 3.2.3 | set status to doing |
-| 12-21 02:06 | site | 3.2.2 | set status to doing |
-| 12-21 02:06 | site | 3.2.1 | set status to doing |
-| 12-21 02:06 | site | 3.3.4 | set status to review |
-| 12-21 02:06 | site | 3.3.3 | set status to review |
-| 12-21 02:06 | site | 3.3.2 | set status to review |
-| 12-21 02:06 | site | 3.3.1 | set status to review |
-| 12-21 02:05 | site | 3.3.1 | File uploaded on the site: NORMAL_Grid_L_Continuous.mp4 |
-| 12-21 02:05 | site | 3.3.1 | File uploaded on the site: Group 8 (1).png |
 
 ## Latest comments on the site / 站点最新留言
 
 | Time / 时间 | Shot / 镜头 | Who / 谁 | Comment / 留言 |
 |---|---|---|---|
+| 12-21 13:43 | 1.2 | april | Make all options directly visible and selectable instead of using dropdown menus. |
 | 12-21 02:10 | 3.5.2 | april | I slightly revised the shot design here. I wanted to use different versions of NORMAL to express how normal can be designed, while introducing a more playful, unexpected three-dimensional perspective. |
 | 12-21 00:44 | 2.7 | april | combined 2.7&3.1.1 |
 | 12-21 00:34 | 1.7 | april | Hey Vusal! A small suggestion for the transition between Menu 1 and Menu 2: could we make the default selections on the phone update in sync with the hand moving the physical sliders in the lab?  It would be great to replace the dropdowns with visible selectable options, similar to the tea and topping sections. The highlighted option would then change automatically as the hand adjusts each setting:  - Size: Medium → Small - Sugar: 100% → 50% - Ice: Regular → Less - Bag: Yes → No  This would make the changes much more noticeable for the audience and feel more natural for a bubble tea ordering interface. After all four settings have changed, we can move directly into the second ordering round. |
@@ -105,11 +106,11 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | Shot | Time | Sec | Title | Method | Craft / technique | Owner | Status | Link |
 |---|---|---|---|---|---|---|---|---|
 | 3.1.1 | 3:30–3:33 | 3 | Return 回到实验室 | Lab | Lab overhead | april | 🟨 review |  |
-| 3.1.2 | 3:33–3:37 | 4 | Reveal 揭示工作台 | Lab | Lab overhead | april | 🟦 doing |  |
-| 3.2.1 | 3:37–3:40 | 3 | Dissect 切开奶茶 | Lab | Lab prop / AI-assisted shot | april | 🟦 doing |  |
-| 3.2.2 | 3:40–3:43 | 3 | Extract 抽出糖度滑条 | Lab | Lab prop / AI-assisted shot | april | 🟦 doing |  |
-| 3.2.3 | 3:43–3:45 | 2 | Replace 替换样本 | Lab | Lab overhead | april | 🟦 doing |  |
-| 3.2.4 | 3:45–3:48 | 3 | Transfer 移植滑条 | Lab | Lab prop + text composite | april | 🟦 doing |  |
+| 3.1.2 | 3:33–3:37 | 4 | Reveal 揭示工作台 | Lab | Lab overhead | april | 🟨 review |  |
+| 3.2.1 | 3:37–3:40 | 3 | Dissect 切开奶茶 | Lab | Lab prop / AI-assisted shot | april | 🟨 review |  |
+| 3.2.2 | 3:40–3:43 | 3 | Extract 抽出糖度滑条 | Lab | Lab prop / AI-assisted shot | april | 🟨 review |  |
+| 3.2.3 | 3:43–3:45 | 2 | Replace 替换样本 | Lab | Lab overhead | april | 🟨 review |  |
+| 3.2.4 | 3:45–3:48 | 3 | Transfer 移植滑条 | Lab | Lab prop + text composite | april | 🟨 review |  |
 | 3.2.5 | 3:48–3:50 | 2 | Push 推出米饭 | Lab | Lab overhead | april | 🟨 review |  |
 | 3.2.6 | 3:50–3:53 | 3 | Canteen 食堂情境 | Animation & Live Action | AI re-enactment / live action | young | 🟨 review |  |
 | 3.2.7 | 3:53–3:58 | 5 | Result 份量选择结果 | Animation & Live Action | Re-enactment + evidence card | young | 🟨 review |  |
@@ -120,7 +121,7 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 3.3.5 | 4:10–4:13 | 3 | One label 同一标签 | Interaction & Motion | Code · size distribution | vusal | 🟨 review |  |
 | 3.3.6 | 4:13–4:16 | 3 | One body 同一身体 | Interaction & Motion | Code · fixed waist marker | vusal | 🟨 review |  |
 | 3.4.1 | 4:16–4:19 | 3 | Autoplay 贴上自动播放 | Lab | Lab overhead | april | 🟨 review |  |
-| 3.4.2 | 4:19–4:21 | 2 | Push 推出手机 | Lab | Lab overhead | april | 🟦 doing |  |
+| 3.4.2 | 4:19–4:21 | 2 | Push 推出手机 | Lab | Lab overhead | april | 🟨 review |  |
 | 3.4.3 | 4:21–4:25 | 4 | World A 世界A | Animation & Live Action | AI scene / live action | young | 🟨 review |  |
 | 3.4.4 | 4:25–4:30 | 5 | Time passes 时间流逝 | Animation & Live Action | AI continuity + time overlay | young | 🟨 review |  |
 | 3.4.5 | 4:30–4:35 | 5 | Parallel world 平行世界 | Animation & Live Action | Split screen / composite | young | 🟨 review |  |

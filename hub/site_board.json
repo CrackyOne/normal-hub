@@ -41,6 +41,12 @@
    "shot": "3.5.2",
    "text": "I slightly revised the shot design here. I wanted to use different versions of NORMAL to express how normal can be designed, while introducing a more playful, unexpected three-dimensional perspective.",
    "ts": "2026-12-20T18:10:22Z"
+  },
+  {
+   "author": "april",
+   "shot": "1.2",
+   "text": "Make all options directly visible and selectable instead of using dropdown menus.",
+   "ts": "2026-12-21T05:43:15Z"
   }
  ],
  "files": [
@@ -193,6 +199,36 @@
    "shot": "3.4.7",
    "ts": "2026-12-20T18:52:05Z",
    "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/76b6418c-6b75-4a64-95b0-53faf8f88075"
+  },
+  {
+   "name": "kling_20261221_作品_3秒_16_9_固定_3304_0.mp4",
+   "shot": "3.4.2",
+   "ts": "2026-12-21T05:01:59Z",
+   "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/a1de93ff-d3eb-4e21-afe6-895d28616db7"
+  },
+  {
+   "name": "kling_20261221_作品_5秒_16_9_固定_3240_0.mp4",
+   "shot": "3.1.2",
+   "ts": "2026-12-21T05:03:58Z",
+   "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/147bbc96-3d05-4191-8903-6cdb4f2ba558"
+  },
+  {
+   "name": "kling_20261221_作品_5秒连续镜头_固定9_3255_0.mp4",
+   "shot": "3.2.1",
+   "ts": "2026-12-21T05:04:13Z",
+   "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/7848ae62-e0b9-43bf-ae75-d97677bb19b7"
+  },
+  {
+   "name": "kling_20261221_作品_一个5秒的连续俯拍镜_3251_0.mp4",
+   "shot": "3.2.3",
+   "ts": "2026-12-21T05:04:30Z",
+   "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/1432b840-2fd2-4916-b6a8-ede7326ac563"
+  },
+  {
+   "name": "kling_20261221_作品_一个5秒的连续俯拍镜_3251_0.mp4",
+   "shot": "3.2.3",
+   "ts": "2026-12-21T05:04:43Z",
+   "url": "https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/fdedf123-262d-4876-811d-4e538e57bd3d"
   }
  ],
  "links": [
@@ -429,24 +465,24 @@
    "ts": "2026-12-20T16:44:20Z"
   },
   "3.1.2": {
-   "status": "doing",
-   "ts": "2026-12-17T13:11:14Z"
+   "status": "review",
+   "ts": "2026-12-21T05:07:25Z"
   },
   "3.2.1": {
-   "status": "doing",
-   "ts": "2026-12-20T18:06:24Z"
+   "status": "review",
+   "ts": "2026-12-21T05:07:28Z"
   },
   "3.2.2": {
-   "status": "doing",
-   "ts": "2026-12-20T18:06:24Z"
+   "status": "review",
+   "ts": "2026-12-21T05:07:28Z"
   },
   "3.2.3": {
-   "status": "doing",
-   "ts": "2026-12-20T18:06:28Z"
+   "status": "review",
+   "ts": "2026-12-21T05:07:30Z"
   },
   "3.2.4": {
-   "status": "doing",
-   "ts": "2026-12-20T18:06:28Z"
+   "status": "review",
+   "ts": "2026-12-21T05:07:30Z"
   },
   "3.2.5": {
    "status": "review",
@@ -489,8 +525,8 @@
    "ts": "2026-12-20T18:52:08Z"
   },
   "3.4.2": {
-   "status": "doing",
-   "ts": "2026-12-17T07:40:15Z"
+   "status": "review",
+   "ts": "2026-12-21T05:02:45Z"
   },
   "3.4.3": {
    "status": "review",
