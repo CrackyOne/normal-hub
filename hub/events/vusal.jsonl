@@ -52,3 +52,6 @@
 {"ts": "2026-12-19T06:43:24Z", "by": "vusal", "type": "log", "msg": "Motion test uploaded (9 s); 30.4 in waist, Reformation ~8 vs Uniqlo 12 [6]", "shot": "3.3.6", "ai": "claude"}
 {"ts": "2026-12-19T06:46:32Z", "by": "vusal", "type": "log", "msg": "Two versions uploaded for the team to compare: warm white and inverted colours (9 s each)", "shot": "E.1", "ai": "claude"}
 {"ts": "2026-12-19T06:52:38Z", "by": "vusal", "type": "log", "msg": "Credits motion test uploaded (9 s, warm white; names from the review app; source 7 NUS citation still to be confirmed)", "shot": "E.2", "ai": "claude"}
+{"ts": "2026-12-21T06:11:40Z", "by": "vusal", "type": "log", "msg": "Preview built (not uploaded): 4 s coded transition from the 1.5 final frame, April's own hand (cut from her 1.6 lab clip) curls and lifts Menu 1 out of the screen.", "shot": "1.6", "ai": "claude"}
+{"ts": "2026-12-21T06:11:40Z", "by": "vusal", "type": "log", "msg": "Preview built (not uploaded): phone presets change in sync with April's lab clip at 1.75/2.75/4.0/5.0 s (Small, 50%, Less, No).", "shot": "1.7", "ai": "claude"}
+{"ts": "2026-12-21T06:11:40Z", "by": "vusal", "type": "log", "msg": "April's fix done in preview: phone order screen shows all options as chips, no dropdowns (also 1.8).", "shot": "1.2", "ai": "claude"}
