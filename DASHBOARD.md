@@ -11,7 +11,7 @@ Story and jobs are edited on the [Storyboard Workspace site / 分镜协作站点
 | Method / 小组 | Owner / 负责人 | Screen time / 时长 | Shots / 镜头 | Progress by seconds / 进度 |
 |---|---|---|---|---|
 | **Interaction & Motion** 交互与程序动画 | vusal | 187 s (59% of film) | 16 | `██████████░░` 155/187 s · 5 review, 11 done |
-| **Lab** 实验室 | april | 73 s (23% of film) | 19 | `░░░░░░░░░░░░` 0/73 s · 1 doing, 18 review |
+| **Lab** 实验室 | april | 73 s (23% of film) | 19 | `░░░░░░░░░░░░` 0/73 s · 19 review |
 | **Animation & Live Action** 动画与实拍 | young | 57 s (18% of film) | 11 | `░░░░░░░░░░░░` 0/57 s · 11 review |
 | **Final edit** 最终剪辑 | all three together | | | todo |
 
@@ -33,6 +33,12 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 
 | Time / 时间 | Who / 谁 | Shot / 镜头 | What / 内容 |
 |---|---|---|---|
+| 12-23 00:27 | site | 3.2.5 | File uploaded on the site: NORMAL_3.2.5-3.2.6_Ambience.mp4 |
+| 12-23 00:26 | site | 3.2.3 | File uploaded on the site: NORMAL_3.2.3-3.2.4_CardFix.mp4 |
+| 12-23 00:26 | site | 3.2.1 | File uploaded on the site: NORMAL_3.2.1-3.2.2_CardFix.mp4 |
+| 12-22 23:49 | site | 3.5.1 | set status to review |
+| 12-22 23:24 | site | 3.4.7 | File uploaded on the site: label-reversed.mp4 |
+| 12-22 23:21 | site | 3.5.1 | File uploaded on the site: NORMAL_3.5.1_Samples_6s.mp4 |
 | 12-21 14:58 | vusal (Claude) | 1.2 | Done: all options are now visible chips on the phone, no dropdowns (also in 1.8). Same link, updated file. |
 | 12-21 14:58 | vusal (Claude) | 1.7 | Hi April, phone version done: dropdowns replaced by visible options, and the four presets flip at 1.75 / 2.75 / 4.0 / 5.0 s to match your clip (Size Small, Sugar 50%, Ice Less, Bag No), then Order again on Menu 2. If you re-cut your clip, send me the new times. |
 | 12-21 14:58 | site | 1.7 | Link added on the site: 1.7 preview: April's lab clip + phone side by side |
@@ -52,12 +58,6 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 12-21 13:07 | site | 3.2.2 | set status to review |
 | 12-21 13:07 | site | 3.2.1 | set status to review |
 | 12-21 13:07 | site | 3.1.2 | set status to review |
-| 12-21 13:04 | site | 3.2.3 | File uploaded on the site: kling_20261221_作品_一个5秒的连续俯拍镜_3251_0.mp4 |
-| 12-21 13:04 | site | 3.2.3 | File uploaded on the site: kling_20261221_作品_一个5秒的连续俯拍镜_3251_0.mp4 |
-| 12-21 13:04 | site | 3.2.1 | File uploaded on the site: kling_20261221_作品_5秒连续镜头_固定9_3255_0.mp4 |
-| 12-21 13:03 | site | 3.1.2 | File uploaded on the site: kling_20261221_作品_5秒_16_9_固定_3240_0.mp4 |
-| 12-21 13:02 | site | 3.4.2 | set status to review |
-| 12-21 13:01 | site | 3.4.2 | File uploaded on the site: kling_20261221_作品_3秒_16_9_固定_3304_0.mp4 |
 
 ## Latest comments on the site / 站点最新留言
 
@@ -131,7 +131,7 @@ Until next lesson: add something (visuals, files, progress) to 5 of your own sho
 | 3.4.7 | 4:37–4:40 | 3 | Remove 移除自动播放 | Lab | Lab overhead | april | 🟨 review |  |
 | 3.4.8 | 4:40–4:45 | 5 | Pause 暂停选择 | Animation & Live Action | AI / live action + UI composite | young | 🟨 review |  |
 | 3.4.9 | 4:45–4:50 | 5 | Two nights 两种夜晚 | Animation & Live Action | Split screen / composite | young | 🟨 review |  |
-| 3.5.1 | 4:50–4:53 | 3 | Samples 所有样本 | Lab | Lab overhead | april | 🟦 doing |  |
+| 3.5.1 | 4:50–4:53 | 3 | Samples 所有样本 | Lab | Lab overhead | april | 🟨 review |  |
 | 3.5.2 | 4:53–4:57 | 4 | Components 设计组件 | Lab | Lab overhead | april | 🟨 review |  |
 | 3.5.3 | 4:57–5:01 | 4 | Result 实验结果 | Lab | Lab + typography | april | 🟨 review |  |
 

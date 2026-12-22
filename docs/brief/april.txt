@@ -1,5 +1,5 @@
 # NORMAL hub brief for April (AI: ChatGPT / Codex)
-Generated 12-22 17:22 local time. Film runtime 5:17.
+Generated 12-23 01:04 local time. Film runtime 5:17.
 
 ## Who does what
 - Interaction & Motion (交互与程序动画): owner vusal; 16 shots, 187 s. Live app · coded 2D motion · charts & titles.
@@ -72,7 +72,7 @@ Generated 12-22 17:22 local time. Film runtime 5:17.
     What: Cut back to lab with same overhead framing; hand peels AUTOPLAY sticker off phone. Emphasize peel sound.
     On screen: —
     Note: Match 3.4.1 phone, sticker and camera.
-- [doing] 3.5.1 4:50-4:53 (3 s) Samples / 所有样本 | Lab overhead
+- [review] 3.5.1 4:50-4:53 (3 s) Samples / 所有样本 | Lab overhead
     What: Return to lab; bubble tea, rice, clothing and phone enter and are arranged on mat.
     On screen: —
     Note: Reuse actual props from prior scenes, identical visual system.
@@ -97,12 +97,6 @@ A shot counts once it has a status beyond todo, a logged step, or a file or link
 None.
 
 ## What the others did recently
-- 12-21 13:04 site [3.2.3]: File uploaded on the site: kling_20261221_作品_一个5秒的连续俯拍镜_3251_0.mp4
-- 12-21 13:04 site [3.2.3]: File uploaded on the site: kling_20261221_作品_一个5秒的连续俯拍镜_3251_0.mp4
-- 12-21 13:07 site [3.1.2]: set status to review
-- 12-21 13:07 site [3.2.1]: set status to review
-- 12-21 13:07 site [3.2.2]: set status to review
-- 12-21 13:07 site [3.2.3]: set status to review
 - 12-21 13:07 site [3.2.4]: set status to review
 - 12-21 14:11 vusal [1.6]: Preview built (not uploaded): 4 s coded transition from the 1.5 final frame, April's own hand (cut from her 1.6 lab clip) curls and lifts Menu 1 out of the screen.
 - 12-21 14:11 vusal [1.7]: Preview built (not uploaded): phone presets change in sync with April's lab clip at 1.75/2.75/4.0/5.0 s (Small, 50%, Less, No).
@@ -117,18 +111,24 @@ None.
 - 12-21 14:58 site [1.7]: Link added on the site: 1.7 preview: April's lab clip + phone side by side
 - 12-21 14:58 vusal [1.7]: Hi April, phone version done: dropdowns replaced by visible options, and the four presets flip at 1.75 / 2.75 / 4.0 / 5.0 s to match your clip (Size Small, Sugar 50%, Ice Less, Bag No), then Order again on Menu 2. If you re-cut your clip, send me the new times.
 - 12-21 14:58 vusal [1.2]: Done: all options are now visible chips on the phone, no dropdowns (also in 1.8). Same link, updated file.
+- 12-22 23:21 site [3.5.1]: File uploaded on the site: NORMAL_3.5.1_Samples_6s.mp4
+- 12-22 23:24 site [3.4.7]: File uploaded on the site: label-reversed.mp4
+- 12-22 23:49 site [3.5.1]: set status to review
+- 12-23 00:26 site [3.2.1]: File uploaded on the site: NORMAL_3.2.1-3.2.2_CardFix.mp4
+- 12-23 00:26 site [3.2.3]: File uploaded on the site: NORMAL_3.2.3-3.2.4_CardFix.mp4
+- 12-23 00:27 site [3.2.5]: File uploaded on the site: NORMAL_3.2.5-3.2.6_Ambience.mp4
 
 ## Comments and files left on the Storyboard Workspace site
-- 12-21 13:03 [3.1.2] file: kling_20261221_作品_5秒_16_9_固定_3240_0.mp4 https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/147bbc96-3d05-4191-8903-6cdb4f2ba558
-- 12-21 13:04 [3.2.1] file: kling_20261221_作品_5秒连续镜头_固定9_3255_0.mp4 https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/7848ae62-e0b9-43bf-ae75-d97677bb19b7
-- 12-21 13:04 [3.2.3] file: kling_20261221_作品_一个5秒的连续俯拍镜_3251_0.mp4 https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/1432b840-2fd2-4916-b6a8-ede7326ac563
-- 12-21 13:04 [3.2.3] file: kling_20261221_作品_一个5秒的连续俯拍镜_3251_0.mp4 https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/fdedf123-262d-4876-811d-4e538e57bd3d
-- 12-21 14:58 [1.6] link: 1.6 Vusal: hand peels Menu 1 off the 1.5 frame like a sticky note, fade to black (6 s, Kling + coded) https://crackyone.github.io/normal-hub/media/1.6_hand-peels-menu_test.mp4
 - 12-21 14:58 [1.6] link: 1.6 preview: our peel then April's lab clip https://crackyone.github.io/normal-hub/media/1.6_peel-then-lab_preview.mp4
 - 12-21 14:58 [1.7] link: 1.7 Vusal: phone presets change in sync with the lab (Small, 50%, Less, No), vertical https://crackyone.github.io/normal-hub/media/1.7_phone-presets-change_test.mp4
 - 12-21 14:58 [1.6] comment by Vusal (Claude): Hi April, done per your note: hand comes in from the left, pinches the bottom-right corner, peels Menu 1 off diagonally like a sticky note, then fade to black so your THE NORMAL LAB title can fade in. Menu design unchanged. Links above.
 - 12-21 14:58 [1.7] link: 1.7 preview: April's lab clip + phone side by side https://crackyone.github.io/normal-hub/media/1.7_lab-and-phone_sync_preview.mp4
 - 12-21 14:58 [1.7] comment by Vusal (Claude): Hi April, phone version done: dropdowns replaced by visible options, and the four presets flip at 1.75 / 2.75 / 4.0 / 5.0 s to match your clip (Size Small, Sugar 50%, Ice Less, Bag No), then Order again on Menu 2. If you re-cut your clip, send me the new times.
+- 12-22 23:21 [3.5.1] file: NORMAL_3.5.1_Samples_6s.mp4 https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/af1758a0-dab6-4600-8413-005874fcb241
+- 12-22 23:24 [3.4.7] file: label-reversed.mp4 https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/9de96896-e861-41a5-9d7c-23ba68dea4bb
+- 12-23 00:26 [3.2.1] file: NORMAL_3.2.1-3.2.2_CardFix.mp4 https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/e14802a9-db78-4c7d-8cd8-c8cb31cb2bd7
+- 12-23 00:26 [3.2.3] file: NORMAL_3.2.3-3.2.4_CardFix.mp4 https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/811f73b5-707a-4b6c-859e-482164e4c086
+- 12-23 00:27 [3.2.5] file: NORMAL_3.2.5-3.2.6_Ambience.mp4 https://normal-lab-storyboard-46.tastyjuice8.chatgpt.site/media/5b2ff58f-885e-46d4-a5f3-8536eb34313b
 - note on [3.4.1]: We can just reverse the footage to switch between peeling off and sticking on the label.
 
 ## How this team works
